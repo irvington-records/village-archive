@@ -1,0 +1,1862 @@
+[page 1]
+WORK SESSION AGENDA FOR BOARD OF TRUSTEES
+   VILLAGE OF IRVINGTON, NY
+   THURSDAY, NOVEMBER 12, 2026 AT 7:00 PM
+** The Village Board Meeting will take place at 85 Main Street. Board members and staff will
+be present at 85 Main Street. The public may join in person or via Zoom **
+
+   Join Zoom Webinar
+   https://us02web.zoom.us/j/83855690720
+
+   Webinar ID: 83855690720
+
+   Use Computer Audio or DIal-in Audio: (646) 558-8656
+
+1.   Call to order by Mayor Arlene Burgos
+
+2.   Pledge of allegiance to the flag of the United States of America
+
+3.   Discussion of Fiscal Analysis Report with consultant Karp Strategies
+
+   a.   Fiscal Impact Memo
+
+4.   Adjournment
+
+Page 1 of 43
+
+[page 2]
+FISCAL IMPACT MEMO
+VILLAGE OF IRVINGTON, NY ​
+FACILITIES PLANNING PROJECT
+
+Revised October 2026
+
+PREPARED FOR   PREPARED BY
+Village of Irvington   Karp Strategies
+   26 Broadway, 3rd Floor
+   New York, NY 10004
+
+Page 2 of 43
+
+[page 3]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table of Contents
+
+1. Introduction​   1
+   1.1 Project Description​   1
+   1.2 Analysis Methodology, Objectives, and Terminology​   2
+   1.3 Key Inputs, Data Sources, and Assumptions​   3
+2. Findings: Economic Impact Analysis​   10
+   2.1 Economic Impact Analysis Terminology​   10
+   2.2 Impacts Summary​   11
+3. Findings: Financial Analysis​   18
+   3.1 Financial Analysis Terminology​   19
+   3.2 Findings Summary​   20
+4. Next Steps​   29
+   4.1 Using Analysis Results​   29
+   4.2 Next Steps for Village of Irvington​   31
+Appendix​   32
+
+Page 3 of 43
+
+[page 4]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+1. Introduction
+1.1 Project Description
+The Village of Irvington’s Facilities Planning Project is evaluating multiple options to renovate,
+redevelop, and/or relocate public facilities to meet future community needs. In support of this
+mission, these Village-owned sites are being assessed for feasibility to be repurposed for
+public-private mixed-use development, helping to raise revenue and offset the tax impacts of
+improved public facilities. The five sites under consideration for mixed-use development are:
+
+   ●​ Current Department of Public Works Site (Abbreviated below as “DPW”)
+   ●​ Burnham Library Parking Lot (Abbreviated below as “Library”)
+   ●​ Main St. & North Astor St. Parking Lot (Abbreviated below as “Astor”)
+   ●​ I.K. Benjamin Community Center & Recreation Dept. Site (Abbreviated below as “Rec
+   Center”)
+   ●​ 90 Main St. Firehouse & Adjacent Parcel at 86 Main Street (Abbreviated below as “Fire”)
+
+Analysis of these sites completed by Karp Strategies uses two potential development programs
+created through review of conceptual scenarios provided by Beyer Blinder Belle (BBB), who
+completed the Village’s Facilities Plan, released in October 2026. The BBB scenarios detailed a
+range of possibilities for new housing, retail, and community uses across the five sites, with all
+scenarios calling for Transit-Oriented Development. The two development programs defined for
+this analysis include:
+
+   ●​ Development Program 1: Market Rate. Units are assumed to have a 90% market / 10%
+   affordable split, with affordable units at 60% AMI ($81,400 for a two-person household)
+   based on Irvington’s Fair and Affordable Housing zoning regulations.
+
+   ●​ Development Program 2: All Affordable. Units are assumed to be all affordable, with 20%
+   of units at 30% AMI ($40,750 for a two-person household) and another 40% of units at
+   both 50% AMI ($67,850 for a two-person household) and 80% AMI (​$108,600 for a
+   two-person household).
+
+Retail uses and operations staffing is held constant across both development programs. More
+details on program inputs are provided in the following sections and appendix.
+
+In order for the Village of Irvington to make informed decisions about which options to pursue, the
+following fiscal analysis was prepared to answer the core questions of:​
+
+   ●​ What are the beneficial economic impacts of the construction spending, operational
+   staffing and expenses, and housed residents resulting from the potential development of
+   these sites along each of the proposed development programs?
+   ●​ What is the fiscal feasibility of these sites' potential revenue and cash flow, using known
+   subsidy programs and reasonable assumptions around rental income and operations
+   costs?
+
+1 of 31
+
+Page 4 of 43
+
+[page 5]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+1.2 Analysis Methodology, Objectives, and Terminology
+Karp Strategies conducted two analyses to capture the immediate viability of mixed-use
+development projects as well as the economic benefits of those projects to the Village of Irvington
+and wider Westchester County:
+
+   ●​ An economic impact analysis in IMPLAN software, modeling the direct, indirect, and
+   induced effects of development and operations spending. A detailed overview of how
+   IMPLAN is used to conduct economic analyses is included in the Appendix.​
+
+   ●​ A financial analysis to evaluate residual land values and expert interviews to build a
+   high-level development feasibility and tax assessment.
+   ○​ The following real estate firms, municipal offices, and housing organizations were
+   interviewed as part of our research and data collection:
+   ■​ Westchester County Planning Department
+   ■​ Westchester County IDA
+   ■​ Town of Greenburgh’s Assessor’s Office
+   ■​ Westchester Housing Action Council
+   ■​ WBP Development
+   ■​ Regan Development Corporation
+
+Methodological disclosure
+
+ The economic and employment impacts presented in this report are based on project
+ information, design concepts, construction schedules, and operating assumptions provided by
+ the Village of Irvington and BBB. Inputs provided by BBB and the Facilities Plan are early
+ estimates and may change over time. Wage and general economic data are based on reporting
+ from Lightcast, a labor analytics tool that utilizes up-to-date information sourced from the U.S.
+ Bureau of Labor Statistics.
+ As the project advances through planning, permitting, and final design, these assumptions may
+ evolve in coordination with local and state agencies, development partners, and other
+ stakeholders.
+ Accordingly, the estimates presented herein should be interpreted as reasonable,
+ order-of-magnitude projections of the project's anticipated economic impacts rather than
+ precise forecasts of actual outcomes. Actual economic activity, employment, visitor spending,
+ and fiscal impacts will depend on final project design, construction timing, operational
+ characteristics, market conditions, and other factors that may change over the course of project
+ implementation.
+
+2 of 31
+
+Page 5 of 43
+
+[page 6]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+1.3 Key Inputs, Data Sources, and Assumptions
+
+ Analysis Assumptions
+
+Both the economic impact and fiscal analysis depend on a series of assumptions verified through
+review of market comparisons and discussions with BBB, the Village of Irvington, and local
+experts. The following assumptions were made for both development programs:
+
+   ●​ Anticipated Zoning. Development was assumed to conform to an anticipated Transit
+   Oriented Development Zoning District for sites on Astor Street.
+   ●​ Parking. Parking minimums assumed 1 space per unit would be required at each site, with
+   any remaining parking spaces based on inputs provided by the Village of Irvington and BBB
+   assumed as public parking matching local rates and operation.
+   ●​ Timeline. Construction of all five sites is anticipated to take place between 2028 and 2032.
+   ●​ Geography. For the economic impact analysis, modeled impacts capture the Village of
+   Irvington as Zip Code 10533, with additional summary results for all of Westchester County.
+   ●​ Unit Mix. Based on local comparisons and discussion with the Village of Irvington, unit mix
+   in both development programs assumed housing to include a 60/40 mix of 1 and
+   2-bedroom apartments. Unit sizes are slightly larger for the market rate option, with the
+   100% affordable units reflecting standard unit sizes for Westchester County.
+
+Additional assumptions are discussed in sections below as relevant to their respective analysis.
+
+Development Program Options
+
+The primary difference between the two development program scenarios (Program 1 and Program
+2) is the amount and depth of affordable units. Affordability levels directly impact project revenues,
+costs, availability of subsidies, and resulting financial outcomes. Unit counts and unit sizes also
+vary across the two Development Programs.
+
+Development Program 1 - 90% Market Rate / 10% Affordable
+
+This option represents the baseline approach that is closest to market-rate development allowable
+under the Village of Irvington’s existing inclusionary zoning, which requires a minimum of 10%
+income-restricted at 60% AMI split across all units. In this approach, market-rate units
+cross-subsidize the limited number of affordable units and the cost of the development itself. This
+option assumes the future development partner is taking on more upfront development costs in
+exchange for higher operating income in the future.
+
+3 of 31
+
+Page 6 of 43
+
+[page 7]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 1-1: Development Program #1 Profile
+
+Development Program 1   Market Rate Mixed-Use Residential
+
+Scenario Definition:   90% Market rate, 10% Affordable at 60% AMI
+
+ Total Unit Count:   Total Affordable Unit Count:
+
+ 120 Units   13 Affordable Units
+
+Development Program 2 - 100% Affordable
+
+This option explores a fully affordable housing development approach in which 100% of residential
+units would be income-restricted at various affordability levels. Our analysis bases the affordability
+structure on the eligibility requirements for 4% Low-Income Housing Tax Credit (LIHTC) financing.
+
+Under this framework, at least 40% of units will be at or below 60% AMI standard. Alternatively, a
+broader range of AMI bands between 30% and 80% may be used as long as the average AMI does
+not exceed 60%. Our analysis will use the latter option to reflect standard practice at precedent
+developments in Westchester County. This option opens up the project to a wider range of public
+funding and financing subsidies, while supporting the Village of Irvington’s public mission to
+leverage publicly-owned land to meet the needs of all Irvington residents.
+
+Table 1-2: Development Program #2 Profile
+Development Program 2   100% Affordable Mixed-Use Rental
+   100% Affordable housing with average 60% AMI or below.
+Scenario Definition:   (20% of units at 30% AMI, 40% of units at 50% AMI, 40% of units at 80% AMI)
+
+ Total Unit Count:   Total Affordable Unit Count:
+
+155 Units   155 Affordable Units
+
+Economic Impact: Construction Inputs
+
+Economic impact analysis uses construction cost inputs to estimate the supported labor, taxes,
+and overall economic output resulting over the course of construction spending. The economic
+inputs associated with the redevelopment of each site are captured by 1) hard cost, modeled in the
+particular construction industry related to the building use, and 2) soft cost, modeled in services
+including engineering, architecture, and legal. Hard costs remained constant across development
+programs, while soft costs were slightly higher in Development Program 2. Construction inputs,
+separated by site, may be found in Table 1-3.
+
+   4 of 31
+
+Page 7 of 43
+
+[page 8]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+The total construction budget, including hard and soft costs, across the five sites ranges from $88
+million to $95 million. Our current remediation estimates are preliminary, so the construction
+budget does not include costs associated with land preparation and remediation. Construction
+budget and subsequent economic impacts are expected to rise when factoring in these additional
+expenditures.
+
+Table 1-3: Construction Expenditure Schedule
+
+   DPW   Library   Astor   Rec Center   Fire
+
+   Both development programs
+
+   Construction timeline
+   (start and end dates +   2030-2032   2029-2031   2029-2031   2028-2030   2029-2031
+   key milestones)1​
+
+   Total Gross Square
+   Footage of proposed   113,100   43,600   23,500   16,800   14,400
+   development​
+
+   Hard Costs​   $36,000,000   $14,000,000   $7,500,000   $5,500,000   $4,500,000
+
+   Development Program #1 - 90% Market 10% Affordable
+
+   Soft Costs   $10,800,000   $4,200,000   $2,250,000   $1,650,000   $1,350,000
+
+   Total Cost   $46,800,000   $18,200,000   $9,750,000   $7,150,000   $5,850,000
+
+   Development Program #2 - 100% Affordable
+
+   Soft Costs   $14,400,000   $5,600,000   $3,000,000   $2,200,000   $1,800,000
+
+   Total Cost   $50,400,000   $19,600,000   $10,500,000   $7,700,000   $6,300,000
+
+Economic Impact Analysis: Data Sources
+
+Economic Impact Analysis used the following data sources for the above inputs:
+   ●​ Construction cost estimates provided by BBB (early estimates likely to change over time)
+   ●​ Operational profiles of residential and retail uses estimated through market comparisons
+   evaluated in ESRI Business Analyst and Lightcast Job Posting Analytics.
+   ●​ Regional salaries of staff are estimated using Lightcast analysis of Bureau of Labor
+   Statistics Data.
+   ●​ Parking Revenue based on local rates and operations, with an assumed annual occupancy
+   rate of 70%
+
+1
+ For the purposes of this economic impact analysis, a consistent construction timeline of 2029-2032 was
+used across all five sites. Actual anticipated start and end dates for construction timelines are shown above.
+
+   5 of 31
+
+Page 8 of 43
+
+[page 9]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Economic Impact: Operations Inputs
+
+Operations Inputs in the Economic Impact Analysis capture four main categories of spending for
+each site: employment of the residential structure, employment of the retail use, parking revenue
+generated, and household income supported by would-be residents of the units. Table 1-4 to Table
+1-6 chart the operation inputs included in the economic impact analysis by site and development
+programs. Staffing of the sites remains constant across Development Program 1 and 2. A full
+staffing profile by site is available in the Appendix.
+
+Table 1-4: Projected Employment during Full Operations, Residential & Commercial
+
+   DPW   Library   Astor   Rec Center   Fire   TOTAL JOBS
+   (FTE)
+ Employment Type
+
+ Commercial   27   16   9   5*   11   68
+
+ Residential   7   4   3   3   3   20
+
+ Total Jobs (FTEs)   34   20   12   8   14   88
+
+ * Recreation center employees are modeled as public employees. It is understood by the model that these 5 occupations
+ are receiving income from the Village itself.
+
+Table 1-5: Projected Parking Revenue*
+
+   Development Program 1   Development Program 2
+
+   Site   Expected # of Public   Annual Public   Expected # of   Annual Public
+   Parking Units   Parking Revenue   Public Parking   Parking Revenue
+   Units
+
+   DPW   18   $64,260   14   $49,980
+
+   Library   4   $14,280   2   $7,140
+
+   Astor   2   $7,140   0   $0
+
+   Rec Center   2   $7,140   0   $0
+
+   Fire   2   $7,140   0   $0
+
+ TOTAL   28   $99,960   16   $57,120
+   Source :Parking Estimates Provided by BBB
+
+* Parking counts and revenue does not account for current parking availability and revenue.
+
+6 of 31
+
+Page 9 of 43
+
+[page 10]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 1-6: Expected Total Household Income of Households Supported by New Units
+
+   Development Program 1   Development Program 2
+
+   Site   Total Units   Total Annual   Total Units   Total Annual
+   Household   Household
+   Income   Income
+
+   DPW   68   $8,130,000   84   $6,106,000
+
+   Library   26   $3,107,000   33   $2,361,000
+
+   Astor   10   $1,208,000   14   $969,000
+
+   Rec Center   8   $953,000   12   $869,000
+
+   Fire   8   $953,000   12   $869,000
+
+ TOTAL   120   $14,351,000   155   $11,174,000
+
+7 of 31
+
+Page 10 of 43
+
+[page 11]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Financial Analysis: Inputs and Assumptions
+
+The financial analysis for each site relies on the following general assumptions, informed by
+market research, precedents provided by developers of comparable projects, and discussions with
+the Westchester Housing Action Council.
+
+For residential rent assumptions, market rents are based on comparable residential properties in
+the Village of Irvington area. Affordable rents are set based on guidelines from U.S. Department of
+Housing and Urban Development (HUD). Retail rents are based on market averages and
+recommendations from mixed-use developers in the Westchester area.2​
+
+Table 1-7: Financial Analysis - Assumptions
+
+   Cash on cash hurdle rate   2.00%
+   Vacancy Rate (Residential)   5.00%
+   Vacancy Rate (Commercial)   10.00%
+   Operating Expenses (Opt 1)   40%
+   Operating Expenses (Opt 2) - per unit   $10,000
+   Operating Expenses (Opt 2 - Comm.)   6%
+   Debt Service Coverage Ratio (Opt 1)   1.25
+   Debt Service Coverage Ratio (Opt 2)   1.15
+   Interest Rate (Opt 1)   7.0%
+   Interest Rate (Opt 2)   6.0%
+   Amortization Period (Opt 1)   30 Years
+   Amortization Period (Opt 2)   40 Years
+   Market cap rate (Opt 1)   6.5%
+   Market cap rate (Opt 2)   7%
+   Total Developer Fee (Opt 2)   15.0%
+
+2
+ CoStar data sets average retail rents for all of Westchester at $42.16 per square foot. A representative at
+WBP suggested that this was high based on their experience developing similar properties, and
+recommended that we not go much higher than $30 per square foot. Given the quality of retail in Irvington
+and placement of the sites, we applied a 15% reduction to the CoStar number to bring our assumption to
+$35.84 per square foot across all five sites
+
+   8 of 31
+
+Page 11 of 43
+
+[page 12]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 1-8: Residential and Retail Rent Assumptions
+
+Unit Type   1 BDRM   2 BDRM
+Household Size / Unit   2   3
+SF Per Unit (Market Rate)   700   900
+Market Rate Monthly Rent   $3,623   $4,358
+80% AMI - Max Monthly Rent   $2,715   $3,054
+60% AMI - Max Monthly Rent   $2,035   $2,290
+50% AMI - Max Monthly Rent   $1,697   $1,909
+30% AMI - Max Monthly Rent   $1,019   $1,145
+Market Rate Annual Rent   $43,470   $52,299
+80% AMI - Annual Rent   $32,580   $36,648
+60% AMI - Annual Rent   $24,420   $27,480
+50% AMI - Annual   $20,364   $22,908
+30% AMI - Annual   $12,228   $13,740
+Retail   $35.84 per square foot
+
+9 of 31
+
+Page 12 of 43
+
+[page 13]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+2. Findings: Economic Impact Analysis
+2.1 Economic Impact Analysis Terminology
+To help clarify discussion within this memo of the economic impact analysis, Table 2-1 helps
+define common terms and sources used by the Input-Output model.
+ Table 2-1: Common Economic Impact Analysis Terms
+
+ Jobs [40-hour FTE]   The number of full-time equivalent (FTE) positions supported by the project,
+   standardized to a 40-hour workweek for 52 weeks in a year. Job estimates include
+   both full-time and part-time employment converted to an equivalent number of
+   full-time positions and encompass direct, indirect, and induced employment effects
+   where applicable.
+
+ Job-Years   For spending that is modeled over multiple years, ‘job-years’ represent a total number
+   of annual FTEs. For example, a 10 job-years over a 2-year construction timeline are
+   equivalent to both 5 jobs supported for 2-years or 8 jobs supported in year 1 and 2
+   jobs supported in year 2
+
+ Labor Incomes   The total earnings associated with employment supported by the project, including
+   wages and salaries, employer-paid benefits, and income earned by self-employed
+   individuals.
+
+ Worker Compensation   The portion of labor income paid to employees, consisting of wages, salaries, and
+   employer-provided benefits such as health insurance, retirement contributions, and
+   payroll taxes. Worker compensation excludes income earned by proprietors or
+   self-employed individuals.
+
+ Economic Output   The total value of economic activity generated by the project, representing the sum of
+   all industry sales or business revenues supported through direct, indirect, and induced
+   effects. Economic output reflects the broadest measure of economic impact and
+   includes both intermediate business purchases and value added.
+
+ Direct   Economic activity generated by the project itself, including on-site construction
+   expenditures, operational spending, employment, and labor income directly
+   attributable to the development and operation of the project.
+
+ Indirect   Economic activity generated through purchases made by businesses directly involved
+   with the project from their suppliers and vendors. These impacts capture supply chain
+   effects as businesses procure goods and services needed to support project-related
+   activities.
+
+ Induced   Economic activity generated when employees supported by the direct and indirect
+   impacts spend their earnings on household goods and services, thereby supporting
+   additional employment, labor income, and business activity throughout the regional
+   economy.
+
+10 of 31
+
+Page 13 of 43
+
+[page 14]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+2.2 Impacts Summary
+Tables 2-2 and 2-3 provide a detailed breakdown of the economic impacts supported within the
+Village of Irvington. Results are provided by site and in total for both development programs. In
+producing economic impacts, IMPLAN describes both created and supported economic activity.
+
+Created Impacts
+
+Created economic activity is new to the economy. Examples include the direct operations staffing
+of new retail space and the resulting compensation and taxes. Induced and indirect economic
+effects often involve a mix of created and supported economic output.
+
+Supported Impacts
+
+Supported economic activity describes economic output that serves to sustain existing jobs or
+spending. Examples include the direct job creation of construction spending- these jobs are
+temporary to the timeline of construction, and support existing labor's ability to continue working
+in construction trades. ​
+​
+Another example is the economic effects of residents to the new units- without knowing if these
+residents would be completely new to the Village or Irvington’s economy or simply relocated, the
+economic output of this event can only be said to support the resulting jobs and taxes created by
+these households.
+
+Construction Impacts
+
+Over the 3-year construction timeline, spending will support a range of 307 to 330 direct
+job-years and create or support 1 indirect and induced job-years related to supply chain and
+business transactions within the Village of Irvington. Induced and Indirect effects are more
+prevalent in county-wide results, as Westchester as a whole has more capacity to absorb supply
+chain and business transactions related to construction activity.
+
+Based on job postings and Bureau of Labor Statistics analytics, the local supply of construction
+labor for the development of the five sites is not anticipated to exceed the regional ability to supply
+workers. The economic output and jobs are slightly higher for Development Program 2 due to the
+higher soft costs.
+
+11 of 31
+
+Page 14 of 43
+
+[page 15]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 2-2: Village of Irvington: Construction Impacts
+(Dollar amounts in constant 2026 dollars)
+
+   Development Program 1   Development Program 2
+
+Site   Impacts   Economic   Job-years   Employee   Economic   Job-years   Employee
+   Output   Supported   Compensation   Output   Supported   Compensation
+   (FTE)
+
+DPW   Direct   $46,800,000   163   $16,361,778   $50,400,000   175   $18,204,424
+
+   Indirect   $203,030   1   $44,850   $212,385   1   $48,047
+
+   Induced   $194,138   0   $1,291   $221,592   0   $1,473
+
+   Total   $47,197,168   164   $16,407,918   $50,833,977   176   $18,253,944
+
+Library   Direct   $18,200,000   64   $6,362,914   $19,600,000   68   $7,079,498
+
+   Indirect   $78,127   0   $17,201   $81,752   0   $18,441
+
+   Induced   $75,488   0   $502   $86,163   0   $573
+
+   Total   $18,353,615   64   $6,380,616   $19,767,915   68   $7,098,512
+
+Astor   Direct   $9,750,000   34   $3,408,704   $10,500,000   37   $3,792,588
+
+   Indirect   $41,594   0   $9,132   $43,424   0   $9,765
+
+   Induced   $40,438   0   $269   $46,156   0   $307
+
+   Total   $9,832,032   34   $3,418,105   $10,589,580   37   $3,802,660
+
+Rec   Direct   $7,150,000   25   $2,499,716   $7,700,000   27   $2,781,231
+Center
+   Indirect   $30,339   0   $6,639   $31,729   0   $7,132
+
+   Induced   $29,654   0   $197   $33,847   0   $225
+
+   Total   $7,209,993   25   $2,506,553   $7,765,576   27   $2,788,590
+
+Fire   Direct   $5,850,000   20   $2,045,222   $6,300,000   22   $2,275,553
+
+   Indirect   $24,784   0   $5,423   $25,955   0   $5,835
+
+   Induced   $24,262   0   $161   $27,693   0   $184
+
+   Total   $5,899,046   20   $2,050,807   $6,353,648   22   $2,281,572
+
+Total   Direct   $87,750,000   307   $30,678,333   $94,500,000   330   $34,133,295
+Program
+   Indirect   $377,874   1   $83,246   $395,245   1   $89,220
+
+   Induced   $363,980   0   $2,420   $415,451   0   $2,762
+
+   Total   $88,491,854   308   $30,763,999   $95,310,697   331   $34,225,277
+
+12 of 31
+
+Page 15 of 43
+
+[page 16]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 2-3: Rest of Westchester County: Construction Impacts
+ (Dollar amounts in constant 2026 dollars)
+
+   Development Program 1   Development Program 2
+
+ Site   Impacts*   Economic   Job-years   Employee   Economic   Job-years   Employee
+   Output   Supported   Compensation   Output   Supported   Compensation
+   (FTE)
+
+ DPW   Total   $18,092,327   70   $5,713,641   $19,670,438   76   $6,215,680
+
+ Library   Total   $7,031,499   27   $2,220,542   $7,645,360   29   $2,415,879
+
+ Astor   Total   $3,764,464   15   $1,188,777   $4,092,683   16   $1,293,191
+
+ Rec   Total   $2,758,647   11   $871,139   $2,999,656   12   $947,836
+ Center
+
+ Fire   Total   $2,256,338   9   $712,528   $2,453,258   9   $775,182
+
+ Total   Total   $33,903,275   131   $10,706,628   $36,861,395   142   $11,647,769
+ Program
+
+ Impacts include Indirect and Induced effects; Direct effects are zero outside of the immediate location of activity
+
+Operations Impacts
+
+Grounded in the staffing profiles of comparative cases for retail and property management, an
+estimated 89 jobs will be annually created and then annually supported for operations across all
+uses and the five sites. 88 of these jobs are for retail and property management, plus 1 additional
+direct job estimated from effects related to parking revenue. In total, these effects are expected to
+create a range of $23 to $24 million in economic output year to year within the Village of
+Irvington. Development Program 1 yields slightly higher economic output than Development
+Program 2.
+
+Alongside the direct economic effects, indirect and induced economic outputs are generated by
+the ripple effects of parking revenue, jobs and their resultant wages, and the households
+supported by the new housing provided by the development. Understanding there is no exact
+estimate of new residents to the Village of Irvington brought by the new units, these indirect and
+induced effects represent a mix of created and supported economy.
+
+Overall, the development is expected to support a range of $1 to $2.5 million in induced and
+indirect economic output within the Village of Irvington. Development Program 1 yields the
+higher value of induced and indirect output.
+
+13 of 31
+
+Page 16 of 43
+
+[page 17]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 2-4 Village of Irvington Economic Impact: Operations Impacts
+(Dollar amounts in constant 2026 dollars)
+
+   Development Program 1   Development Program 2
+
+Site   Impacts   Economic   Jobs   Employee   Economic   Jobs   Employee
+   Output   Supported   Compensation   Output   Supported   Compensation
+   (FTE)
+
+DPW   Direct   $8,032,628   35   $1,586,377   $8,018,348   35   $1,583,398
+
+   Indirect   $29,139   0   $7,857   $29,082   0   $7,842
+
+   Induced   $1,388,370   0   $3,760   $754,516   0   $3,156
+
+   Total   $9,450,137   35   $1,597,994   35
+   $8,801,946   $1,594,396
+
+Library   Direct   $4,496,283   20   $874,790   $4,489,143   20   $873,301
+
+   Indirect   $16,260   0   $4,508   $16,231   0   $4,500
+
+   Induced   $531,090   0   $1,437   $280,261   0   $1,231
+
+   Total   $5,043,632   20   $880,735   $4,785,635   20   $879,032
+
+Astor   Direct   $3,306,059   12   $554,672   $3,298,919   12   $553,182
+
+   Indirect   $12,311   0   $3,375   $12,282   0   $3,368
+
+   Induced   $207,860   0   $559   $120,003   0   $504
+
+   Total   $3,526,230   12   $558,606   $3,431,204   12   $557,054
+
+Rec   Direct   $2,734,586   8   $434,932   $2,727,445   8   $433,442
+Center
+   Indirect   $10,826   0   $2,890   $10,798   0   $2,883
+
+   Induced   $162,897   0   $442   $108,234   0   $449
+
+   Total   $2,908,309   8   $438,264   $2,846,477   8   $436,774
+
+Fire   Direct   $3,489,546   14   $632,897   $3,482,406   14   $631,407
+
+   Indirect   $12,631   0   $3,480   $12,602   0   $3,472
+
+   Induced   $162,995   0   $443   $108,332   0   $450
+
+   Total   $3,665,173   14   $636,819   $3,603,340   14   $635,329
+
+Total   Direct   $22,059,102   89   $4,083,666   $22,016,262   89   $4,074,729
+Program
+   Indirect   $81,167   0   $22,111   $80,995   0   $22,064
+
+   Induced   $2,453,212   0   $6,641   $1,371,345   0   $5,791
+
+   Total   $24,593,481   89   $4,112,418   $23,468,602   89   $4,102,585
+
+14 of 31
+
+Page 17 of 43
+
+[page 18]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 2-5 Rest of Westchester Economic Impact: Operations Impacts
+ (Dollar amounts in constant 2026 dollars)
+
+   Development Program 1   Development Program 2
+
+ Site   Impacts   Economic   Jobs   Employee   Economic   Jobs   Employee
+   Output   Supported   Compensation   Output   Supported   Compensation
+   (FTE)
+
+ DPW   Total   $5,583,339   21   $1,360,067   $5,561,203   21   $1,353,976
+
+ Library   Total   $3,209,478   12   $793,824   $3,200,240   12   $791,374
+
+Astor   Total   $2,459,537   9   $601,951   $2,454,400   9   $600,675
+
+ Rec   Total   $2,176,274   8   $523,085   $2,171,806   8   $522,009
+ Center
+
+ Fire   Total   $2,539,125   9   $624,535   $2,534,657   9   $623,460
+
+ Total   Total   $15,967,752   59   $3,903,461   $15,922,305   59   $3,891,494
+ Program
+
+Economic Impact: Fiscal Impacts
+
+Along with the creation of year-round and seasonal jobs, as well as increased spending across the
+two geographies of impact, the redevelopment of the five sites is expected to create significant tax
+outputs, as outlined in Tables 2-6 and 2-7. All tables below represent cumulative taxes over the
+construction and operations periods. Tax amounts represent a total of federal, state, county, and
+local taxes generated by the spending and economic activity occurring within the Village of
+Irvington. These fiscal impacts do not incorporate any assumptions related to possible tax
+incentives from the Town, County, State, or federal government.
+Economic activity within the Village of Irvington associated with the proposed development’s
+construction and operations phases is expected to generate approximately $7-$8 million in total
+tax revenue over the construction timeline and an additional $2.5 million in tax revenue from
+year-to-year full state operations. Development Program 2 yields slightly higher tax totals.
+Fiscal impacts include elements such as income tax, corporate, personal, and sales taxes, and
+property taxes. For the full definitions of the IMPLAN tax categories presented in this table, see
+Appendix.
+In the case of property taxes, the output amounts represent property taxes expected to be paid by
+the economic actors supporting the total output- for example, this may include the property taxes a
+construction company supported by these developments pays for its main office. Property taxes
+do not include any estimate of site-related property taxes paid from some future assessment. This
+element is instead covered by the Financial Analysis in the next section.
+
+   15 of 31
+
+Page 18 of 43
+
+[page 19]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 2-6: Village of Irvington Fiscal (Tax) Impacts by Project Phase (2026 Dollars)​
+ Dollar amounts in constant 2026 dollars
+
+   Development Program 1   Development Program 2
+
+ Impacts   Construction   Operations   Combined   Construction   Operations   Combined
+   Tax Revenue   Tax Revenue
+
+ Direct   $7,061,707   $2,353,644   $9,415,351   $7,786,946   $2,348,099   $10,135,045
+
+ Indirect   $44,450   $7,085   $51,534   $46,159   $7,069   $53,228
+
+ Induced   $45,360   $305,702   $351,062   $51,775   $171,087   $222,861
+
+ TOTAL   $7,151,518   $2,666,430   $9,817,947   $7,884,879   $2,526,255   $10,411,134
+
+   source: Karp Strategies’ IMPLAN modeling
+
+Table 2-7: Village of Irvington Steady State Operations Taxes by Tax Categories
+Dollar amounts in constant 2026 dollars- does not include construction phase
+
+ TAX CATEGORIES   Development Program 1   Development Program 2
+
+   FEDERAL
+
+ Social Insurance Tax- Employee Contribution   $259,134   $256,357
+
+ Social Insurance Tax- Employer Contribution   $231,010   $228,876
+
+ Personal Tax: Income Tax   $6,572   $4,605
+
+ OPI: Corporate Profits Tax   $120,005   $86,717
+
+ TOPI: Custom Duty   $28,340   $24,622
+
+ TOPI: Excise Taxes   $34,428   $29,912
+
+ Total Federal   $679,490   $631,089
+
+   STATE
+
+ TOPI: Sales Tax   $386,238   $335,572
+
+ OPI: Corporate Profits Tax   $68,253   $49,320
+
+ Personal Tax: Income Tax   $1,660   $1,172
+
+ Personal Tax: Motor Vehicle License   $23   $16
+
+ TOPI: Motor Vehicle License   $9,759   $8,479
+
+ Social Insurance Tax- Employee Contribution   $4,267   $4,228
+
+16 of 31
+
+Page 19 of 43
+
+[page 20]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Social Insurance Tax- Employer Contribution   $3,692   $3,658
+
+Personal Tax: Other Tax (Fish/Hunt)   $9   $7
+
+TOPI: Other Taxes   $64,634   $56,156
+
+Total State   $538,535   $458,607
+
+   COUNTY
+
+TOPI: Sales Tax   $216,686   $188,262
+
+TOPI: Property³ Tax   $163,046   $141,658
+
+TOPI: Other Taxes   $5,748   $4,994
+
+Total County   $385,480   $334,914
+
+   SUB-COUNTY (GENERAL)¹
+
+TOPI: Property³ Tax   $278,254   $241,753
+
+TOPI: Sales Tax   $50,189   $43,606
+
+TOPI: Special Assessments   $2,001   $1,739
+
+TOPI: Other Taxes   $30,489   $26,490
+
+Personal Tax: Income Tax   $29   $21
+
+Total Sub-County (General)   $360,963   $313,608
+
+   SUB-COUNTY (SPECIAL DISTRICTS)²
+
+TOPI: Property³ Tax   $698,817   $607,148
+
+TOPI: Sales Tax   $3,145   $2,732
+
+Total Sub-County (special)   $701,962   $609,881
+
+¹ Includes general taxes levied by city and township governments. Includes taxes on production and
+imports (TOPI) at the city or township level.
+² Includes additional taxes at the city or town level for special districts such as fire and public school
+districts.
+³ Property Tax as modeled by IMPLAN represents an estimate of property tax paid by the workers and
+businesses supported by the economic impacts. It does not represent newly generated property tax of
+the fully developed site.
+
+17 of 31
+
+Page 20 of 43
+
+[page 21]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+3. Findings: Financial Analysis
+
+ Overview of Financial Analysis
+
+The financial analysis provides top-line indicators on the feasibility and potential capital stack of
+developments using market-validated assumptions about vacancy, expenses, retail revenue, and
+public subsidies. We used a residual land value calculation (using a cash-on-cash hurdle rate for
+the market rate development and a deferred development fee assumption on the affordable
+development) as the baseline of the analysis, in addition to calculating yield-on-cost percentage
+and expected property taxes. The financial analysis also maps the potential subsidy from County,
+State, and Federal sources that support the ability of Development Program 2 to be 100%
+affordable.
+
+This financial analysis does not include any assumptions around whether the sites are disposed of
+via a land sale or long-term ground lease, nor does it include an assumption around sale price.
+This residual land value analysis can be used as a tool to understand the potential value of each
+site, and can help inform future discussions with potential developers. Terms of any future lease or
+sale agreement would be negotiated based on the ultimate development program and financing.
+
+Important Note: This financial analysis is preliminary and based on development and financing
+assumptions based on precedent projects in the Westchester County area, conversations with
+development experts, and information provided by the Village of Irvington.
+
+The input for remediation costs for the DPW site was based on an initial estimate provided by
+James J. Hahn Engineering, P.C. The remainder of the sites do not include the remediation cost,
+as remediation needs have not yet been assessed. All inputs should be confirmed with technical
+experts, developers, and policymakers working in the Westchester market before any further
+public policy and financing decisions are finalized.
+
+18 of 31
+
+Page 21 of 43
+
+[page 22]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+3.1 Financial Analysis Terminology
+To clarify the financial analysis discussion in this memo, Table 3-1 defines common terms and
+sources used by the residual land value model.
+ Table 3-1: Common Financial Analysis Terms
+
+ Area Median Income (AMI)   The median household income for a defined geographic area (for the purposes of this
+   analysis, Westchester County), published by HUD and adjusted for household size.
+   AMI is used to establish income limits for affordable housing units and determine
+   eligibility and rents for income-restricted tenants.
+
+ Development Costs   Hard costs are the direct physical construction costs of a project, such as labor,
+   materials, site remediation, site development, and building systems. Soft costs are
+   non-construction expenses associated with development, such as architecture,
+   engineering, permitting, financing, insurance, marketing, and other professional fees.
+
+ Debt Service Coverage   A measure of a property's ability to generate sufficient operating income to cover debt
+ Ratio (DSCR)   payments, typically calculated as NOI divided by annual debt service. A higher DSCR
+   indicates greater cash flow available to meet debt obligations and lower lending risk.
+
+ Net Operating Income   The income generated by a property from its operations after deducting operating
+ (NOI)   expenses, but before debt service, taxes, depreciation, and capital expenditures. NOI
+   measures operating performance and is used to determine value and debt capacity.
+
+ Cash Flow   The amount of cash generated by a project after accounting for operating income and
+   expenses, capital expenditures, financing costs, and other cash inflows and outflows.
+
+ Cash on Cash Hurdle Rate   The minimum annual return required by an investor or developer to evaluate a project’s
+   feasibility. This analysis uses a 2% hurdle rate as a general indication of feasibility.
+
+Yield on Cost   Calculated as a property’s stabilized net operating income (NOI) divided by the total
+   project cost. The Yield on Cost is a basic measure of a developer’s total return on the
+   project. This indicator is a simple point-in-time snapshot that does not take into
+   consideration the capital structure or debt repayment, but it does give us a quick
+   comparison of development potential.
+
+ Residual Land Value   The maximum amount a developer can theoretically pay for land while still achieving
+   the project's required return, after accounting for development costs, financing,
+   revenues, and required profit or return. In this analysis, the 2% cash-on-cash hurdle
+   rate is used for the market rate development. A positive residual land value in this
+   analysis indicates that a project may be feasible with a nominal sale price paid to the
+   Village by a development team, or that value can be “captured” for other public good.
+   A negative residual land value in this analysis indicates that additional subsidy would
+   be needed to make the project feasible.
+
+19 of 31
+
+Page 22 of 43
+
+[page 23]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+3.2 Findings Summary
+
+ Key Findings by Site and Development Program
+
+Tables 3-2 and 3-3 provide a detailed breakdown of total development costs, costs per unit, net
+operating income, developer equity required, residual land value, and total value including
+anticipated subsidy. Results are provided by site and in total for both development programs.
+These results illustrate the viability of the anticipated developments under the conditions outlined
+by the Village, incorporating funding and financing sources that may be available.
+
+Using the development costs based on BBB’s initial estimate and rents based on a handful of
+comps in the area, Development Program 1 does not result in positive residual land value. This is
+largely due to the high per-unit development costs and operating expenses (including taxes).
+However, for all sites in Development Program 2, the total value becomes positive when we
+consider potential public subsidies (further explained below in the site-by-site analysis). Both
+analyses are sensitive to changes in development costs and rents, and will likely change over time.
+The Program 1 negative land value does not indicate that developers would not be interested in
+exploring a market rate development option, but it does reflect a challenging development
+environment, and the Village may be asked to explore other public subsidy or partnership options.
+
+Important Notes: For Development Program 2, we are assuming the project will receive the
+maximum award available across LIHTC and NYS funding programs. Some of these programs are
+structured as gap funding, so the ultimate subsidy will not result in as large of a positive residual
+land value. For LIHTC, we have assumed a 4% credit as the 9% is much more competitive. Future
+developers may propose to go after the 9%, and may make unit or programmatic adjustments
+(such as adding supportive housing) to make the project more competitive.
+
+The Westchester Housing Flex Fund is currently closed. However, based on conversations with
+real estate and housing experts, it is assumed that the fund will be renewed. If the fund is not
+renewed, the public subsidy amount for Program 2 will decrease by approximately
+$464,000-$3,400,000 per site.
+
+This analysis did not incorporate Westchester County’s Housing Implementation Fund. However, it
+is likely that there may be some infrastructure and site preparation needs that may be covered by
+the Implementation Fund, and that should be further studied once a development decision has
+been made. As an important note, the Housing Implementation Fund is for any public
+infrastructure project that prepares a site for housing, and does not go towards environmental
+remediation. It is given as a credit back to the municipality, not directly to a developer.
+
+However, if the site is tested and determined to be a brownfield by the New York State Department
+of Environmental Conservation, this could make available additional remediation funding currently
+not contemplated as part of this financial analysis.
+
+This analysis does not consider the municipal costs of increased services to support the housing,
+such as school costs.
+
+   20 of 31
+
+Page 23 of 43
+
+[page 24]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 3-2: Summary of Costs, Income, Land Value, and Yield on Cost
+
+   DPW   Library   Astor   Rec Center   Fire
+Dev.
+Program   1   2   1   2   1   2   1   2   1   2
+Total Units   68   84   26   33   10   14   8   12   8   12
+Total
+Development
+Cost   $48.6 M   $52.2 M   $18.2 M   $19.6 M   $9.75 M   $10.5 M   $7.4 M   $7.95 M   $6.1 M   $6.55 M
+Development
+Cost per Unit   $715,000   $621,700 $700,000 $593,900 $975,000 $750,000 $925,000 $662,500   $762,500 $545,800
+
+Net
+Operating
+Income   $1.81 M   $1.19M $712,622 $505,600 $278,492 $195,800 $224,027 $186,800   $259,863 $247,400
+Land Value
+with Subsidy   -$12.41 M   $4.97 M -$3.93 M   $5.34 M   -$4.17 M $954,900   -$2.91 M   $1.50 M -$897,409   $2.80 M
+Yield on Cost   3.72%   2.28%   3.92%   2.58%   2.86%   1.86%   3.03%   2.35%   4.26%   3.78%
+
+21 of 31
+
+Page 24 of 43
+
+[page 25]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 3-3: DPW Site - Detailed Financial Analysis​
+
+Base Development Information   Dev Opt 1   Dev Opt 2
+Total Units   68   84
+# Units @ 30% AMI   -   17
+# Units @ 50% AMI   -   34
+# Units @ 60% AMI   7   -
+# Units @ 80% AMI   -   33
+Retail SF   7,500   7,500
+
+Uses of Funds   Dev Opt 1   Dev Opt 2
+Remediation   $820,000   $820,000
+Land development   $1,000,000   $1,000,000
+Building construction/hard costs   $36,000,000   $36,000,000
+Soft Costs   $10,800,000   $14,400,000
+Total Development Cost   $48,620,000   $52,220,000
+
+Hard Cost per Unit   $529,412   $428,571
+Development Cost per Unit   $715,000   $621,667
+
+Sources of Funds   Dev Opt 1   Dev Opt 2
+
+4% Low-Income Housing Tax Credit (LIHTC)   $0   $14,507,723
+
+HCR New Construction Program   $0   $11,760,000
+
+HCR Homes for Working Families   $0   $4,000,000
+
+Westchester Housing Flex Fund II   $0   $3,408,000
+
+Total Debt   $18,121,204   $15,685,919
+Required Equity (Opt 1) / Deferred Developer
+Fee (Opt 2)   $18,084,123   $7,833,000
+
+Total Supported Capital   $36,205,327   $23,518,919
+
+Total Sources w/ Public Funding   $57,194,643
+
+Key Financial Indicators   Dev Opt 1   Dev Opt 2
+Residual Land Value   -$12,414,673   -$28,701,081
+Total Value w/ Public Funding   $4,974,643
+Equity from Developer   $18,084,123
+Deferred Developer Fee   $7,833,000
+Yield on Cost   3.72%   2.28%
+
+22 of 31
+
+Page 25 of 43
+
+[page 26]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 3-4: Library Site - Detailed Financial Analysis
+
+Base Development Information   Dev Opt 1   Dev Opt 2
+Total Units   26   33
+# Units @ 30% AMI   -   7
+# Units @ 50% AMI   -   13
+# Units @ 60% AMI   3   -
+# Units @ 80% AMI   -   13
+Retail SF   4,300   4,300
+
+Uses of Funds   Dev Opt 1   Dev Opt 2
+Remediation   $0   $0
+Land development   $0   $0
+Building construction/hard costs   $14,000,000   $14,000,000
+Soft Costs   $4,200,000   $5,600,000
+Total Development Cost   $18,200,000   $19,600,000
+Hard Cost per Unit   $538,462   $424,242
+Development Cost per Unit   $700,000   $593,939
+
+Sources of Funds   Dev Opt 1   Dev Opt 2
+4% Low-Income Housing Tax Credit (LIHTC)   $0   $5,381,016
+HCR New Construction Program   $0   $4,620,000
+
+HCR Homes for Working Families   $0   $4,000,000
+Westchester Housing Flex Fund II   $0   $1,336,000
+
+Total Debt   $7,140,836   $6,659,042
+Required Equity (Opt 1) / Deferred Developer
+Fee (Opt 2)   $7,126,225   $2,940,000
+
+Total Supported Capital   $14,267,061   $9,599,042
+Total Sources w/ Public Funding   $24,936,058
+
+Key Financial Indicators   Dev Opt 1   Dev Opt 2
+Residual Land Value   -$3,932,939   -$10,000,958
+Total Value w/ Public Funding   $5,336,058
+Equity from Developer   $7,126,225
+Deferred Developer Fee   $2,940,000
+Yield on Cost   3.92%   2.58%
+
+23 of 31
+
+Page 26 of 43
+
+[page 27]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 3-5: Astor Site - Detailed Financial Analysis​
+
+Base Development Information   Dev Opt 1   Dev Opt 2
+Total Units   10   14
+# Units @ 30% AMI   -   4
+# Units @ 50% AMI   -   5
+# Units @ 60% AMI   1   -
+# Units @ 80% AMI   -   5
+Retail SF   1,700   1,700
+
+Uses of Funds
+Remediation   $0   $0
+Land development   $0   $0
+Building construction/hard costs   $7,500,000   $7,500,000
+Soft Costs   $2,250,000   $3,000,000
+Total Development Cost   $9,750,000   $10,500,000
+
+Hard Cost per Unit   $750,000   $535,714
+Development Cost per Unit   $975,000   $750,000
+
+Sources of Funds
+4% Low-Income Housing Tax Credit (LIHTC)   $0   $2,982,933
+HCR New Construction Program   $0   $1,960,000
+
+HCR Homes for Working Families   $0   $1,750,000
+Westchester Housing Flex Fund II   $0   $608,000
+
+Total Debt   $2,790,629   $2,579,016
+Required Equity (Opt 1) / Deferred Developer
+Fee (Opt 2)   $2,784,919   $1,575,000
+
+Total Supported Capital   $5,575,548   $4,154,016
+
+Total Sources w/ Public Funding   $11,454,949
+
+Key Financial Indicators
+Residual Land Value   -$4,174,452   -$6,345,984
+Total Value w/ Public Funding   $954,949
+Equity from Developer   $2,784,919
+Deferred Developer Fee   $1,575,000
+Yield on Cost   2.86%   1.86%
+
+24 of 31
+
+Page 27 of 43
+
+[page 28]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 3-6: Rec Center Site - Detailed Financial Analysis​
+
+Base Development Information   Dev Opt 1   Dev Opt 2
+Total Units   8   12
+# Units @ 30% AMI   -   3
+# Units @ 50% AMI   -   4
+# Units @ 60% AMI   1   -
+# Units @ 80% AMI   -   5
+Retail SF   1,600   1,600
+
+Uses of Funds
+Remediation   $0   $0
+Land development   $250,000   $250,000
+Building construction/hard costs   $5,500,000   $5,500,000
+Soft Costs   $1,650,000   $2,200,000
+Total Development Cost   $7,400,000   $7,950,000
+
+Hard Cost per Unit   $687,500   $458,333
+Development Cost per Unit   $925,000   $662,500
+
+Sources of Funds
+4% Low-Income Housing Tax Credit (LIHTC)   $0   $2,153,306
+HCR New Construction Program   $0   $1,680,000
+
+HCR Homes for Working Families   $0   $1,500,000
+Westchester Housing Flex Fund II   $0   $464,000
+
+Total Debt   $2,244,865   $2,459,653
+Required Equity (Opt 1) / Deferred Developer
+Fee (Opt 2)   $2,240,272   $1,192,500
+
+Total Supported Capital   $4,485,137   $3,652,153
+
+Total Sources w/ Public Funding   $9,449,458
+
+Key Financial Indicators
+Residual Land Value   -$2,914,863   -$4,297,847
+Total Value w/ Public Funding   $1,499,458
+Equity from Developer   $2,240,272
+Deferred Developer Fee   $1,192,500
+Yield on Cost   3.03%   2.35%
+
+25 of 31
+
+Page 28 of 43
+
+[page 29]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Table 3-7: Fire Site - Detailed Financial Analysis​
+
+Base Development Information   Dev Opt 1   Dev Opt 2
+Total Units   8   12
+# Units @ 30% AMI   -   3
+# Units @ 50% AMI   -   4
+# Units @ 60% AMI   1   -
+# Units @ 80% AMI   -   5
+Retail SF   3,600   3,600
+
+Uses of Funds
+Remediation   $0   $0
+Land development   $250,000   $250,000
+Building construction/hard costs   $4,500,000   $4,500,000
+Soft Costs   $1,350,000   $1,800,000
+Total Development Cost   $6,100,000   $6,550,000
+
+Hard Cost per Unit   $562,500   $375,000
+Development Cost per Unit   $762,500   $545,833
+
+Sources of Funds
+
+4% Low-Income Housing Tax Credit (LIHTC)   $0   $1,464,349
+
+HCR New Construction Program   $0   $1,680,000
+
+HCR Homes for Working Families   $0   $1,500,000
+
+Westchester Housing Flex Fund II   $0   $464,000
+
+Total Debt   $2,603,960   $3,258,217
+Required Equity (Opt 1) / Deferred Developer
+Fee (Opt 2)   $2,598,632   $982,500
+Total Supported Capital   $5,202,591   $4,240,717
+Total Sources w/ Public Funding   $9,349,066
+
+Key Financial Indicators
+Residual Land Value   -$897,409   -$2,309,283
+Total Value w/ Public Funding   $2,799,066
+Equity from Developer   $2,598,632
+Deferred Developer Fee   $982,500
+Yield on Cost   4.26%   3.78%
+
+26 of 31
+
+Page 29 of 43
+
+[page 30]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Property Tax Analysis
+
+Tables 3-9, 3-10, and 3-11 provide a breakdown of projected local taxes for each development
+program. For Program 1, taxes are based on an assumed market capitalization rate of 6.5% for
+Westchester County and current tax rates per $1000 of assessed value as laid out in Table 3-8.
+
+For Development Program 2, we have assumed the future developer will seek a
+Payment-in-Lieu-of-Taxes (PILOT) agreement in order to facilitate the development, which is now
+the common practice across Westchester County. For this analysis, we have assumed a flat 50%
+abatement based on the assessed residential property value, which is calculated based on the
+actual income from the regulated affordable units. 50% supports the overall project financials, and
+is slightly lower than recent PILOT agreements in the area. Whether a developer seeks an Article 11
+abatement or PILOT through the Westchester IDA, the impact on the local “tax” payments and the
+overall financial model remains largely the same, as they would both use the same income-based
+methodology for regulated affordable housing. While commercial taxes are combined with
+residential taxes in our Program 1 analysis, Program 2 requires a separation of tax values, since a
+PILOT agreement will only apply to the residential portion of the property.
+
+Westchester IDA also offers sales tax exemptions and mortgage recording tax exemptions for
+some projects. As not enough information on both potential sales tax and mortgage recording
+payments is available at the time of this analysis, those benefits have not been included.
+
+Important note: PILOT agreements are always negotiated between a developer and the local
+municipality. The 50% value is illustrative for this analysis and based on a reasonable estimate of
+need for the subject developments, but is not intended to be a set value agreed upon by a future
+developer and the Village of Irvington. Additionally, PILOTs are typically not a set rate, but
+escalate over time. Given the residual land value’s “moment in time” analysis, the 50% abatement
+represents what would be the average abatement amount over the course of the PILOT’s life cycle.
+
+Table 3-8: Projected Local Property Tax Assumptions3
+
+Market cap rate   6.5%
+Affordable cap rate   7%
+
+Per $1000 of assessed value:
+Village Tax Rate   $7.2806
+School District Tax Rate   $18.70
+Town of Greenburgh (inside Villages)   $0.462783
+County Refuse Disposal District #1   $0.283940
+Saw Mill Valley Sewer   $0.595732
+Westchester County Tax   $2.356398
+
+3
+ Tax values are based on the FY2026-27 Village of Irvington Budget; Westchester County’s 2025/2026
+School District Tax Rates; and Town of Greenburgh’s Schedule of Assessments and Tax Rates
+
+   27 of 31
+
+Page 30 of 43
+
+[page 31]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+​
+Table 3-9: Projected Local Property Taxes by Site, under Development Program 1​
+
+Site   DPW   Library   Astor   Rec Center   Fire
+Assessed Value   $27,821,728   $10,963,422   $4,284,491   $3,446,572   $3,997,895
+Village Taxes   $202,559   $79,820   $31,194   $25,093   $29,107
+School District Taxes   $520,266   $205,016   $80,120   $64,451   $74,761
+Town of Greenburgh
+Taxes (combined)   $102,908   $40,552   $15,848   $12,748   $14,788
+Total Property Taxes   $825,734   $325,388   $127,161   $102,292   $118,655
+
+Table 3-10: Projected Payments-in-Lieu-of-Taxes by Site, under Development Program 2​
+
+Site   DPW   Library   Astor   Rec Center   Fire
+Assessed Value   $11,358,409   $4,423,086   $1,700,665   $1,629,574   $1,629,574
+Village Taxes   $41,348   $16,101   $6,191   $5,932   $5,932
+School District Taxes   $106,201   $41,356   $15,901   $15,237   $15,237
+Town of Greenburgh
+Taxes (combined)   $21,007   $8,180   $3,145   $3,014   $3,014
+Total PILOT
+Payments   $168,556   $65,637   $25,237   $24,183   $24,183
+
+Table 3-11: Projected Payments-in-Lieu-of-Taxes by Site, under Development Program 2
+(Commercial)​
+
+Site   DPW   Library   Astor   Rec Center   Fire
+Village Taxes   $16,608   $9,522   $3,764   $3,543   $7,972
+School District Taxes   $42,657   $24,457   $9,669   $9,100   $20,475
+Town of Greenburgh
+Taxes (combined)   $8,437   $4,837   $1,912   $1,800   $4,050
+Total PILOT
+Payments   $67,702   $38,816   $15,345   $14,443   $32,497
+
+28 of 31
+
+Page 31 of 43
+
+[page 32]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+4. Next Steps
+4.1 Using Analysis Results
+
+ Using Economic Impact Analysis Results
+
+The results of the economic impact analysis discussed in this memo capture the modeled benefits
+of the development of the five sites. Where the financial analysis helps answer the question, “How
+can this get done?,” an economic impact analysis helps answer the “Why get this done?” by
+quantifying the additional benefits beyond creating more high-quality housing.
+There is only a small difference in outputs between the development programs, with slightly
+higher soft costs for Development Program 2 attributable to administering the more complex
+financing required for affordable units. The overall economic benefit across both development
+programs stands at an approximate average of 100 annual construction jobs supported for three
+years, yielding between $7 and $8 million in Federal, State, County, and Local taxes, followed by
+an estimated 89 jobs created in perpetuity, with staff at the new developments and first-floor retail
+generating approximately $2.5 million in Federal, State, County, and Local taxes.
+These estimates represent solely the benefits reaped by approximately $24 million in combined
+economic activity (output) occurring directly in the Village of Irvington. Though not discussed in
+this memo, the ripple effects of this activity have further county-wide benefits that contribute to
+the Village of Irvington’s ability to be a good economic neighbor.
+Ultimately, economic impacts represent human stories. The jobs and activity created and
+supported by the development can be the difference between a local business’s good and bad
+year, or a person’s ability to stay in a trade or enter the job market. While these results capture the
+expected economic benefits of these projects, the financial analysis results outline the feasibility of
+completing each development program given the anticipated set of partnerships, market
+conditions, loans, and subsidies.
+
+Using Financial Analysis Results
+
+The results of this analysis highlight some of the challenges with developing property under
+current market conditions, but certainly should not be interpreted as a dead end for either
+development option. It is also not assumed that all sites would need to follow the same program,
+and ultimately the Village will determine the best way to phase and prioritize future projects.
+
+Currently, Development Program 1 appears challenging, with negative residual land values across
+all five sites and yield-on-costs, which average around the 3.5% mark, generally lower than what a
+market rate developer would look for. These lower residual land values are driven by high per-unit
+development costs, site preparation costs, and property taxes. These results are aligned with
+feedback received from one developer interviewed during the project, who noted that projects with
+
+   29 of 31
+
+Page 32 of 43
+
+[page 33]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+fewer than three to four stories of housing over retail are difficult to finance. It is important to note
+that building height is subject to the Village's zoning and view-shed review, and that other ways to
+increase unit counts, such as smaller units, were not tested. The Village of Irvington may need to
+consider additional public investments, such as subsidizing site preparation costs, if Development
+Program 1 is the preferred pathway forward.
+
+For Development Program 2, the mix of LIHTC equity, local and state subsidies, and an assumed
+PILOT agreement lead to more beneficial outcomes across all sites. Despite the lower rents and
+similar per-unit development costs, a fully affordable development scheme does not result in
+worse returns for a future developer due to the availability of public financing and funding
+programs. The PILOT agreement, which lowers operating expenses, is critical to achieving the
+financial feasibility demonstrated in Development Program 2. The 50% abatement used in this
+model should be considered a placeholder in order to understand the impact on project feasibility
+and payments back to the local municipality – the ultimate PILOT agreement will be negotiated
+between the future developer and the Village of Irvington and Town of Greenburgh.
+
+Additionally, as noted above, this analysis assumes each site receives the maximum subsidy award
+across the programs identified. This is likely overstating the public subsidies, as many programs
+are gap-funding mechanisms and will be structured specifically to not result in developer equity
+above the agreed-upon deferred developer fee.
+
+30 of 31
+
+Page 33 of 43
+
+[page 34]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+4.2 Next Steps for Village of Irvington
+Results from this financial analysis should inform but not be the only decision-making factor for
+future conversations around the redevelopment of these valuable public assets. The benefits of
+redevelopment extend beyond direct property tax implications, including the broader economic
+and tax benefits identified in our impact analysis, and the public policy goals of providing
+housing at specific income levels for current and future residents. There are other options to
+explore that could also increase development feasibility, such as the following:
+
+   ●​ Consider seeking additional subsidies at the local or state level that could support
+   bridging the current funding gap, such as covering site preparation costs.
+   ●​ Consider decreasing unit sizes for Development Program 1, as we have done for
+   Development Program 2, as long as the units will remain competitive in the local market.
+   ●​ Consider increasing building stories to increase unit counts, where contextually
+   appropriate with the Village of Irvington. This recognizes that added height would be
+   subject to any future zoning changes and the Village’s view-shed review.
+
+Following this fiscal analysis, the Village of Irvington should consider the following next steps:
+   ●​ Continue conversations with Westchester Industrial Development Agency (IDA), Town of
+   Greenburgh, and Westchester County regarding a potential PILOT agreement and
+   available funding programs.
+   ●​ Continue conversations with trusted development partners building affordable and
+   market rate housing in Westchester to better understand development assumptions and
+   opportunities within the current market.
+   ●​ Speak to commercial retail brokers in the area to confirm retail rental assumptions.
+
+31 of 31
+
+Page 34 of 43
+
+[page 35]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Appendix
+What is an Economic Impact Analysis?
+An economic impact analysis is a methodical approach used to quantify how a specific event,
+project, or policy change ripples through a region's economy. Rather than simply looking at the
+immediate dollars spent or jobs created, this analysis traces the cascading effects of economic
+activity across a defined geographic area, such as a county, state, or the entire nation. IMPLAN
+categorizes these economic contributions into three distinct layers: direct effects (the initial
+spending or hiring by the organization being analyzed), indirect effects (the business-to-business
+supply chain transactions triggered by that initial activity), and induced effects (the increased
+household spending that occurs when employees spend their earnings in the local economy).
+Together, these components reveal the comprehensive footprint of an economic driver, showing
+how a single dollar can multiply across various sectors.
+
+At the core of this methodology is Input-Output (I-O) modeling, which relies on the Leontief model
+as its foundational theoretical base. Developed by Nobel laureate Wassily Leontief, this
+mathematical framework conceptualizes an economy as a massive, interconnected matrix where
+the outputs of one industry serve as the inputs for another. IMPLAN leverages this Leontief-based
+structure to map out the precise relationships between different sectors and consumers within a
+specific region. By calculating these intricate inter-industry transactions, the model derives unique
+economic multipliers, allowing analysts to accurately predict how an injection of capital into one
+sector, such as manufacturing or tourism, will stimulate production, support jobs, and generate tax
+revenues across dozens of other industries.
+
+APPENDIX 1 of 9
+
+Page 35 of 43
+
+[page 36]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Tax Types in IMPLAN Software
+ Category   Type of Tax   Specific Taxes Included   Level of Government
+
+ Taxes on   Excise Tax   Air transportation, alcohol, biodiesel, cable, “Cadillac” tax   Federal
+ Production &   (high-cost employer-sponsored health insurance), charitable
+ Imports net   hospitals for failure to meet the community health needs,
+ of Subsidies   cigarettes, cell phone, coal, crude oil windfall profit,
+ (TOPI)   development impact, diesel, fuel, environmental, gas-guzzler,
+   gasoline, hazardous materials, health insurance, indoor
+   tanning, inspection fee, insurance receipts, jewelry, liquor,
+   medical devices, nuclear fuel, ozone-depleting chemicals,
+   pharmaceutical, public utilities (electric, gas, phone), refunds
+   (other than for alcohol and tobacco), satellite, tires, storage
+   fee, soda, telephone, tobacco, trucks, windfall profit, wireless
+
+   Custom Duty   Custom duties, export tax, import tax, tariff   Federal
+
+Sales Tax   Alcohol, amusement, bed, cigarettes, consumption, cosmetic   State, County, Sub
+   medical procedures, fuel, gallonage, gasoline, general sales,   County
+   gross receipts, hotel, insurance premium, internet, local
+   general, lodging, liquor, luxury, meals, occupancy, other
+   selective, parimutuels, plastic surgery, public utilities,
+   recycling, sin tax, state general, sewer, ticket, tobacco,
+   transfer, occupancy, resort, sin, turnover, use, utilities, waste
+   management, value added (VAT), vanity tax, water
+
+   Property Tax   Boats, business personal property, intangible property,   State, County, Sub
+   machinery and equipment, property, real estate, school   County
+
+   Motor Vehicle   License fees - business, license plates, operators license -   State, County, Sub
+   License   business, registration fees - business, vehicle license -   County
+   business
+
+   Severance Tax   Carbon dioxide, crude oil, natural gas, methane, severance,   State, County, Sub
+   timber, uranium   County
+
+   Other Taxes   Alcoholic beverage license, amusements license, business   State, County, Sub
+   license, business registration renewal, concession license,   County
+   corporation license, documentary fee, documentary and
+   stock transfer, fishing license, franchise tax, food and
+   beverage license fees, hunting license, gun license, mortgage
+   recording, Nonemployee Compensation (NEC), occupation
+   and business license, other license, permit, public utility
+   license, tourism license, stamp tax
+
+   Special   Fee, fine, special assessment, toll   State, County, Sub
+   Assessments   County
+
+Social   Employee   Disability, Children's Health Insurance Program (CHIP),   Federal, State,
+ Insurance   Contribution   estimated payments, Federal Insurance Contributions Act   County
+ Taxes   (FICA), IRA rollover, Medicare, Medicaid, non-qualified health
+   savings account distributions, Old Age Survivors and
+   Disability Insurance (OASDI), pay-as-you earn (PAYE),
+   pay-as-you-go (PAYG), penalty for underpayment of
+
+APPENDIX 2 of 9
+
+Page 36 of 43
+
+[page 37]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+estimated tax, retirement early withdrawal penalty, surtax,
+   Social Security, survivors, State Government Retirement
+
+   Employer   Disability, hospital, Children's Health Insurance Program   Federal, State,
+   Contribution   (CHIP), Federal Insurance Contributions Act (FICA), Federal   County
+   Unemployment Tax Act (FUTA), Medicaid, Medicare, Military
+   medical, Old Age, Survivors and Disability Insurance (OASDI),
+   payroll, pension, Social Security, State Government
+   Retirement, Federal Insurance Contributions Act (FICA), State
+   Unemployment Tax Act (SUTA), survivors, retirement,
+   Unemployment, Workers’ Compensation
+
+Corporate   Corporate   Corporate profits tax, corporate income tax, private   Federal, State,
+Taxes   Profits   enterprise tax, profits tax   County, Sub County
+
+Personal   Personal   Alternative Minimum, capital gain, dividend, income,   Federal, State,
+Taxes   Income Tax   individual income, interest income, Kiddie Tax (Tax on a   County, Sub County
+   Child's Investment and Other Unearned Income), personal
+   income, rental income, wage income, withholding
+
+   Motor Vehicle   Cars - personal, motor vehicle - personal   State, County, Sub
+   License   County
+
+Property Tax   Boats, vehicles, personal property, intangible property,   State, County, Sub
+   livestock   County
+
+   Other Tax   Dog license, fishing license, hunting license, other personal   State
+   license, pet license
+
+   Estate and Gift   Death, estate, gift, inheritance   Federal
+   Tax
+
+source: IMPLAN Methodology
+
+APPENDIX 3 of 9
+
+Page 37 of 43
+
+[page 38]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Full Staffing Profile By Site
+   DPW
+
+   Regional   Total Compensation
+Title   FTEs
+   Income   (Final Input)
+
+Retail
+
+Cashiers   8   $37,794   $302,352
+
+Stockers & Order Fillers   6   $40,431   $242,586
+
+Food Preparation Workers   2   $35,166   $70,332
+
+First-Line Supervisors of Food Preparation
+   2   $45,860   $91,720
+and Serving Workers
+
+Retail Salespersons   2   $35,260   $70,520
+
+Fast Food & Counter Workers   2   $35,206   $70,412
+
+Customer Service Representatives   1   $47,961   $47,961
+
+Bakers   1   $40,063   $40,063
+
+Butchers & Meat Cutters   1   $47,584   $47,584
+
+Packers & Packagers   1   $46,288   $46,288
+
+General & Operations Managers   1   $142,730   $142,730
+
+Residential
+
+Maintenance   2   57,488   $114,976
+
+Janitorial and Landscaping   3   41,128   $123,384
+
+First-Line Supervisors of Landscaping, Lawn
+   1   71,759   $71,759
+Service, and Groundskeeping Workers
+
+Property Manager   1   90,304   $90,304
+
+APPENDIX 4 of 9
+
+Page 38 of 43
+
+[page 39]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Library
+
+Regional   Total Compensation
+Title   FTEs
+   Income   (Final Input)
+
+Retail
+
+First-Line Supervisors of Retail Sales   1   $55,036   $55,036
+Workers
+
+Stockers and Order Fillers   4   $40,431   $161,724
+
+Retail Salespersons   4   $35,260   $141,040
+
+Cashiers   3   $37,794   $113,382
+
+Janitors and Cleaners   2   $41,128   $82,256
+
+Security Guard   1   $40,364   $40,364
+
+Customer Service Representatives   1   $47,961   $47,961
+
+Residential
+
+Maintenance   1   57,488   $57,488
+
+Janitorial   2   41,128   $82,256
+
+Property Manager   1   90,304   $90,304
+
+APPENDIX 5 of 9
+
+Page 39 of 43
+
+[page 40]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Astor
+
+Regional   Total Compensation
+Title   FTEs
+   Income   (Final Input)
+
+Retail
+
+Supervisors   1   $55,036   $55,036
+
+Stockers and Order Fillers   2   $40,431   $80,862
+
+Retail Salespersons   2   $35,260   $70,520
+
+Cashiers   2   $37,794   $75,588
+
+Janitors and Cleaners   2   $41,128   $82,256
+
+Residential
+
+Maintenance   1   57,488   $57,488
+
+Janitorial   1   41,128   $41,128
+
+Property Manager   1   90,304   $90,304
+
+APPENDIX 6 of 9
+
+Page 40 of 43
+
+[page 41]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Rec Center
+
+Regional   Total Compensation
+Title   FTEs
+   Income   (Final Input)
+
+Community Space
+
+Meeting, Convention, and Event Planner   1   71,106   $71,106.00
+
+Janitors and Cleaners   2   $41,128   $82,256.00
+
+Receptionists and Information Clerks   2   45,580   $91,160.00
+
+Residential
+
+Maintenance   1   57,488   $57,488
+
+Janitorial   1   41,128   $41,128
+
+Property Manager   1   90,304   $90,304
+
+APPENDIX 7 of 9
+
+Page 41 of 43
+
+[page 42]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Fire
+
+Regional   Total Compensation
+Title   FTEs
+   Income   (Final Input)
+
+Retail
+
+Supervisors   1   $55,036   $55,036
+
+Stockers and Order Fillers   3   $40,431   $121,293
+
+Retail Salespersons   2   $35,260   $70,520
+
+Cashiers   3   $37,794   $113,382
+
+Janitors and Cleaners   2   $41,128   $82,256
+
+Residential
+
+Maintenance   1   57,488   $57,488
+
+Janitorial   1   41,128   $41,128
+
+Property Manager   1   90,304   $90,304
+
+APPENDIX 8 of 9
+
+Page 42 of 43
+
+[page 43]
+Karp Strategies | Fiscal Analysis Memo: Village of Irvington Facilities Planning Project
+
+Complete Development Programs Overview
+
+Development Program 1 :   Development Program 2:
+   90% Market Rate, 10% Affordable   100% Affordable
+   Market
+   Rate
+   Units - Aff. Units   Aff. Units Aff. Units Aff. Units
+   Total Units   90%   - 10%   Total Units   @ 30% @ 50% @ 80%
+
+Tot Tot Tot
+   al  al  al
+   Retail /   Parking   30 50 80
+   Comm.   Spaces   Total   Resi.   2   2   2   Unit   Resi.   % % % 1   2   1   2   1   2   1   2
+Site   SF   (Total) Units GSF   GFA   1 BR BR   1 BR BR   1 BR BR   s   GFA   GFA   AMI AMI AMI BR   BR   BR   BR   BR   BR   BR   BR
+DPW   7,500   86   68 113,100 68,000   41   27   37   24   4   3   84 113,100 68,000   17   34   33   50   34   10   7   21   13   19   14
+
+Library   4,300   30   26 43,600 26,200   16   10   14   9   2   1   33 43,600 26,200   7   13   13   20   13   4   3   8   5   8   5
+
+Astor   1,700   12   10 23,500 13,600   6   4   5   4   1   0   14 23,500 13,600   4   5   5   9   5   2   2   3   2   4   1
+
+Recreation   1,600   10   8   16,800   11,200   5   3   4   3   1   0   12   16,800 11,200   3   4   5   7   5   2   1   3   1   2   3
+
+Fire   3,600   10   8   14,400   9,600   5   3   4   3   1   0   12 14,400   9,600   3   4   5   7   5   2   1   3   1   2   3
+TOTAL   120   73   47   64   43   9   4 155   34   60   61   93   62   20   14   38   22   35   26
+
+APPENDIX 9 of 9
+
+Page 43 of 43
