@@ -1,0 +1,1832 @@
+[page 1]
+1.
+
+3.
+
+5.
+
+6.
+
+8.
+
+10.
+
+il.
+
+12.
+
+13.
+
+14,
+
+15.
+
+16.
+
+DAFT
+
+AGENDA FOR BOARD OF TRUSTEES REGULAR MEETING
+VILLAGE OF IRVINGTON, NY
+MONDAY, DECEMBER 16, 2019 AT 7PM
+IRVINGTON VILLAGE HALL - TRUSTEES ROOM
+
+Call to order by Mayor Brian C. Smith
+
+Pledge of allegiance to the flag of the United States of America
+
+Announcements
+
+a. Public hearing to consider local laws amending the wireless telecommunications services
+facilities article of the Zoning Code and amending Chapter 114 (Fees and charges) of the
+Code with respect to fees for wireless telecommunications services facilities - Monday,
+January 6, 2020 at 7pm in Village Hall
+
+b. Check over $25K
+
+Correspondence
+
+a. Chet Morton
+
+b. Ann Acheson
+
+e. Katie Coughlin
+
+d. Joseph Clarke
+
+e. Ardsley Park Property Owners Association
+
+f. Matthiessen Park correspondence
+
+Public comment (please limit comments to no more than 3 minutes)
+
+Consent Agenda
+
+Public hearing to consider a local law amending the Irvington Code to put limitations on parking
+commercial vehicles
+
+Appointment of a Planning Board Chairperson
+
+Volunteer appointments to the Architectural Review Board
+Approval of Fire Department standard operating guidelines
+Approval to support the Route 9 Active Transportation Corridor Study
+Reports of boards, standing committees and officers
+Trustee Liaisons reports
+Village Administrator’s report
+
+Village Clerk-Treasurer’s report
+
+Village Attorney’s report
+
+Public comment (please limit comments to no more than 3 minutes)
+Review of action items
+
+Executive Session regarding Police personnel
+
+Adjournment
+
+[page 2]
+Ba
+
+LOCAL LAW __ OF 2019
+
+AMENDING THE WIRELESS TELECOMMUNICATIONS
+SERVICES FACILITIES ARTICLE OF THE ZONING CODE
+(raft December 4, 2019)
+
+Be it enacted by the Board of Trustees of the Village of Irvington as follows:
+
+Section 1:
+
+Section 224-105, Definitions, is hereby amended by adding the following new
+definitions:
+
+LARGE WIRELESS TELECOMMUNICATIONS SERVICES FACILITY — Any
+wireless telecommunications services facility that is not a small wireless facility.
+
+SMALL WIRELESS FACILITY — A wireless telecommunications services facility
+that meets each of the following conditions:
+
+A. The structure on which the facility is mounted:
+(1) Is 50 feet or less in height, or
+(2) Isno more than 10% taller than other adjacent structures, or
+
+(3) Is not extended to a height of more than 10% above its preexisting
+height as a result of the collocation of new antenna facilities; and
+
+B. Each antenna (excluding associated antenna equipment) is no more than
+thee cubic feet in volume; and
+
+Cc. All antenna equipment associated with the facility (excluding antennas)
+are cumulatively no more than 28 cubic feet in volume; and
+
+D. The facility does not require antenna structure registration under FCC
+rules; and
+
+E. The facility is not located on Tribal lands, as defined under 36 C.F.R.
+$800.16(x); and
+
+F. The facility does not result in human exposure to radio frequency
+radiation in excess of the applicable safety standards specified in the FCC
+rules.
+
+[page 3]
+Section 2:
+
+SUBSTANTIALLY INCREASE OR CHANGE THE PHYSICAL DIMENSIONS — A
+modification to a facility substantially increases or changes the facility if it meets
+any of the following criteria:
+
+A, For towers outside of public rights-of-way, it increases the height by more
+than 20 feet or 10%, whichever is greater; for towers in the rights-of-way
+and for all base stations, it increases the height of the tower or base
+station by more than 10% or 10 feet, whichever is greater;
+
+B. For towers outside of public rights-of-way, it protrudes from the edge of
+the tower more than 20 feet, or more than the width of the tower structure
+at the level of the appurtenance, whichever is greater; for towers in the
+rights-of-way and for all base stations, it protrudes from the edge of the
+structure more than six feet;
+
+Cc. It involves installation of more than the standard number of new
+equipment cabinets for the technology involved, but not to exceed four
+cabinets;
+
+D. It entails any excavation or deployment outside the current site of the
+tower or base station;
+
+E. It would defeat concealment and/or stealth elements of the tower or base
+station; or
+
+F. It does not comply with prior conditions of the approval for the existing
+structure and/or site, unless the non-compliance is due to an increase that
+does not exceed the “substantial thresholds” above.
+
+Section 224-105, Definitions, is hereby amended as follows (new language in
+italics; deleted language stricken):
+
+WIRELESS TELECOMMUNICATIONS SERVICES FACILITY (WTSF) — A
+facility or structure used or designed or intended to be used ortsed to support and
+include antennas for WTS. A WTSF is a facility or structure intended for
+transmitting and/or receiving radio, television, cellular, paging or personal
+wireless telecommunications services or microwave telecommunications, but
+excludes facilities or structures used exclusively for fire, police and other dispatch
+telecommunications, private radio and television reception, private citizens bands,
+amateur radios and other similar telecommunications. A WTSF includes, without
+limit, antennas applied or affixed to the facade of a building or roof-mounted
+
+[page 4]
+Section 3:
+
+antennas, freestanding towers, monopoles, equipment shelters, and similar
+structures that employ camouflage technology, and including, but not limited to,
+structures such as a church steeple, water tower, flagpole, sign, or combination
+thereof or other similar structures intended to mitigate the visual impact of an
+antenna or the functional equivalent of such. Both small wireless facilities and
+large wireless telecommunications services facilities are wireless
+telecommunications services facilities.
+
+Section 224-106 is hereby amended to read as follows (deleted language stricken;
+new language in italics):
+
+i 5 hattapo! HWESF oN iat 5 shalt
+t +untess-the Plannine-Board-makes-the-fimdines-in-writing-thatth
+
+fication falfttts-ait-of tt : itof : thi
+articte:
+
+§ 224-106. Permits for wireless telecommunications services facilities.
+
+A, Except as otherwise provided by this section, no person shall be permitted
+to site, place, build, construct, or modify a wireless telecommunications
+services facility without having first obtained from the Planning Board a
+special use permit.
+
+B. Notwithstanding any provision to the contrary, if a proposed modification
+to a facility does not substantially increase or change the physical
+dimensions of the facility, a special use permit is not required, but the
+modification requires approval by the Building Inspector. The Building
+Inspector shall refer the application to the Village’s WISF consultant and
+the Village Attorney for evaluation of compliance with the requirements of
+this Article XXI.
+
+C. Repair and/or maintenance (not including upgrades and replacements) of
+an existing wireless telecommunications services facility shall not require
+a special use permit. Upgrades and replacements require a special use
+permit.
+
+D. Site development plan approval (§§ 224-66 et seq.) is required for any
+new building or structure, including an equipment cabinet.
+
+[page 5]
+Section 4:
+
+Section 5:
+
+Section 224-107 is hereby amended to read as follows (deleted language stricken;
+new language in italics):
+
+§ 224-107. Compliance required.
+
+A.
+
+Except as provided, no special use permit for a wireless
+telecommunications services facility shall be granted unless the Planning
+Board finds that the application meets all of the requirements of this
+article and all other applicable regulations. leeated-eonstructed-er;
+
+5 : y By smut : nae i
+
+Eton, exceE eee Peat are reremenrens pireieneiede
+
+° ae is ei ies ier ; of : str .
+regulations:
+
+The Planning Board may attach such conditions and safeguards to any
+permit as are, in its opinion, necessary to ensure initial and continued
+conformance to all applicable standards and requirements.
+
+No application shall be accepted and no permit shall be issued for a
+wireless telecommunications services facility where the Building Inspector
+has found, or there exists, a violation of the Code of the Village of
+Irvington and where such violation has not been corrected.
+
+Subsection (1) of § 224-108.A, Location priorities, is hereby amended to read as
+follows (deleted language stricken; new language in italics):
+
+A.
+
+Location priorities.
+
+(1) Notwithstanding any other provision of the Zoning Code or any
+other local law, WTSFs may be, subject to the provisions of this
+article, located in any zoning district. The owner of the property or
+properties proposed and the person seeking to install the WTSF
+(collectively, the “applicant”) shall seek permission from the
+Village to locate, site and erect the WTSF(s), including towers or
+other tall structures, in accordance with the following priorities,
+which shall be applied in order to effectuate the legislative intent of
+this article as specified in § 224-103. Generally, the following
+priorities shall be applied with No. 1 being the highest and No., 9
+being the lowest priority:
+
+[page 6]
+Section 6:
+
+Section 7:
+
+Priority
+Ranking Location
+
+iG Co-location on an existing telecommunications
+tower on Village-owned property
+
+2. For Small Wireless Facilities, existing utility poles
+3. Village-owned property, excluding Village Hall
+4. Co-location on a non-Village-owned site with
+
+existing telecommunications towers or structures
+containing existing telecommunications facilities
+
+5. Existing nonresidential structures greater than 20
+feet in height (above ground level)
+
+6. industriat-or-commerciatzonedistricts Business or
+Waterfront District
+
+7. Other nonresidential areas
+
+8. Existing residential structures under special permit
+
+for commercial use
+
+9. Existing residential structures more than five stories
+in height
+10. Other property in the Village, except no WTSF shall
+
+be located on any detached one-family dwelling,
+attached one-family dwelling, two-family dwelling,
+or any one-or two-family accessory structure.
+
+Subsections B and C of § 224-108 are hereby deleted and subsection D is re-
+designated as subsection B.
+
+Section 224-110, Setbacks, is hereby amended as follows (new language in
+italics):
+
+Except for Small Wireless Facilities on existing utility poles, all WTSFs and their
+equipment shelters shall comply with the building setback provisions of the
+
+[page 7]
+Section 8:
+
+zoning district in which the facility is located. It shall be demonstrated to the
+satisfaction of the Board that the proposed WTSF is set back adequately to
+prevent damage or injury resulting from icefall or debris resulting from failure or
+collapse of a WTSF or any part thereof, and to avoid and minimize all other
+impacts upon adjoining properties. In addition, the following setbacks shall be
+observed:
+
+7X To ensure public safety, the minimum distance from the base of any
+ground-mounted WTSF to any property line, road, habitable dwelling,
+business or institutional use, accessory structure or public recreation area
+shall be the height of the facility/structure, including antennas or other
+appurtenances. This setback is considered the "fall zone." Additional
+setbacks may be required by the Board to provide for the public safety.
+
+B. In the event that an existing structure or building is proposed as a mount
+for a WTSF, a fall zone shall be required unless the Board finds that a
+substantially better design will result from a reduced setback. In making
+such a finding, the Board shall consider both the visual and safety impacts
+of the proposed.
+
+Section 224-111 is hereby amended as follows (new language in italics; deleted
+language stricken):
+
+§224-111. Height Limitations.
+
+All WTSFs and their equipment shelters shall comply with the height provisions
+of the zoning district in which the facility is located. Notwithstanding the
+following height limitations, in no case shall a WTSF be higher than is reasonably
+necessary under contemporary technology for it to accomplish the purpose it is
+proposed to serve.
+
+A. The height of any antennas, or other associated equipment structurally
+mounted as part of a WTSF, shall not exceed by more than 15 feet the
+highest point of the existing structure on which such antennas or
+equipment are affixed.
+
+B. The maximum height of a WTSF is limited to 50 feet above ground level
+upon which the antenna is placed. The ground elevation may not be raised
+to increase the height of the WTSF.
+
+D. In the event that improving technologies permit the installation of smaller
+or lower antennas without degradation of their capabilities and without
+
+[page 8]
+Section 9:
+
+Section 10:
+
+Section 11:
+
+excessive replacement cost, the Planning Board may require installation of
+such upgraded facilities upon renewal of the special permit or if the WISF
+is being altered.
+
+Subsection C of §224-112, Design and visual mitigation, is hereby amended as
+follows (new language in italics; deleted language stricken):
+
+c.
+
+ittage: WISFs shall not materially alter or interfere with existing
+Hudson River views from residences or surrounding areas.
+
+Subsection G of §224-112, Design and visual mitigation, is hereby amended as
+follows (deleted language stricken):
+
+G.
+
+WTSFs shall be designed to blend as much as feasible into the
+surrounding environment through the use of color and camouflaging
+architectural treatment, except in instances where the color is dictated by
+federal or state authorities. Every WTSF shall be of colors and design that
+are compatible and harmonious to blend with the natural features,
+buildings and structures surrounding such WTSF. WFSFs-shattnot
+
+Section 224-114 is hereby amended as follows (new language in italics; deleted
+language stricken):
+
+§ 224-114. Operationat characteristics and maintenance.
+
+A.
+
+Unless otherwise superseded by the FCC, the design and use of the
+proposed WTSF, including its cumulative impact with other existing and
+approved WTSFs, shall be-certified-to conform with the maximum NIER
+exposure standards promulgated by the FCC, as amended. Fhis
+
+of Engineering-and-Technology Bulietin-65,as- amended. If new more
+
+[page 9]
+restrictive standards are adopted, the antennas shall be made to comply as
+soon as is practicable, failing which operation of the WISF may be
+terminated by the Village. The cost of compliance shall be borne by the
+owner and operator of the WTSF.
+
+B. Annual certification by a professional engineer specializing in electrical
+engineering certifying conformance with the applicable emissions
+standards and the requirements and conditions of conditional use permit
+approval shall be required. This certification shall include a report
+prepared in accordance with FCC Office of Engineering and Technology
+Bulletin 65, as amended.
+
+Cc. Certification by a professional engineer specializing in electrical
+engineering shall also be required prior to any modification of the WTSF
+or upon modification of the FCC standards.
+
+D. The Board may hire a qualified professional or recognized authority to
+review and report on such initial and annual certification report, the cost of
+which shall be reimbursed by the applicant.
+
+E. Any violation of the emissions standards shall be reported to the Board
+and shall require immediate discontinuation and correction of the use
+responsible for the violation. Any such violation of these requirements of
+this article or the conditions of conditionat special use permit approval
+shall be deemed to be an offense punishable by fine in accordance with
+this article.
+
+F, No WTSF shail interfere with public safety communications or the
+reception of broadband, television, radio or other communication services
+in the Village.
+
+G. WTSFs shall be maintained to ensure upkeep of the facility in order to
+promote the safety and security of Village residents. All maintenance
+activities shall utilize the best available technology for preventing failures
+and accidents.
+
+§224-H5-Neise:
+
+A. Noise-producing equipment shall be sited and/or insulated to conform to
+§148-4, Unnecessary noises, of the Code of the Village of Irvington.
+
+[page 10]
+Section 12:
+
+Section 13:
+
+Section 14:
+
+Section 15:
+
+Sections 224-116 and 224-117 are hereby re-designated as §§ 224-115 and 224-
+116, respectively.
+
+A new section 224-117 is hereby added, to read as follows:
+
+Any special use permit for a WTSF that is proposed for Village-owned property or
+in the public right-of-way shall contain a condition with respect to
+indemnification. Such condition shall require the applicant to at all times defend,
+indemnify, protect, save, hold harmless and exempt the Village and its elected
+officials, officers, board members, employees, committee members, attorneys,
+agents and consultants from any and all penalties, damages, costs or charges
+arising out of any and all claims, suits, demands, causes of action, or award of
+damages, whether compensatory or punitive, or expenses arising therefrom,
+
+which might arise out of, or are caused by, the placement, construction, erection,
+modification, location, performance, use, operation, maintenance, repair,
+installation, replacement, removal or restoration of such facility; excepting,
+however, any portion of such claims, suits, demands, causes of action or award of
+damages as may be attributable to the negligent or intentional acts or omissions
+of the Village or its servants or agents. With respect to penalties, damages or
+charges referenced herein, reasonable attorneys’ fees, consultants’ fees, and
+expert witness fees are included in those costs that are recoverable by the Village.
+
+Section 224-118 (Insurance) is hereby amended by increasing the insurance
+requirement from $2,000,000 per occurrence to $5,000,000 per occurrence.
+
+Section 224-121 is hereby amended to read as follows (new language in italics;
+deleted language stricken):
+
+§ 224-121. Lease-agreement Legal interest in site.
+
+owned-by-a-party-other thar the applicant or the Village, a-copy ofthe
+tease-agreement-with the property-ownrer, togetherwith any subsequent
+
+‘iftcati : f-shattt idedtto-theB rattt
+fited-withthe-Vittage-Eterk: The applicant must provide documentation to
+verify it has a legal interest in the site or the building or structure on
+which the WTSF is proposed to be installed. Said documentation may be in
+the form of a deed, contract of sale or lease, depending on whether the
+applicant is the property owner, contract-vendee or lessee.
+
+[page 11]
+Section 16:
+
+Section 17:
+
+B. The Planning Board, at its discretion and in cooperation with the involved
+parties, shall allow proprietary information contained in such tease
+document that which is unrelated to the requirements of this chapter or the
+conditions of approval for the WTSF to be kept confidential.
+
+Section 124-122.A is hereby amended to read as follows (deleted language
+stricken):
+
+A. A WTSEF, or any portion thereof, including any portion above the height of
+the antenna, shall be dismantled and removed from the property on which
+it is located when it has been inoperative or abandoned for period of 90
+days from the date on which it ceased operation, or no longer has a valid
+approval, permit or license, or is otherwise no longer necessary for the
+provision of adequate coverage in the Village of Irvington. Fhe-owner-of
+
+sde-wri sfreationroftt e i maa
+
+Section 224-123 is hereby amended to read as follows (new language in italics;
+deleted language stricken):
+
+§ 224-123. Application procedure.
+
+All applicants for a special use permit for a WTSF or any modification of such
+facility shall compty-with-the requiremrents-set forth im this section Attappticants
+foraspeciatuse permit fora WSF shalt be submittedto the Board of
+
+ideration: ticati natin ti sth-site-pt ; sat
+
+permit procedures-amd requirements as-deseribed-in- Chapter 224 of the Village of
+irvington-Zoning-Code., in addition to the requirements of the Zoning Code for
+site plan approval (if required), appticants-shattberequired-to submit the
+
+following:
+
+A. The name and address of the owner of the wireless telecommunications
+facility and the name and address of the owner of the property on which
+such facility is proposed to be located. Additionally, the application shall
+include the name and address of a person who shall be designated as
+managing agent in control of and responsible for the maintenance of the
+facility and a person who resides or has a place of business in Westchester
+County who shall be designated as the person upon whom process may be
+served as agent of the applicant.
+
+10
+
+[page 12]
+A full environmental assessment form (EAF), Part I, and the visual EAF
+addendum (Appendix A-and-Appendix B;6NYERR Part 617-26),
+including graphic information in the form of photographs or
+computer-generated images with the wireless telecommunications facility
+superimposed, that portrays the visual impact of the facility from various
+vantage points determined by the Board.
+
+A visual impact assessment of the proposed WISF based upon appropriate
+modeling, photography and other pertinent analytical techniques as
+required by the Planning Board, including but not limited to a map
+identifying the zone of visibility and a visual simulation prepared by a
+professional engineer licensed in the State of New York. Such assessment
+shall also include a cataloging of the visual impact of the propose WISF
+on all existing views of the Hudson River within the Village.
+
+Radio communications facilities and radio frequency emissions report.
+
+(1) A report signed by a licensed professional engineer with expertise
+in radio communication facilities and, as to Subsections C(1)(d),
+(e), (f) and (g), by a professional having expertise in radio
+frequency emissions, containing the following:
+
+(a) | The number, type and design of the proposed antenna array.
+
+(b) The make, model and manufacturer of the proposed
+antenna array.
+
+(c) A description of the proposed antenna array and all related
+fixtures, structures, appurtenances and apparatus, including
+height above ground level, materials and lighting.
+
+(d) The frequency, modulation and class of service.
+
+(e) Transmission and maximum effective radiated power.
+
+() Direction of maximum lobes and associated radiation.
+
+(g) Certification that the NIER levels based on the maximum
+equipment output at the proposed site comply with, and
+will remain within the, emission standards adopted by the
+
+FCC, such certification to be updated periodically as
+determined by the approving authority.
+
+11
+
+[page 13]
+Q)
+
+(C7)
+
+(4) — Multicolor signal level propagation plots indicating
+adequate coverage under the FCC regulations and
+Telecommunications Act of 1996, as amended, or other
+applicable law, at standard USGS scale drawings of
+1:25,000, including but not limited to topography and
+elevations, existing buildings, streets, WTSFs and other
+similarly tall structures, tile propagation plots, radial
+propagation plots and drive propagation plot data, and
+identification of all of the relevant system design
+parameters of all existing, approved or proposed WTSFs
+which may affect or provide service within the Village of
+Irvington. Separate signal level propagation plots shall be
+required for each existing, planned, approved and proposed
+WTSF.
+
+These information requirements may be supplemented or modified
+by the Board in its discretion, depending on the nature and
+circumstance of the application, on a case-by-case basis. The Board
+is not empowered to determine that the application for the WTSF,
+if fully in compliance with FCC standards, may be rejected for
+health-related reasons because of projected emissions.
+
+If the WTSF is approved and constructed, as-built emissions
+readings shall be taken and submitted prior to issuance of a
+certificate of compliance.
+
+A report signed by a licensed professional engineer specializing in
+structural engineering, containing the following:
+
+qa)
+
+Q)
+
+In the case of an attached wireless telecommunications facility,
+documentation of the ability of the building or structure to accept
+the antenna array, the proposed method of affixing the antenna
+array to the structure and the precise point at which the antenna
+array shall be mounted.
+
+In the case of a wireless telecommunications facility with support
+structure, documentation that the structure is capable of sustaining
+wind pressure, ice /oad, and overturning moment in accordance
+with New York State Uniform Fire Prevention and Building Code
+and is provided with lightning protection in accordance with New
+York State Uniform Fire Prevention and Building Code and
+National Electrical Code, and a description of the structure's
+capacity, including the number of antenna array it can
+
+12
+
+[page 14]
+accommodate and the precise point at which the antenna array shall
+be mounted.
+
+A written report demonstrating the applicant's review of the proposed
+WTSF location(s) in order of priority, demonstrating the technological
+reason for the site selection(s).
+
+Certification that the applicant will allow co-location as provided for in §
+224-109, including a statement that all reasonable efforts have been made
+to collocate such WTSF on all other existing, planned or approved sites
+with communication antennas which would eliminate the need for new or
+additional WTSFs in the Village of Irvington.
+
+If co-location is not proposed, certification and supporting evidence that
+co-location is not feasible.
+
+A written statement identifying and disclosing the number and locations of
+any additional WTSF sites that the applicant is considering, reviewing or
+planning, however preliminarily, for wireless telecommunications
+facilities in the Village, and all municipalities immediately adjoining the
+Village, for a two-year period following the date of the application.
+
+If co-location is not proposed, certification and supporting evidence that
+co-location is not feasible.
+
+Certification and supporting evidence that the proposed antenna array will
+not cause interference with existing communication devices.
+
+A statement of anticipated on-site service needs, including frequency of
+service visits and types of vehicles used for service.
+
+A landscape plan delineating the existing trees to be preserved; the
+location and dimensions of proposed planting areas; the size, type and
+number of trees and shrubs to be planted; buffers; and fences screening
+elevations of fences, and materials used.
+
+A map depicting and listing all existing sites containing wireless
+telecommunications facilities in the Village and bordering communities
+used by the operator, owner or applicant.
+
+A demonstration that there is a public need for each such WTSF at the
+
+location(s) proposed by the applicant to provide adequate coverage in the
+Village.
+
+13
+
+[page 15]
+A copy of the FCC license.
+
+A written agreement, in recordable form suitable for filing in the
+Westchester County Clerk's Office and prepared to the satisfaction of the
+Village Attorney, acknowledging that it shall be required to allow the
+co-location of all other future WTSFs unless otherwise unreasonably
+limited by technological, structural or other engineering considerations and
+expressly stating that it shall negotiate in good faith with all other
+providers.
+
+A statement, in writing, that:
+
+() The proposed WTSF shall be maintained in a safe manner and in
+compliance with all conditions of the special use permit, without
+exception, as well as all applicable federal, state and local laws,
+and regulations, and
+
+(2) The construction of a WTSF is legally permissible, including, but
+not limited to, the fact that the applicant is authorized to do
+business in New York State.
+
+An application for a special use permit shall be signed on behalf of the
+applicant by the person preparing the same and with knowledge of the
+contents and representations made therein and attesting to the truth and
+completeness of the information. The landowner, if different than the
+applicant, shall also sign the application. At the discretion of the Planning
+Board, any false or misleading statement in the application may subject
+the applicant to denial of the application without further consideration or
+opportunity for correction.
+
+A bond, in formrand an amount determined by the Planning Board and in
+a form acceptable to the Village Attorney, sufficient to ensure the safe and
+timely removal of the wireless telecommunications facility in case of
+abandonment, disrepair or uncured violation of this chapter. Such bond is
+to be renewed annually.
+
+Any required fees, as listed in Chapter 114 of the Irvington Code.
+Notwithstanding anything to the contrary, where appropriate, the
+Planning Board may waive any requirements set forth in this section
+
+relating to the application for, or approval of, a special use permit.
+
+If the WTSF is approved and constructed, as-built certification stating that
+
+14
+
+[page 16]
+Section 18:
+
+Section 19:
+
+Section 20:
+
+the WTSF complies with all Village zoning and applicable building codes
+and with the WTSF approval granted by the Planning Board shall be
+submitted prior to issuance of a certificate of compliance.
+
+Section 224-123.1, Modifications to existing facilities that do not substantially
+increase or change physical dimensions, is hereby deleted in its entirety.
+
+Subsection B of § 224-124, Retention of consultants, is hereby amended as
+follows (new language in italics):
+
+B. Upon filing of its application, and to the extent permissible under federal
+Jaw, an applicant shall deposit with the Village funds in the amount of
+$5,000 for a new WTSF, $3,000 for modifications to a WTSF, or such
+other amount as the Village deems applicable to reimburse the Village for
+all reasonable costs of consultant and expert evaluation and consultation to
+the Village in connection with the review of any application and/or
+recertification of a WTSF. To the extent that the initial deposit is
+insufficient to cover the costs of such consultant and expert evaluation, the
+applicant shall immediately, upon request of the Village, make an
+additional deposit in an amount required by the Village.
+
+Section 224-126 is hereby amended to read as follows (new language in italics;
+deleted language stricken):
+
+Additional regulations applicable to WTSFs in the public right-of-way.
+
+A In addition to the applicable special use permit provisions and
+requirements of this article, all wireless telecommunications services
+facilities in the public right-of-way shall be required to comply with the
+following regulations:
+
+ib Location. WTSFs in the public right-of-way shall be co-located on
+an existing wireless telecommunications facility whenever
+possible. If collocation is not technologically feasible, the
+applicant shall locate its WTSF on an existing utility pole,
+monopole or other structure that does not already act as a WISF
+
+15
+
+[page 17]
+support structure. No WTSF shall be allowed on an ornamental
+street lighting pole.
+
+Design requirements:
+
+(a) Allaccessory equipment shall be the smallest and least
+visibly intrusive equipment feasible.
+
+(b) Antenna and accessory equipment shall be treated to match
+the supporting structure and may be required to be painted,
+or otherwise coated, to be visually compatible with the
+support structure upon which they are mounted.
+
+Equipment location. WTSFs shall be located so as not to cause any
+physical or visual obstruction to pedestrians and/or motorists or to
+otherwise inconvenience public use of the right-of-way, as
+determined by the Village. In addition,
+
+(a) Inno case shall ground-mounted accessory equipment,
+walls or landscaping be located within 18 inches of the face
+of the curb, or within four feet of any driveway or alley
+leading to the street.
+
+(b) To the extent feasible, accessory equipment shall be placed
+underground. Ground-mounted accessory equipment that
+cannot be placed underground shall be screened from
+surrounding views, to the fullest extent possible, through
+the use of landscaping or other decorative features to the
+satisfaction of the Planning Board. Ground-mounted
+accessory equipment shall be screened, when possible, by
+utilizing existing structures. If screening by using existing
+structures is not possible, ground-mounted accessory
+equipment shall be made architecturally and aesthetically
+compatible with the surrounding area through the use of
+coatings, landscaping and/or screening walls, enclosures
+or other stealth technology.
+
+() Required electrical meter cabinets shall be screened to
+blend in with the surrounding area.
+
+(d) Any graffiti on any WISF support structure, base station or
+
+any accessory equipment shall be removed within 30 days
+upon notification by the Village at the sole expense of the
+
+16
+
+[page 18]
+4
+
+owner.
+
+(e) Any proposed underground vault related to WTSFs shall be
+reviewed and approved by the Planning Board.
+
+i) Accessory equipment attached to a WTSF support structure
+shall have such vertical clearance as the Planning Board
+may determine.
+
+Relocation or removal of WTSFs in the public right-of-way. In
+addition to the removal provisions set forth in § 124-122 above,
+within 90 days following written notice from the Village, or such
+longer period as the Village determines is reasonably necessary,
+or such shorter period in the case of an emergency, an owner of a
+WTSF and any accessory equipment in the public right-of-way
+shall, at its own expense, temporarily or permanently remove,
+relocate, or change the position of any WTSF or accessory
+equipment when the Village, consistent with its police powers and
+any applicable Public Service Commission regulations, shall have
+determined that such removal, relocation, change or alteration is
+reasonably necessary under the following circumstances:
+
+(a) To construct, repair, maintain or install any Village or
+other public improvement in the public right-of-way;
+
+(b) To prevent the interference with the operations of the
+Village or other governmental entity in the public right-of-
+way;
+
+(¢) Abandonment of a street or road or the release of a utility
+easement; or
+
+(ad) | Anemergency as determined by the Village Board of
+Trustees.
+
+Street opening permit. In addition to the requirements set forth above, any
+applicant seeking to place a WTSF in the public right-of-way shall also
+comply with the procedures and requirements set forth in Chapter 184,
+Streets and Sidewalks, of the Code of the Village of Irvington relating to
+construction activities in the right-of-way. To the extent that any
+provisions of Chapter 184 are inconsistent with the provisions in this
+section, the provisions in this section shall control.
+
+17
+
+[page 19]
+C. Reimbursement for use of the public right-of-way. In addition to the permit
+Sees for a WTSF permit, every WTSF in the public right-of-way is subject
+to the Village’s right to fix an annual rental fee a fair and reasonable
+management fee. The management fee shall be directly related to the
+Village’s actual public right-of-way management costs, including, but not
+limited to, the costs of the administration and performance of all
+reviewing, inspecting, permitting, supervising, and other public right-of-
+way management activities by the Village. The owner of each WTSF shall
+pay an annual fee to the Village for the Village’s costs incurred in
+connection with the activities described above as determined by the
+Village Board of Trustees and set forth in the Village's Fee Schedule,
+Chapter 114.
+
+Section 21: All ordinances, local laws, and parts thereof inconsistent with this local law are
+hereby repealed.
+
+Section 22: This local law shall take effect upon filing with the Secretary of State.
+
+18
+
+[page 20]
+LOCAL LAW ___ OF 2019
+AMENDING CHAPTER 114 (FEES AND CHARGES)
+
+OF THE CODE OF THE VILLAGE OF IRVINGTON WITH RESPECT
+TO FEES FOR WIRELESS TELECOMMUNICATIONS SERVICES FACILITIES (WTSF)
+
+Be it enacted by the Board of the Trustees of the Village of Irvington that Chapter 114 (Fees and
+Charges) of the Code of the Village of Irvington is amended as follows:
+
+Section 1: Chapter 114 (Fees and Charges) is hereby amended by adding the following fees:
+
+224-106 WTSF modification not requiring
+
+a special permit $500
+224-123 WTSF Special Permit (not a $500
+Small Wireless Facility) —
+initial application or renewal
+Small Wireless Facility (SWF) -- $500 for a single
+initial application or renewal application that
+
+includes up to 5
+SWFs, plus $100 for
+
+each additional SWF
+$1000 for a new pole
+to support a SWF
+224-126 WTSFs in the right-of-way — $270 per year per
+annual management fee WTSF
+Section 2: All ordinances, local laws, and parts thereof inconsistent with this local law are
+
+hereby repealed.
+
+Section 3: This local law shall take effect immediately upon filing in the office of the New
+York Secretary of State.
+
+[page 21]
+3b
+
+Karen Buccheri
+
+From: Brenda Jeselnik
+
+Sent: Friday, December 6, 2019 1:46 PM
+
+To: Larry Schopfer; Karen Buccheri; Brian Smith; Connie Kehoe; Janice Silverberg; Larry
+Lonky; Mark Gilliland
+
+Subject: RE: Checks over 25K
+
+Pursuant to the Village purchasing policy, please be advised that Mayor Smith will be presented with a checks
+over $25K .
+
+Vendor: M&N General Contracting
+
+Purpose: Crosswalk — Broadway and heritage Hill
+Budget: Capital Fund
+
+Total Amount: $28,722
+
+Brenda M. Jeselnik
+
+Village Clerk-Treasurer
+Village of Irvington
+oN 85 Main Street
+
+Irvington, NY 10533
+Tel: [phone redacted]
+Fax: (914) 591-4072
+
+[page 22]
+Yo.
+
+Chester M. Morton
+3 Lewis Rd.
+Irvington, N.Y. 10533
+November 29, 2019
+
+The Honorable Brian Smith
+Mayor of Village of Irvington
+Village of Irvington, New York
+85 Main St.
+
+Irvington, NY 10533
+
+Re: Shooting Range Noise
+Dear Mayor Smith,
+
+We are writing to report and complain about the continued level of noise from the shooting range
+located next to the Irvington reservoir. The noise is loud, disturbing and interferes with our peaceful
+pursuit of our daily activities. Some of us have been filing complaints about noise from the shooting
+range for years, yet unfortunately for us, this condition continues unabated. Monday, November 4, the
+shooting continued after dark into the evening.
+
+The condition is anachronistic given that the Village of Irvington is one of the most picturesque
+communities in Westchester, the shooting range is located in probably one of the most, if not the most
+idyllic spot in the Village, adjacent to Irvington Woods and the reservoir, yet, this activity persists as if
+this is a time 50 years ago and the shooting range is in an isolated location. It is not, it is located in a
+residential neighborhood.
+
+The Village Code (Chapter 148-Nusiances) clearly prohibits the degree of noise that emanates from the
+shooting range as the code refers to noise from radios, and musical instruments as examples of noise
+that could produce sound that could disturb the peace, quiet and comfort of Village residents.
+
+But beyond the noise produced by the shooting range being in violation of the Village Code, it is simply
+inconsiderate and un-neighborly for the Village to allow this level of noise to disrupt the lives of its
+residents. Some neighbors disturbed by the noise are home during the day caring for their children,
+relaxing, or conducting business in home offices. While the activity is in violation of the Village Code, it is
+also unfair that neighbors around the shooting range should bear the brunt of the noise impact from the
+target practice of its police force, while the rest of the Village is largely unaware of the activity. We also
+question whether the shooting range is also being used by other police forces. If this is the case it would
+exacerbate the unfairness as we would be subsidizing the training of other town’s police forces.
+
+We support our police force and understand they need to train, however the neighbors of the shooting
+range should not be burdened by this activity. Alternatives would be to erect a sound attenuation
+
+[page 23]
+enclosure around the shooting area (which was the case for the shooting range in Ardsley before it was
+shut down after 40 +/- years of use) or to use a shooting range in another location.
+
+We respectfully request that the Village act in good conscience and use alternative arrangements for our
+police force to conduct target practice.
+
+Thank you.
+
+Sincerely,
+
+Chet Morton
+
+Ben Angarita
+
+Myat Zaw
+
+Paul Kazmierczak
+Ibrahim Dincer
+
+ce:
+
+C. Kehoe/Trustee
+
+J. Silverberg/Trustee
+
+L. Lonky/Trustee
+M. Gilliland/Trustee
+
+[page 24]
+Yb
+
+Ann Acheson
+
+12-3-2019
+
+To:
+
+Mayor Brian Smith
+
+Village Administrator Larry Schopfer
+
+Trustees Mark Gilliland, Connie Kehoe, Larry Lonka and Janice Silverberg
+
+Thank-you for all you do for the Village and for your willingness to give your time and talents so
+generously to all of us.
+
+Today is the day after the first winter weather advisory, wintry mix, snow and slippery roads of
+the season. | once heard Mark Gilliland say that he knew exactly when he crossed into Irvington
+because the Irvington part of Broadway was completely clear and safe — | can echo that
+sentiment from yesterday, even though the storm was “no big deal”. Still, | was out and about
+just as the rain-snow mix was turning to snow and | knew instantly when | left Tarrytown — roads
+covered with slush and quickly becoming white with snow — and entered Irvington. | breathed a
+sigh of relief - aaahh - safe and clean! Our DPW knows how to do it right!
+
+Similarly, Main Street is never scary for cars, even though it's a considerable hill. Again, the
+DPW works their magic to keep it safe. I'm very grateful for their work.
+
+My concern is that the sidewalks on Main Street are not as safe as the road. Some time ago, a
+Local Law was passed that requires homeowners to maintain the public right of way in front of
+their property. This applies to houses and businesses on Main Street as well. | live on one of the
+side streets, so I’m often out and about in the Village — often by foot. I've noticed for several
+seasons that snow removal and ice control on Main Street is quite variable. Not every business
+or owner does an equal job, I'm afraid to say. Areas maintained by the Village or the Fire
+Department are great. The sidewalk in front of Sunnyside Bank is heated. But some of the other
+parts of the sidewalk are touch and go. Yesterday, | saw two older ladies trying to walk down
+the sidewalk on one of the steepest parts of the hill and they were clinging to each other and
+trying gingerly not to slip — and that was only Day 1! The problem becomes compounded if the
+sidewalk isn’t cleared, there is freeze and thaw and re-freeze, and then it snows some more.
+
+As an “older lady” myself, | can attest that fear of slipping and falling becomes very real and
+very scary the older one gets. Its one thing on the side streets — they're relatively flat and if
+worse comes to worse you can walk in the street, which is usually cleared. | have no problem
+with requiring homeowners on the side streets to maintain the sidewalks in front of their houses
+our houses are close together and the amount of sidewalk each of us “own" is relatively small.
+
+But I'm wondering whether you could revisit the notion that the Village DPW should be
+responsible for clearing the Main Street sidewalks. | know that before the law was enacted, the
+DPW took care of them, so | imagine they have a protocol and prioritization plan that worked in
+the past. Maybe they even still have the equipment that they used to use. Main Street
+sidewalks are quite steep in places, and that can be daunting any time of year, but especially in
+winter.
+
+18 S Dutcher St. Irvington, NY 10533 [phone redacted] [email redacted] 1
+
+[page 25]
+Ann Acheson
+
+l ask this because we are trying to have a more pedestrian-friendly Village, encouraging kids to
+walk to school and people to walk to the station. Use cars less. Walking around the Village in
+winter and feeling safe while doing so is important.
+
+| also remember when the law was first put in place, there was the notion that there would be a
+list of people who would be available to do sidewalk cleaning if the owners weren't able to do it
+themselves. As we age-in-place, this type of resource becomes more of a necessity than a
+convenience. !| would like to suggest that the Village come up with a plan to make that list a
+reality — perhaps by having homeowners sign onto the program so that whatever person wants
+to shovel snow knows that they would have enough clients lined up to make it worth their while.
+That might make the whole process reliable enough to be useful. | know | would sign up, and |
+imagine several of my neighbors would as well.
+
+Thank you for considering my ideas.
+
+Sincerely,
+Ann Acheson
+
+18 S Dutcher St. Irvington, NY 10533 [phone redacted] [email redacted]
+
+[page 26]
+Ye
+
+Karen Buccheri
+
+From: Katie Coughlin
+
+Sent: Thursday, December 5, 2019 9:42 PM
+
+To: Brian Smith; Larry Schopfer; office; Connie Kehoe; Mark Gilliland; Christina Giliberti;
+Janice Silverberg
+
+Cec: Warwick Norton; katerina.kireyeva
+
+Subject: Pedestrian safety along South Broadway
+
+Dear Mayor and other concerned residents,
+
+1am worried about pedestrian safety along South Broadway. The following is a list of the issues, I’ve noticed.
+
+1. There are no sidewalks along the East side of the road.
+
+2. Along the west side, particularly near the Columbia campus, the side walks are very narrow and regularly interrupted
+by trees and telephone posts. Walking on these side walks we have to move into the street at each obstacle.
+
+3. The cars speed very fast along this stretch. We live on Ardsley Ave E. My 3 small children and | regularly cross
+Broadway to walk to the Aqueduct. There is no safe place to cross and the cars are moving dangerously fast.
+
+4. There is a regularly used bus stop (mostly by domestic workers and children) on the east side of South Broadway at
+Ardsley Ave which has no connecting sidewalk. To get to the bus stop you have to step into the traffic on South
+Broadway.
+
+Some ways the situation could be improved are:
+1. Sidewalks along the East side of South Broadway particularly for access to the bus stop - and dare we dream for the
+west sidewalk to be maintained and widened to a useable width.
+
+2. Asafe pedestrian crossing across South Broadway near Ardsley Ave.
+
+3. Measures to slow traffic — additional signs or warnings would even be helpful. Along Broadway in Dobbs Ferry, their
+new signs and crossings have noticeably slowed traffic.
+
+Thank you for considering our safety.
+Katie Coughlin and Warwick Norton
+1 Ardsley Ave E
+
+[page 27]
+Yd
+
+Joseph Clarke
+7 North Dearman St, Irvington
+
+12/9/2019
+
+Dear Village Board,
+
+| would like to address the proposed new parking regulations on commercial vehicles on
+the downtown side streets.
+
+Irvington, unlike our neighboring villages has very little business district, basically just
+Main St, A small section of North & South Broadway, Bridge St and North Buckhout St.
+We no longer have an industrial area as these areas have been rezones or converted to
+park land. That being said the downtown area (Main St and the side streets) has
+historically been a mixed use area of residents, small businesses and Tradesmen that
+worked from home. On North Eckar Street in the 1980’s & 90’s, there was Alps
+Mechanical, a laundry business and before that the past time club and a large general
+contractor. On North Astor Street, there was Irvington Lumber who had their lumber
+yard where the Riverhouse is now and their storage garage on North Buckhout St
+behind the Miller building. You also have the Irvington Post Office on North Buckhout
+St. On North Dearman St there was Coco’s garage and a Body shop in the building where
+my business is now. This is just to name a few of the many business there were on the
+side streets of the village. Many of these businesses have disappeared over the years
+and the buildings they were in converted to residential. For those businesses like mine
+that are trying to stay in Irvington, this law could be the last nail in our coffin as we
+would no longer be allowed to park in front of our own business.
+
+| understand the intent of the new law is to free up parking on the side streets off of
+Main St, but what | don’t understand is doing it at the cost to local tradesman and local
+businesses. The law as written outlaws almost all pickup trucks, vans or other work
+vehicles. This will put a tremendous hardship on local tradesman as most of these
+people only have one vehicle for both work and personal use (excluding their spouse’s
+vehicle). This law will force these people to rent space outside of town (as there is no
+options in town), and purchase another car to get to their work vehicle or move from
+Irvington all together as they will no longer be able to afford to live here. Irvington has
+already lost most of its blue collar workers because of the high cost of taxes that was
+
+[page 28]
+imposed on the downtown area during the reassessment. To add this extra burden is
+unfair.
+
+While | understand that they will be allowed on Main St, this poses other problems as
+follows:
+
+e Main Street has very short time limits so they would have to move their vehicle
+every hour.
+
+e On weekends they would have to keep moving their vehicle because of the time
+limits. What if they are not home to do this? Or like my business we are closed
+on the weekends, who is going to move the vehicles?
+
+e {twill affect the ability for customers to park for the retail businesses on Main
+St.
+
+¢ What about the security of the vehicles, many of them have thousands of
+dollars’ worth of tools and materials inside. The police just put out a notice
+about vehicle break-ins. When they are parked in front of the owner's home or
+business the likelihood of a larceny is less. For example; my building has security
+cameras watching the street.
+
+The above being said | do not understand why the village feels the need to free up
+parking for others at the expense of the tradesman. Everyone uses their vehicle to get
+to work whether they drive to an office or to a construction site and need to bring tools,
+we are all doing the same thing working for a living. If a vehicle fits into a legal parking
+space it should not make a difference what it looks like or is used for. To outlaw
+someone’s vehicle because of what they do for a living is just another form of
+discrimination. | would like to think that Irvington is better than that, and welcomes
+everyone!
+
+From a business point of view it is also unfair to discriminate against a business that is in
+the trades versus a retail or office business because of the type of vehicle they drive. |
+operate Greenfield plumbing with my office and shop on North Dearman St. The way
+the proposed law is written | will not be able to park any of my vehicles on the street
+where my business is located, How is this fair? We have been conducting business on
+North Dearman St for over 20 years and have had no issues.
+
+I would like to make a few suggestions to allow the following vehicles.
+
+1) If the commercial vehicle fits in a standard Parking Space (you can have a
+measurement on this) regardless of the weight or markings and conforms to the
+following.
+
+Page 02
+
+[page 29]
+* The vehicle has no extra Equipment hanging off of it.
+
+* The vehicle has no plow on it except during snow fall.
+
+* The vehicle is registered to a local resident.
+
+*The vehicle is registered to a local business with offices within the neighborhood.
+
+*You could place a realistic number on the amount of vehicles that a company could
+park on the street. But this should apply to all Businesses in the downtown area not just
+the trades
+
+* The person who is using the vehicle (not registered to him/her because they work for
+someone else) lives in the neighborhood.
+
+If | can be of any help sitting on a committee to draw up a reasonable law that works for
+everyone | would be happy to assist.
+
+Warm regards,
+Joseph Clarke
+President Greenfield Plumbing & Heating
+
+Page 03
+
+[page 30]
+Ye
+
+ARDSLEY PARK PROPERTY OWNERS ASSOCIATION, INC.
+Box 93
+Ardsley-on-Hudson, N.Y. 10503
+
+November 20, 2019
+
+Hon. Brian C. Smith, Mayor
+Janice V. Silverberg, Trustee
+Village of Irvington
+
+85 Main Street
+
+Irvington, NY 10533
+
+Re:___ANNUAL MEETING SUMMARY AND ACTION ITEMS
+Dear Mayor Smith and Trustee Silverberg:
+
+On behalf of APPOA, its board of directors and members, thank you very much for
+taking the time to attend our annual meeting this past Sunday (1 1-17-19). We are very grateful
+for the ability to directly dialogue with you regarding the issues that affect Ardsley Park. Your
+presence at our annual meetings, coupled with your ability to address the issues openly and
+amicably, helps not only to give APPOA a voice in our community, but also goes a long way to
+enhance the sense of community in Ardsley Park and the Village of Irvington.
+
+Attached please find our summary of the topics of conversation that were raised during
+the annual meeting. Please enter them into the Village of Irvington’s formal record. On behalf
+of APPOA, I would also like to appear in person before the Board of Trustees (BOT) to dialogue
+with you on the issues and collectively strategize the best way to proceed on the various topics of
+concern. I will follow up with Larry Schopfer to determine whether to appear at a regularly
+scheduled meeting or your informal workshop.
+
+Sincerely yours,
+Ardsley Park Property Owners Association
+
+Nicheles C M 66%.
+
+Nicholas C. Moore, President
+
+Email copies to: __ Village of Irvington Board of Trustees
+Lawrence Schopfer, Village Administrator
+APPOA Board of Directors and General Membership
+
+[page 31]
+IL
+
+I.
+
+Ii.
+
+Iv.
+
+Ardsley Park Property Owners Association, Inc.
+Box 93
+Ardsley-on-Hudson, N.Y. 10503
+
+ANNUAL MEETING SUMMARY
+November 17, 2019
+
+ARDSLEY TRAIN STATION
+
+The storm drain catch basin is blocked near Hudson House power station causing water to back
+up and flood. An engineer from Metro-North has examined the catch basin and confirmed it
+is clogged with silt. He has communicated with Hudson House as to the work that is required
+to be done but it is complicated and costly and the work has not been scheduled. In the
+meantime, foundations of the train station and power station are supersaturated and threaten
+the structural stability. The Hudson House Board would like the Village DPW/Water
+Department to get involved and evaluate. APPOA should ask that Greg Nilsson be looped in.
+
+The needed station repairs were addressed. APPOA may should formally address the issue
+with the Village of Irvington’s Board of Trustees (BOT) that repairs have not been done by
+lessee and the Village should be on notice that APPOA, Hudson House and Metro-North are
+in communication as to what must be done.
+
+No SOLICITATION FORMS
+
+APPOA will email its neighbors to make them aware that a No Solicitation form exists and
+that the form can be dropped off at Village Hall. APPOA will also follow up with the Village
+to clarify what the solicitation permit process is and what the residents’ rights are to prevent
+people from soliciting door to door in Ardsley Park.
+
+CROSSWALK ON BROADWAY AT ARDSLEY ROAD E/W
+
+In the past, neighbors have asked the Village to examine whether a crosswalk could be added
+on Broadway in the area of Cindy Lane to slow down vehicle traffic for crossing pedestrians
+and cyclists. Recently, neighbors have asked us to open up communication with New York
+State Department of Transportation (NYDOT) again with respect to crossing Broadway in the
+area of Ardsley Avenue East and West. Mayor Smith suggested that the Village would not
+object to such a crosswalk but cautioned APPOA’s neighbors that NYDOT has rejected the
+request in the past. Furthermore, even if approved by NYDOT, it can take up to 5 years to
+implement. Regardless, Mayor Smith said that the Village will work with APPOA and its
+residents to make a new request to NYDOT for crossings not only in the area of Ardsley
+Avenue but other reasonable locations as well. APPOA will follow up with the Village as to
+who to contact and how to proceed.
+
+TRAFFIC CALMING MEASURES FOR ARDSLEY ROAD WEST
+
+Neighbors complained again that motorists are traveling too fast down Ardsley Road West to
+the train station. Several new families with young children have moved into the neighborhood
+
+PAGE 1 of 2
+
+[page 32]
+Ardsley Park Property Owners Association, Inc.
+Box 93
+Ardsley-on-Hudson, N.Y. 10503
+
+and have asked for the Village and neighbor to support their efforts to slow down cars. Several
+ideas were floated: put a traffic officer back on the street to issue tickets; put up better signage;
+bring back radar speed monitor (the Village owns 2 and rotates them); have a representative
+from APPOA be on the Village Traffic Committee, and campaign our neighbors to slow down.
+APPOA should take leadership on a campaign. One idea is to order some plastic signs like
+other Villages (Slow Down - Our Children Play Here). If APPOA can get Village approval, it
+could place them on Ardsley Ave West. APPOA should also ask the Village in its newsletter
+to remind residents to slow down when traveling to the station.
+
+V. THE GREEN “WELCOME TO IRVINGTON VILLAGE” SIGN ON BROADWAY
+This was in bad shape and had deteriorated. It was taken down earlier in the year and has not
+been replaced. It was on Broadway between Hudson Road East and Roland Ave. APPOA
+members would like it replaced and the Mayor said to formally ask the BOT as he was unaware
+that it was no longer there.
+
+VI. AOH PEDESTRIAN PATHWAY
+Meeting attendees acknowledged the new pedestrian pathway and applauded it for what a nice
+
+improvement it is to the neighborhood. APPOA will formally thank the Village BOT, and Tim
+Hall, President and Tom Simmonds, VP Operations of Mercy College.
+
+PAGE 2 of 2
+
+[page 33]
+Dear Irvington Board of Trustees,
+
+It is our hope that the current restrictions for entry to Matthiessen Park will be lifted so that this
+beautiful park will be open to all who wish to enjoy it. We are fortunate to live in a village that
+offers a wealth of amenities for all ages; it is our belief that being a welcoming, inclusive village
+should be among those amenities (and is, in fact, the most important one of all).
+
+Thank you,
+Paula and Kevin Etzel
+
+15 Jaffray Park
+Irvington, NY 10533
+
+YF
+
+[page 34]
+Larry Schopfer
+
+From: Kathy K =
+
+Sent: Wednesday, December 11, 2019 6:18 PM
+
+To: Brian Smith; Connie Kehoe; Janice Silverberg; Larry Lonky; Larry Schopfer; Mark Gilliland
+Subject: On removing the residents-only restriction for Matthiessen Park
+
+Dear Mayor and Trustees,
+
+I very much appreciate your willingness to consider removing the residents-only restriction for
+Matthiessen Park. As much as I enjoy the beauty of Matthiessen Park, for a number of reasons I
+believe that making the park a ¢ru/y public park would be of substantial benefit to all of us.
+
+First, although it is not unusual for municipalities to restrict non-resident access to costly or scarce
+amenities like swimming pools or tennis courts, by taking the unusual step of excluding non-residents
+from a simple park Irvington has needlessly fostered the impression that it is unwelcoming among
+neighboring communities.
+
+Second, and perhaps more importantly, I believe that the park's underutilization makes it less
+attractive to children and adults alike. A century ago, literally hundreds of people per day visited
+Matthiessen Park to enjoy the swimming beach, which the community itself had furnished with life
+guards, a dock, diving boards, bath houses and changing rooms.
+
+Times have changed and our parks are now sadly underutilized as relatively few residents these days
+have enough free, unstructured time to enjoy them. This was certainly my experience with the
+Matthiessen Park playground where I frequently brought my daughter only to find there were no
+other children to play with.
+
+As planners have pointed out, an underutilized public space is as much of a problem as an
+overutilized one, as disuse can lead to neglect, disinvestment, and blight.
+
+READ: Why Public Spaces Fail
+
+For these reasons I would very much welcome the removal of the residents-only restrictions at
+Matthiessen Park.
+
+Thank you for your consideration,
+
+Kathy Kaufman
+
+Kathy A. Kaufman
+28 N. Eckar Street
+Irvington, NY 10533
+
+[page 35]
+From: Alex Hernandez <>
+
+Date: December 11, 2019 at 18:01:18 EST
+To: Brian Smith <bsmith@irvingtonny.gov>
+Subject: Matthiessen Park
+
+Mayor Smith,
+
+Iam the third generation of my family to be a resident of Irvington. As for many, my childhood was filled with wonderful
+times with family and friends in Matthiessen Park. I also remember that since my parents at the time lived in nearby
+Tarrytown, I had to rely on my relatives that lived in Irvington to take me to their very special park (grandparents and two
+aunts and two uncles) - which served to make my visits even more memorable.
+
+I recently moved to Irvington with my wife and two young children, deciding to purchase a home within walking distance
+of Matthiessen Park. Since then, the park has been a “go to” location for my family. I have always appreciated the safety,
+serenity, privacy and community within the park and now with young children, this is even more palpable.
+
+I am not in favor of the proposed rule change to grant public access to the park. I struggle to devise an incremental
+benefit to the residents or local business owners of having a second waterfront park that is public and don’t understand
+why this is even being debated. Like many others, the park and its residents only access was perceived as appurtenant to
+our purchase and was not only a material consideration in our decision to purchase in Irvington, but also to purchase close
+to town.
+
+Thank you for your consideration.
+
+Sincerely,
+
+Alex Hernandez
+
+[page 36]
+From: Kristina DiCarlo <>
+
+Date: December 11, 2019 at 18:53:51 EST
+
+To: Brian Smith <bsmith@irvingtonny.gov>, Connie Kehoe <ckehoe@irvingtonny.gov>, Mark
+Gilliland <mgilliland@irvingtonny.gov>, Janice Silverberg <jsilverberg@irvingtonny.gov>,
+Larry Lonky <llonky@irvingtonny.gov>
+
+Subject: Mathiessen Park
+
+Dear Board of Trustees,
+
+I am writing to ask you to lift the resident-only restriction on Mathiessen Park and the rest of our
+Village parks as well. I believe that Irvington is a friendly, inclusive, and welcoming community
+and that it is time for the rules governing our parks to reflect these fundamental Village values. I
+also think that opening up the parks makes practical sense. It would make federal and state grant
+money available for capital improvements, allow the Village to save resources currently being
+spent on issuing unnecessary park passes, and protect the Village from poor publicity or even
+litigation in the event that someone is turned away from our parks and believes they had been
+subject to discrimination. I understand that some residents are attached to the tradition of
+resident-only parks, but I believe it is up to all of us to redefine what will become our traditions
+in the future. Opening up our parks is simply the right thing to do.
+
+Thank you for giving your consideration to my views and to this important issue.
+
+Sincerely,
+
+Kristina Kavey-DiCarlo
+52 Sunnyside Place
+Irvington NY
+
+[page 37]
+From: Sara Parganos < >
+Subject: Re: Let's make Matthesien Park public- A request
+Date: December 12, 2019 at 7:40:10 AM EST
+
+To: bsmith@irvingtonny.gov, ckehoe@irvingtonny.gov, "jsilverberg@irvingtonny.gov"
+<jsilverberg@irvingtonny.gov>, llonky@irvingtonny.gov, mgilliland@irvingtonny.gov
+
+Thank you for taking the time to hear us last night! It was inspiring for me (as a new comer) to
+see all the people of the town come together for an issue they feel so passionate about.
+
+There is one last point I wanted to make in response to the older gentleman who spoke (as well
+as his wife). He remarked that if he can’t use the other neighboring town’s private park (or
+pool?) why should they be able to use ours.
+
+I was really very very much put off by this comment. This is not a value I live by. It felt like the
+‘eye for an eye’ sentiment. It reminded of the many times I have to negotiate my 5 year olds
+son’s play...when he’s not sharing with a friend. I will prompt him to share and he will say *..but
+he’s not sharing with me either!’ And I always say to him °I don’t care, Aaron. I’m not his
+mother. You show him the right way to play. Be a leader’.
+
+This is the kind of town I want to live in. A town that leads. Not one that takes a eye for an eye,
+tit for tat or keeps score on who is paying for what and more than who.
+
+I’m growing more and more sad by all the walls being built around us, meant to keep ‘the others’
+away. This is a larger macro issue and may seem silly to compare to our small gem of
+Maatheissen. However, it’s what our children are growing up first to experience...a
+gate...keeping people who aren’t like us away. And our children will be the next leaders of this
+country. Do we want our next leaders of this country to grow up knowing that gates and walls
+are what keep us safe and secure from people not ‘like us’?
+
+I’m not sure that the argument of overcrowding and more energy on sanitation is a good enough
+reason to risk that kind of mentality breeding.
+
+Do you?
+Thank you again!
+
+Sara Parganos
+Owner of 90 Fargo Lane
+
+[page 38]
+From: Arlene Burgos <>
+
+Date: December 11, 2019 at 17:11:08 EST
+
+To: Brian Smith <bsmith@irvingtonny.gov>, Connie Kehoe <ckehoe@irvingtonny.gov>, Mark
+Gilliland <mgilliland@irvingtonny.gov>, Janice Silverberg <jsilverberg@irvingtonny.gov>,
+Larry Lonky <llonky@irvingtonny.gov>
+
+Ce: Arlene Burgos <>, Jorge Magallon <>
+
+Subject: Irvington Parks
+
+Dear Mayor and Board of Trustees,
+
+Ihave lived in Irvington for almost 9 years on Riverview Road. We have two daughters, Ava,
+who is 6 and a first grader at Dows and Alyssa, who is 11 and a sixth grader at IMS. When I first
+moved to Irvington, I was hoping that I moved into an idyllic small Westchester town that would
+be welcoming to all. Unfortunately, my experience in Irvington has been mixed. While we have
+now grounded our roots here, it took some time to find a real sense of community.
+
+I remember the first day I learned that the parks were not open to all. My husband handed me a
+park permit and told me that I should probably carry it with me when I took the girls to
+Matthiessen Park. I looked confused and he said "seriously they may ask you for it." Each time
+I've taken my daughters to the Park, I felt some sense of anxiety because honestly I have no idea
+where I ever put that park permit given to me. It seemed strange that such a lovely park which
+sits empty much of the time, would require a permit. Also while I've never seen someone get
+"carded", as a person of color, I wonder will this be the time I get "carded."
+
+So I have asked myself, why would there be a policy that doesn't really get enforced? Why
+exactly do we maintain this rule on the books? Who are these outsiders that we don't want here?
+Why do we need this tool to pull out of a bag when we want to exclude someone? Who is it that
+we want to exclude?
+
+If this rule were truly about keeping the parks for Irvingtonians, then maybe I would have to give
+this some more thought. But I don't see it that way. I think it says more about who we want to
+keep out. That is a much harder discussion to have as a community. But if we are to be honest
+with ourselves, that is the question we have to answer.
+
+I would strongly hope that my decision to move to and stay in Irvington was a good one. I hope
+that we are striving to be a diverse and inclusive community. I believe this starts by making our
+parks open and inclusive.
+
+I plan to attend tonight's meeting but I also wanted to share my thoughts with you. Thank you for
+taking my email into account.
+
+Regards,
+
+Arlene
+
+[page 39]
+RESOLUTION 2019-XXX
+ADOPTION OF A LOCAL LAW AMENDING THE IRVINGTON CODE TO PUT
+LIMITATIONS ON PARKING COMMERCIAL VEHICLES
+
+Trustee offered the following resolution, which was seconded by Trustee and adopted:
+
+RESOLVED to adopt a local law amending the Irvington Code to put limitations on parking
+commercial vehicles.
+
+[page 40]
+LOCAL LAW OF 2019
+
+AMENDING THE IRVINGTON CODE
+TO PUT LIMITATIONS ON PARKING COMMERCIAL VEHICLES
+(November 19, 2019)
+
+Be it enacted by the Board of Trustees of the Village of Irvington that the Vehicles and Traffic
+chapter of the Irvington Code is amended as follows:
+
+Section 1: Section 213-3.A is hereby amended by revising the definition of “commercial
+vehicle” as follows (deleted language stricken; new language in italics):
+
+FS ae Tecra
+
+transpo
+
+COMMERCIAL VEHIC.
+
+‘LE —
+
+highy
+
+Any vehicle that:
+
+(1) Exceeds 6,000 pounds in weight; or
+
+(2) — Exceeds 20 feet in length; or
+
+(3) Exceeds eight feet in width; or
+
+(4) Displays a commercial, livery or taxi license; or
+
+(5) Displays identification or indication of commercial use; or
+
+(6) Carries any ladder, rope, cable, plow, tool, machinery, equipment,
+container or other items related to the commercial use and visible from
+outside the vehicle.
+
+Section 2: The following new section is hereby added to the Vehicles and Traffic chapter:
+
+§ 213-10.1. Parking limitations on commercial vehicles.
+
+It shall be unlawful to park a commercial vehicle on the following Village streets
+at any time, unless the vehicle is parked while providing service or delivery:
+
+A. North and South Astor Streets.
+
+[page 41]
+Section 3:
+
+Section 4:
+
+Section 5:
+
+Section 6:
+
+North and South Buckhout Streets.
+
+North and South Cottenet Streets.
+
+North and South Dutcher Streets.
+
+po 9 8
+
+North and South Eckar Streets.
+
+™
+
+North and South Ferris Streets.
+
+Grinnell Street.
+
+zo
+
+Home Place.
+
+Croton Place.
+
+J. North and South Dearman Streets.
+
+The following new subsection is hereby added to § 213-11 (Parking Generally,
+Provisions enumerated):
+
+D. No vehicle may be parked with any part of its wheels on the curb.
+
+Subsections D through H of § 213-11 are hereby redesignated subsections E
+through I, respectively.
+
+All ordinances, local laws, and parts thereof inconsistent with this local law are
+hereby repealed.
+
+This local law shall take effect immediately upon filing in the office of the New
+York Secretary of State.
+
+[page 42]
+RESOLUTION 2019-XXX
+PLANNING BOARD CHAIRMANSHIP
+
+Trustee offered the following resolution, which was seconded by Trustee and
+adopted:
+
+RESOLVED to appoint Cesare Manfredi as the chairperson of the Planning Board effective
+December 17, 2019 with a term to expire in December 2023.
+
+[page 43]
+RESOLUTION 2019-XXX
+VOLUNTEER APPOINTMENTS TO THE ARCHITECTURAL REVIEW BOARD
+
+Trustee offered the following resolution, which was seconded by Trustee and adopted:
+
+RESOLVED to appoint Deborah Hargraves as a member to the Architectural Review Board for a
+term to expire December 2022; and,
+
+FURTHER RESOLVED to appoint Michael Sirota as the Second Alternate to the Architectural
+Review Board for a term to expire December 2021.
+
+[page 44]
+I
+
+RESOLUTION 2019-XXX
+SUPPORT FOR THE ROUTE 9 ACTIVE TRANSPORTATION CORRIDOR STUDY
+
+Trustee offered the following resolution, which was seconded by Trustee and adopted:
+
+WHEREAS, interested residents and officials from the Villages of Hastings-on-Hudson,
+Dobbs Ferry, Irvington, Tarrytown and Sleepy Hollow (the “Rivertowns”) have been working
+together since 2016 as a Steering Committee jointly studying traffic, safety, pedestrian and
+bicycle access conditions in connection with their shared “Route 9 Corridor;” and
+
+WHEREAS, the new Governor Mario M. Cuomo Bridge includes a dedicated
+bicycle/pedestrian lane scheduled to open in 2019, bringing with it new transportation and
+recreational opportunities to Rivertowns residents and a significant increase in bicycle traffic on
+Route 9 from neighboring areas of Westchester, areas west of the Hudson River and New York
+City; and
+
+WHEREAS, by Resolution, dated July 20, 2016, the Irvington Board of Trustees
+approved the submission of an application by Sustainable Westchester on behalf of the Steering
+Committee and the five participating villages for a $150,000 grant from the New NY Bridge
+Community Benefits Program to fund a proposed Active Transportation Corridor Study and Plan
+along U.S. Route 9 in the Rivertowns and interconnecting with the planned bicycle-pedestrian
+lane on the New NY Bridge (the “Project”); and
+
+WHEREAS, after the application was favorably received and the grant was awarded, the
+Steering Committee, through the administrative support of the Village of Irvington, procured the
+services of transportation consultant Nelson\Nygaard to perform a conceptual study evaluating
+the potential for implementing a shared roadway strategy along Route 9 (the “Study”); and
+
+WHEREAS, the Study included extensive public outreach, including five open-house
+sessions, a public survey and the maintenance of a website to share information with and receive
+comments from the general public; and
+
+WHEREAS, the Study demonstrated the potential to build a bike-pedestrian connection
+between the five Villages and the new Mario M. Cuomo Bridge, and examined related issues
+concerning safety, transit access, traffic calming, walkability, sidewalks, crosswalk
+configurations, parking availability and motor vehicle level of service; and
+
+WHEREAS, the implementation of the Project over the full Project area is expected to
+result in significant health and lifestyle enhancements for Rivertowns residents and increased
+tourism and economic benefit for the area merchants; and
+
+WHEREAS, the Steering Committee and Nelson\Nygaard convened a public meeting to
+present the completed Study to the public at Mercy College on November 17, 2018 and the
+completed study and other plan documents continue to be available to the public on
+route9active.org; and
+
+[page 45]
+WHEREAS, the Board of Trustees has reviewed the Study and agrees in principle with
+that the goals contained therein are worthy of further consideration and pursuit; now therefore be
+it
+
+RESOLVED, that the Board of Trustees supports the concept of dedicated bike lanes,
+but has significant concerns about their viability and potential impact on traffic and pedestrian
+safety throughout the Route 9 corridor in the Village of Irvington, including but not necessarily
+limited to:
+
+e The traffic impact, particularly on the full length of North Broadway and on South
+Broadway from Main Street to Harriman Road
+Loss of parking near the business district
+Impact on and interaction with driveways from adjacent bike lanes; and
+
+FURTHER RESOLVED, that the Board of Trustees encourages future development of
+the Route 9 Active Corridor plan, with a keen focus on vehicle and pedestrian safety.

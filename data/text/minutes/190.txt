@@ -1,0 +1,249 @@
+[page 1]
+REGULAR MEETING OF THE MAYOR AND BOARD OF TRUSTEES OF THE VILLAGE OF IRVINGTON,
+NEW YORK HELD ON MONDAY, APRIL 3, 2006 AT 7:00 P.M. AT VILLAGE HALL, 85 MAIN
+STREET, IRVINGTON, NEW YORK.
+
+Present:   Dennis P. Flood, Mayor
+   David A. Klassen, Trustee
+   Erin Malloy, Trustee
+   Patricia Ryan, Trustee
+   Donald P. Marra, Village Administrator
+   Lawrence S. Schopfer, Clerk-Treasurer
+   Edward J. Ritter, Deputy Clerk-Treasurer
+   Lino J. Sciarretta, Deputy Village Attorney
+   Louis Grieco, Police Chief
+
+The Board held a work session from 7:00 p.m. until 8:00 p.m.
+
+At 8:00 p.m., Mayor Flood called the meeting to order and led the attendance in the pledge of allegiance
+to the flag of the United States of America.
+
+Mayor Flood opened the floor to public comment on matters not contained on the agenda of the regular
+meeting. Brenda Livingston commented on future sign legislation and new residents having access to the
+Village Code.
+
+Mayor Flood deferred the adoption of the minutes of the regular meeting of the Board of Trustees held
+March 20, 2006 and March 21, 2006 until such time as a quorum could be present.
+
+Village Justice Lawrence H. Ecker performed the swearing in of Trustee Erin Malloy for a 2-year term.
+
+Village Justice Lawrence H. Ecker performed the swearing in of Trustee Patricia Ryan for a 2-year term.
+
+Mayor Flood opened the public hearing regarding the tentative fiscal year 2006/07 operating budget.
+Mayor Flood outlined key areas of the proposed operating budget. After some discussion, Mayor Flood
+requested that the hearing be continued to the April 17, 2006 Regular meeting of the Board of Trustees to
+allow additional time for any public comments or questions.
+
+RESOLUTION 2006-055
+ADOPTION OF THE NATIONAL INCIDENT MANAGEMENT SYSTEM (NIMS)
+
+Trustee Klassen offered the following resolution, which was seconded by Trustee Ryan and adopted:
+
+   WHEREAS, In Homeland Security Presidential Directive (HSPD)-5, the President directed the
+Secretary of the Department of Homeland Security to develop and administer a National Incident
+Management System (NIMS), which would provide a consistent nationwide approach for federal, state,
+local and tribal governments to work together more effectively and efficiently to prevent, prepare for,
+respond to, and recover from domestic incidents, regardless of cause, size or complexity; and
+
+   WHEREAS, the collective input and guidance from all federal, state, local and tribal homeland
+security partners has been, and will continue to be, vital to the development, effective implementation and
+utilization of a comprehensive NIMS; and
+
+   WHEREAS, it is necessary that all federal, state, local, and tribal emergency management
+agencies and personnel coordinate their efforts to effectively and efficiently provide the highest levels of
+incident management; and
+
+   WHEREAS, to facilitate the most efficient and effective incident management it is critical that
+federal, state, local, and tribal organizations utilize standardized terminology, standardized organizational
+structures, uniform personnel qualification standards, uniform standards for planning, training, and
+exercising, comprehensive resource management, and designated incident facilities during emergencies or
+disasters; and
+
+   WHEREAS, the NIMS standardized procedures for managing personnel, communications,
+facilities and resources will improve the state's ability to utilize federal funding to enhance local and state
+agency readiness, maintain first responder safety, and streamline incident management processes; and
+
+[page 2]
+Page 2 - Minutes of April 3, 2006 Village Board Meeting
+
+WHEREAS, the Incident Command System components of NIMS are already an integral part of
+various incident management activities throughout the state, including all public safety and emergency
+response organizations training programs; and
+
+   WHEREAS, the National Commission of Terrorist Attacks (9-11 Commission) recommended
+adoption of a standardized Incident Command System, now therefore be it
+
+   RESOLVED, Mayor Dennis P. Flood and the Board of Trustees do hereby mandate the National
+Incident Management System be utilized for all incident management in the Village of Irvington,
+effective immediately.
+
+The vote resulted as follows:
+
+   AYES:   4   (Mayor Flood, Trustees Klassen, Malloy, Ryan)
+   NAYS:   NONE
+
+RESOLUTION 2006-056
+POLICY ON CYBER SECURITY CITIZENS’ NOTIFICATION
+
+Trustee Klassen offered the following resolution, which was seconded by Trustee Ryan and adopted:
+
+   RESOLVED, State Technology Law § 208 requires notification to citizens when the private
+information of residents is compromised, and
+
+   WHEREAS, all State and Local governments must have a policy that outlines exactly when and
+how such notification will take place, now therefore be it
+
+   RESOLVED, to adopt the following policy regarding Cyber Security Citizens’ Notification:
+
+   A. This policy is consistent with the State Technology Law § 208 as added by Chapters 442 and 491
+   of the Laws of 2005. This policy requires notification to affected New York residents and non-
+   residents. New York State values the protection of private information of individuals. The
+   Village of Irvington (the “Municipality”) is required to notify an individual when data, which is
+   maintained by the Municipality and contains the individual’s private information, has been, or is
+   reasonably believed to have been, compromised.
+   B. The Municipality, after consulting with the State’s Office of Cyber Security and Critical
+   Infrastructure Coordination (CSCIC) to determine the scope of the breach and restoration
+   measures of its compromised data, must notify an individual when it has been determined that
+   there has been, or is reasonably believed to have been a compromise of the individual’s private
+   information through unauthorized disclosure.
+   C. A compromise of private information means the unauthorized acquisition of unencrypted
+   computerized data with private information.
+   D. If encrypted data is compromised along with the corresponding encryption key, the data is
+   considered unencrypted and thus falls under the notification requirements.
+   E. Notification may be delayed if a law enforcement agency determines that the notification impedes
+   a criminal investigation. In such case, notification will be delayed only as long as needed to
+   determine that notification no longer compromises any investigation.
+   F. The Municipality will notify the affected individual directly by one of the following methods:
+   1. Written notice;
+   2. Electronic notice, provided that the person to whom notice is required has expressly
+   consented to receiving notice in electronic form and a log of each notification is kept by
+   the Municipality that notifies affected persons in such form;
+   3. Telephone notification, provided that a log of each notification is kept by the
+   Municipality that notifies affected persons; or
+   4. Substitute notice, if the Municipality demonstrates to the state Attorney General that the
+   cost of providing notice would exceed $250,000, that the affected class of persons to be
+   notified exceeds 500,000, or that the Municipality does not have sufficient contact
+   information. The following constitute sufficient substitute notice:
+   1. E-mail notice when the Municipality has an e-mail address for the subject persons;
+   2. Conspicuous posting of the notice on the Municipality’s web site page, if the
+   Municipality maintains one; and
+   3. Notification to major statewide media.
+   G. The Municipality must notify, CSCIC as to the timing, content and distribution of the notices and
+   approximate number of affected persons.
+   H. The Municipality must notify the Attorney General and the Consumer Protection Board,
+   whenever notification to a New York resident is necessary, as to the timing, content and
+   distribution of the notices and approximate number of affected persons.
+
+[page 3]
+Page 3 - Minutes of April 3, 2006 Village Board Meeting
+
+I. Regardless of the method by which notice is provided, the notice must include contact
+   information for the Municipality making the notification and a description of the categories of
+   information that were, or are reasonably believed to have been, acquired by a person without
+   valid authorization, including specification of which of the elements of personal information and
+   private information were, or are reasonably believed to have been, so acquired.
+   J. This Policy applies not only to information maintained by the Municipality itself, but also to
+   information maintained on behalf of the Municipality by a third party.
+   K. When more than 5,000 New York residents must be notified at one time, then the Municipality
+   must notify the consumer reporting agencies as to the timing, content and distribution of the
+   notices and the approximate number of affected individuals. This notice, however, will be made
+   without delaying notice to the individuals.
+
+Definitions
+   Consumer Reporting Agency: Any person which, for monetary fees, dues, or on a cooperative
+   nonprofit basis, regularly engages in whole or in part in the practice of assembling or evaluating
+   consumer credit information or other information on consumers for the purpose of furnishing
+   consumer reports to third parties, and which uses any means or facility of interstate commerce for the
+   purpose of preparing or furnishing consumer reports. The state attorney general is responsible for
+   compiling a list of consumer reporting agencies and furnishing the list upon request to the
+   Municipality.
+
+   Data: Any information created, stored (in temporary or permanent form), filed, produced or
+   reproduced, regardless of the form or media. Data may include, but is not limited to personally
+   identifying information, reports, files, folders, memoranda, statements, examinations, transcripts,
+   images, communications, electronic or hard copy.
+
+   Information: The representation of facts, concepts, or instructions in a formalized manner suitable
+   for communication, interpretation, or processing by human or automated means.
+
+   Personal Information: Any information concerning a natural person which, because of name,
+   number, personal mark or other identifier, can be used to identify such natural person.
+
+   Private Information: Personal information in combination with any one or more of the following
+   data elements, when either the personal information or the data element is not encrypted or encrypted
+   with an encryption key that has also been acquired:
+   1. social security number; or
+   2. driver’s license number or non-driver identification card number; or
+   3. account number, credit or debit card number, in combination with any required security
+   code, access code, or password which would permit access to an individual’s financial
+   account
+   “Private information” does not include publicly available information that is lawfully made
+   available to the general public from federal, state, or local government records.
+
+   Third Party: Any non-municipal employee such as a contractor, vendor, consultant, intern, other
+   municipality, etc.
+
+The vote resulted as follows:
+
+   AYES:   4   (Mayor Flood, Trustees Klassen, Malloy, Ryan)
+   NAYS:   NONE
+
+Mayor Flood announced that there would be a public hearing on April 17, 2006 to amend Chapter 213
+(vehicles and traffic), Article II – Prohibited Parking and Article IV Limited Parking.
+
+RESOLUTION 2006-057
+REQUEST FROM THE IRVINGTON SCHOOL DISTRICT AND IRVINGTON EDUCATION
+FOUNDATION, FOR A WALK/RUN FOR EXCELLENCE EVENT.
+
+Mayor Flood noted that the Village received correspondence from Allyson Kossow Felix, co-chair of the
+Irvington Education Foundation, requesting the use of Village roads for a walk/run for excellence event
+on Sunday, June 4, 2006.
+
+Trustee Klassen offered the following resolution, which was seconded by Trustee Ryan and adopted:
+
+[page 4]
+Page 4 - Minutes of April 3, 2006 Village Board Meeting
+
+WHEREAS, the Village of Irvington has received correspondence from Allyson Kossow Felix,
+co-chair of the Irvington Education Foundation, requesting the use of Village roads for a walk/run for
+excellence event on Sunday, June 4, 2006, therefore be it
+
+   RESOLVED, that Irvington High School and the Irvington Education Foundation is permitted to
+use Village roads for the purpose of holding a walk/run for excellence event on Sunday, June 4, 2006 as
+requested.
+
+The vote resulted as follows:
+
+   AYES:   4   (Mayor Flood, Trustees Klassen, Malloy, Ryan)
+   NAYS:   NONE
+
+Trustee Coddington (submitted via e-mail) reported on the activities of the Highway Department who
+have been raking out and picking up leaves; filled numerous potholes throughout Village; assisted the
+Water Department with reading meters and rewires; began improving tree wells on Main Street by
+digging out existing gravel and replacing with mulch; replaced sections of sidewalk on Main Street to
+eliminate tripping hazards; performed extensive repairs on a large catch basin at Cyrus Field Road;
+completed cleanup operations of roadway shoulders on Cyrus Field Road; removed a very large Village
+tree from Belmont Drive that fell in the recent windstorms; over saw the installation of concrete curbing
+by Transit Construction Company in Ardsley Park East and performed maintenance on spring equipment.
+The Department also assisted the Parks Department with clean up of Scenic Hudson and Matthiesen Parks
+and helped prepare the ball fields for spring
+Trustee Coddington also reported (via e-mail) on the activities of the Water Department who continued
+the mark outs for G.I.S. mapping; jetted a sewer on Dunham Place; removed fire hydrant flags from Main
+Street and the side streets off of Main; had the generator serviced at the Legend Hollow pump station;
+assisted a resident with a service leak at 128 North Broadway and Met with the Department of Health, for
+the annual sanitary survey.
+
+Trustee Klassen reported that the Beautification Committee has been hard at work throughout the Village
+planting for the spring. He further reported that April 22, 2006 is Earth Day and there would be Earth Day
+activities at Scenic Hudson and Matthiesen Parks.
+Trustee Klassen thanked Jonathan Siegel and Richard Livingston for their service to the Village of
+Irvington as Trustees and he also welcomed Erin Malloy and Patricia Ryan to the Board.
+
+Village Administrator Marra reported that the Village had received a $5,000 grant from the DEC to
+perform a tree survey. The Village of Irvington has been approved as a Greenway Compact Community.
+Administrator Marra also reported that Verizon is removing the large boxes, referred to as “refrigerators”
+that have been placed by Verizon throughout the Village.
+
+There being no further business, the meeting was adjourned.
+
+Edward J. Ritter, Deputy Clerk-Treasurer
