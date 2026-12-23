@@ -1,0 +1,1811 @@
+[page 1]
+10.
+
+AGENDA
+WORKSESSION
+OF THE BOARD OF TRUSTEES
+VILLAGE OF IRVINGTON, NEW YORK
+WEDNESDAY, SEPTEMBER 12, 2012 - 7:00 P.M.
+IRVINGTON VILLAGE HALL — TRUSTEES’ MEETING ROOM
+
+Call to order by Mayor Brian C. Smith.
+
+Pledge of allegiance to the flag of the United States of America.
+Announcements:
+
+a. Hudson River Valley Ramble — September 15, 2012
+
+b. Aquefect — October 6, 2012
+
+Update from the Historic District Committee.
+
+Review of the proposed Tree Preservation law.
+
+Review of the proposed Sign law.
+
+Review of Planning Analysis prepared to address a Proposed Zone Change in certain
+portions of the 1F-20 zone along North Broadway.
+
+Review of a recent amendment to the State Competitive Bidding Statute.
+Executive session regarding two personnel matters.
+
+Adjournment.
+
+[page 2]
+SUMMARY: TPC Responses to Village Attorney's Comments
+9-3-12
+
+Executive Summary
+
+Tree Preservation Code 2012
+
+TPC Reponses to Village Attorney Comments
+September 3, 2012
+
+Summary: The Village Attorney read through the proposed code version “Draft 6-13-12” and
+made some language and organization changes directly on a copy of the document. As well,
+she listed a series of questions to the various paragraphs as indicated below.
+
+The TPC has reviewed and agreed with the majority of the language and organization changes
+that the Village Attorney has proposed. in the new version “Draft 9-3-12”, changes that have
+been made in accordance with these changes are shown in red.
+
+We address each of the questions the Village Attorney raised below.
+
+Village Attorney comments on proposed Tree Code from 7-18-12 are in BLACK
+TPC responses are in BLUE
+
+2 Purpose and Intent - “Preserve our tree resources in municipal parks and easements”
+
+How does the statute affect this?
+
+The proposed code defines “Public Protected Trees” as being those of 8” DBH or greater
+located on Village-owned property (including parks and easements) and trees of any size
+growing in tree wells (street trees). It is now a violation for anyone other than the Village itself to
+remove or damage Public Protected Trees. (Except, of course, Con Ed as part of their
+vegetation management plan).
+
+3 Definitions — Certified Arborist
+Why only Connecticut and New Jersey?
+We have changed this to enumerate examples of arborist certification agencies.
+
+3 Definitions — Landscape Plan
+Should also show existing plants in addition to those to be planted.
+We have added this to the definition.
+
+3 Definitions — Protected Shrub — “A shrub ... that has been found by the TPC to provide ...”
+This is too amorphous. It does not give the property owner notice.
+
+We have removed the concept of “historic or unique value” from the definition of a protected
+shrub.
+
+3 Definitions — Protected Tree — 1” seems small
+
+We have changed the instances where we stipulated 1” DBH to 3” DBH. The rationale is that
+up to 3” CAL trees can be replaced one-to-one with Nursery stock, whereas anything larger is
+hard to find, hard to transport and transplant and has a lower survival rate.
+
+3 Definitions — Replanting Agreement
+
+What if the property owner won't sign the replanting agreement?
+
+If the homeowner doesn't sign the Replanting Agreement they don’t get the permit. However,
+they can appeal the TPC decision. In practice, a number of homeowners have “renegotiated”
+the agreement that the TPC originally put forward — either wanting to plant fewer trees, different
+
+Page 1
+
+[page 3]
+SUMMARY: TPC Responses to Village Attorney's Comments
+9-3-12
+
+trees, not being able to afford what we suggested or feeling that there is no room for more trees
+on their property.
+
+3 Definitions —- Restoration Requirement
+
+Suggest that the term be called “Restoration Agreement” since that’s what it is.
+
+Also, what if the property owner won't sign the restoration agreement?
+
+We've changed the term to “Restoration Agreement” as suggested. If the property owner
+doesn’t sign the agreement, the violation stays in court. The existing code provided provisions
+for ongoing fines if a violation continued, but we were asked to remove that from our revised
+code last time around. Obviously, most homeowners don't want to have an unresolved violation
+forever, so eventually they will either appeal or negotiate or both.
+
+3 Definitions — Tree or Shrub of Historic or Unique Value = “tree or shrub located in a viewshed
+overlay zone”
+
+How is this an example of historic/unique value?
+
+Is this too broad an example?
+
+We moved the notion of trees being protected in a viewshed overlay zone to the definition of
+Protected Trees. The idea here is that there are areas where the trees are part of the view, and
+it would be deleterious to the public benefit to cut them all down.
+
+3 Definitions — Tree Protection Zone.
+
+We eliminated the definition for TPZ, as we realized that it was not referred to in the text after
+our last round of changes. The definition of Critical Root Zone (CRZ) has been made clearer,
+and when protecting the root zone is referred to now, we use the term CRZ.
+
+5 Disallowed Activities
+
+The first paragraph would prohibit removing a tree with a permit and it contradicts the next
+section (6) in part.
+
+Shouldn't cutting down a tree altogether be included on the list of “examples”?
+
+We changed both the Disallowed and the Regulated Activities sections to eliminate this conflict.
+
+7A Emergency Removal of Protected Trees
+
+What does the Village Clerk do with the findings communicated to it by the TPC?
+
+We have clarified the role of the Village Clerk in the Emergency procedure — the Clerk tells the
+TPC that it’s an emergency. The TPC goes and looks and gets back to her within 24 hours to
+tell her whether the permit has been approved or not. If it's been approved, she issues the
+permit. If its been disapproved (i.e. is not a real emergency) she tells them that and they usually
+appeal the decision, either by e-mail or phone calls. We usually let the permit “revert” from
+Emergency to Regular. If we were to not get back to the Clerk within one business day, she
+would go ahead and issue the permit. In actuality, we can communicate so freely now — what
+with e-mail and cell phones, that the Clerk would certainly know whether or not a TPC member
+would be available to check out the tree within the requisite 24 hrs.
+
+9 Procedural requirements for permits
+
+Who grants the permit?
+
+We're not absolutely sure what is being asked here. The TPC approves the request — the
+Village Clerk issues the permit. If there is more to the question than that, please clarify.
+
+Page 2
+
+[page 4]
+SUMMARY: TPC Responses to Village Attorney's Comments
+9-3-12
+
+10 Protected Public Trees — second paragraph regarding utilities
+
+What is distribution vegetation management?
+
+When does the list of trees need to be forwarded to TPC?
+
+We have added a definition of Utility Distribution Line Vegetation Management. We've changed
+the text to day that the list of trees needs to be forwarded to the TPC before tree removal
+begins. We recognize that this is a point for further discussion. It may be an issue for the TPC
+to put time requirements on the DPW. We certainly got push-back from the DPW about
+requiring a time-frame for notification of the TPC when public protected trees are removed.
+
+Does Con Ed have total discretion over the fate of the trees?
+
+As far as the question of Con-Ed’s “total discretion” — this is also a touchy and ambiguous
+subject. Some local governments have tried to introduce the notion that Con Ed can’t do
+anything to their trees without their permission. However, it seems that minimizing power
+outages trumps everything, and there is little realistic possibility that Irvington could tell Con Ed
+what to do at this point in time. BUT, there has been some success in “negotiating” with them —
+especially when it comes to trimming the sycamores along Broadway. It’s my understanding
+that the DPW drives around with a Con Ed arborist to look at each tree that they’ve slated for
+removal — in the past Mark Gilliland has ridden shotgun. At least there would be room, in that
+scenario, to ask that a tree be trimmed rather than removed, or at least find out why they want
+to take it down.
+
+It would be up to the Board of Trustees to decide whether Irvington wanted to try to regulate
+utility distribution line clearance.
+
+11 Penalties for Violations
+
+Does mechanical damage include knocking over a tree with a truck?
+
+We have fleshed out the examples given under “mechanical damage” — and, yes, knocking
+down a tree with a truck counts. Of course, the argument can be made that mechanical
+damage to a street tree cannot be repaired. Especially not for $100. More than half of the Main
+Street trees have suffered truck damage — mostly broken or ripped-off branches. All it does is
+make them in even worse shape. Would $100 cover the costs of having The Care of Trees
+come and clean up the wound? If we ever end up re-doing our street trees, then maybe we
+should get serious about fining people for damaging them.
+
+11B — restoration requirements
+What if property owner won't sign the restoration agreement?
+Same question as on page 2.
+
+The last sentence of the first paragraph in 11B regarding how the restoration requirement is
+arrived at seems to go beyond the scope of this law.
+
+We have modified this section of the paragraph, to include the Building Inspector in the decision
+about what would need to be restored. In the past, some of the more brazen violators of the
+tree code have not only cut down a bunch of trees but also re-graded the area, built walls, built
+patios and so on. If, in the course of looking at the tree code violation, we realize that other stuff
+has been done, we call in the Building Inspector. One way that the person could then clear their
+violations, at least in theory, would be to restore the landscape back to it’s original state and
+then plant new trees according to a landscape plan that we would all agree on. Most times, the
+person needs to go through the Planning Board process, and restoring the trees then gets
+
+Page 3
+
+[page 5]
+SUMMARY: TPC Responses to Village Attorney's Comments
+9-3-12
+
+incorporated into the Site Plan. So if this part of the paragraph needs to come out, we
+understand.
+
+12 Appeals
+
+Should the TPC get some notice that an appeal is being made rather than having someone just
+“attend” a meeting?
+
+We changed this section so that the person lets the Village Clerk know that they want to appeal,
+then we set up a meeting with them. Usually, those who want to appeal communicate with us
+directly, as we said above, either by phone or e-mail, and we “invite” them to our next meeting.
+it may be better to have the buffer of the Clerk — for an appeal to the Board of Trustees, written
+notice is required. Maybe we should require written notice as well? Some of them do it in an e-
+mail, but is it copied to the Village?
+
+Must the Board of Trustees hold a hearing upon an appeal?
+
+The Board of Trustees can do whatever they want with an appeal. There was an appeal to the
+Board of Trustees a couple years ago — done by sending a letter that was read in the
+“correspondence” part of the Trustees meeting — but the homeowner in question failed to show
+up at the BOT meeting. So the mayor urged the TPC to negotiate with the person, and, | guess,
+also let the person know that they needed to try to reach an agreement with the TPC before the
+BOT could or would intervene. So it was settled “out of court’.
+
+14 Tree Preservation Commission
+
+TPC members “may” have general knowledge of trees and shrubs... If it not required, then
+don't include it here. However, the definition for Tree Preservation Commission establishes
+certain requirements. These should be consistent or one should reference the other.
+We've changed this — they “shall” have general knowledge.
+
+14C quorum of 2 is less than a majority. Is this what is intended?
+
+We took away the quorum definition. This is a knotty problem, because with tree removal, there
+is pretty much always a sense of urgency and time constraints. The TPC members each have
+their own schedules — we usually don't go as a group to look at trees. This is mostly because
+the vast majority of applications we get are for trees that are obviously dead or in severe decline
+—we don't all need to look at the tree to determine that a permit should be issued. Sometimes
+only one of us has time to go look. We let each other know when there’s an application that has
+issues associated with it - then we make sure that we go look at the tree and have a discussion
+about why to approve or disapprove the application.
+
+If you have any suggestions about how to make the process clearer or make more sense, we
+would appreciate it!
+
+Page 4
+
+[page 6]
+PROPOSED Irvington Tree Preservation Code Revised September 3, 2012
+
+TITLE: TREE PRESERVATION CODE 2012 - Revisions are in Red
+
+Note: The accompanying Executive Summary details changes that have been made in
+response to comments from the Village Attorney.
+
+OUTLINE
+1 Legislative Intent
+2 Definitions
+3 Allowable Activities
+4. Prohibited Activities
+5. Regulated Activities: Permit Is Required for Removing Protected Trees and Shrubs
+6. Emergency Removal of Protected Trees
+7 Procedural Requirements for Tree Removal Permits
+8 Granting of Tree Removal Permits
+9. Public Protected Trees
+10. Penalties for Violations
+
+11. Appeals
+12. Tree Valuation
+
+13. Tree Preservation Commission
+
+§1. Legislative Intent:
+
+The Village of Irvington finds that the existence
+contribution to the health, safety and gener:
+large. Trees, in addition to their aestheti
+energy conservation, temperatu:
+improve air quality and reduces
+environment increase as
+provides shade, offers wind
+flooding, offers a natural bai
+ecological systems. Trees, tog
+commercial establishments, ant k
+the Village and its historic, non-urba’
+
+igton citizens and the community at
+tial to riparian habitat, wildlife,
+healthy ecology of the area; trees help
+hese benefits to the community and
+
+ields advantageous microclimates and fundamental
+ubs, contribute to property values of residential and
+
+Our community's investment in its tree resources has accrued over many years. This
+investment can be rapidly squandered by indiscriminate damage to and destruction of trees,
+especially mature and/or specimen trees and shrubs. Unregulated destruction of trees and
+unacceptable pruning practices cause barren and unsightly conditions, increase municipal
+expense to control drainage and soil erosion problems, impair the stability and value of
+developed and undeveloped property and negatively impact the health, safety, environment,
+ecosystems and general welfare of the inhabitants of the Village of Irvington.
+
+This ordinance establishes policies, regulations and standards necessary to ensure that the
+Village will continue to realize the benefits provided by our trees. The provisions of this
+ordinance are enacted to:
+
+o Control and regulate the indiscriminate cutting and destructive or excessive
+pruning of trees.
+
+Draft 9-3-12 Irvington Tree Preservation Commission
+page |
+
+[page 7]
+PROPOSED Irvington Tree Preservation Code Revised September 3, 2012
+
+o Increase species and age diversity of our tree population to provide long-term
+stability of the aggregate canopy and ecosystem by requiring re-planting when
+trees are removed.
+
+o Preserve our trees and the non-urban appearance of our Village by encouraging
+owners of existing homes, vacant lands and commercial parcels to save or
+replace mature tree species when developing their parcels.
+
+co Protect public trees in municipal parks and easements.
+
+co Facilitate Village stewardship of air, water, land and living resources, to
+sustainably protect the environment for the use of this and future generations.
+
+§2. Definitions:
+
+For the purposes of this chapter, the following words and phrases shall have the following
+meanings:
+
+CERTIFIED ARBORIST — An individual who has obtained knowledge and competency in
+arboriculture or forestry through an accredited body such asithe International Society of
+
+ecticut Department of
+sl Forester Program.
+
+CERTIFIED ARBORIST REPORT -A report prepared bya a borist containing specific
+but not limited to: species,
+
+Bread, age, pruning history
+
+rborist’s name, address,
+
+size, location, condition, structure, height, crown jf te
+and present of pes or disease. The reports a
+
+maintenance of tree health
+branches, extending at lea
+thought of as a circle wit!
+the equation: (DBH X 1.5)
+
+DBH (DIAMETER AT BREAST
+measuring the diameter of the trunk
+determining DBH in some of the m
+
+HT) standard measurement of tree size taken by
+“@ height of 4.5 ft above ground level. Guidelines for
+complicated situations are as follows:
+
+If the tree has branches, bumps or forks that interfere with DBH measurement, measure
+below that point and record the height at which DBH was determined.
+
+If the tree is growing vertically on a slope, measure DBH from the uphill side of the slope.
+* If the tree is leaning, measure DBH in the direction of the lean.
+
+* If the tree splits into several trunks close to the ground (i.e. has a multi-stemmed or low-
+branched habit), the DBH of the tree is the sum of the DBH of each trunk.
+
+DESTRUCTIVE PRUNING PRACTICES — Pruning of a mature tree in ways that are in violation
+of Best Practices, as defined by the American National Standards Institute Guidelines for Tree
+Pruning [ANSI A300 Part 1]. Destructive pruning practices include, but are not limited to, tree
+topping, defined as cutting back large diameter branches to stubs, and removal of more than
+25% of a tree’s canopy.
+
+Draft 9-3-12 Irvington Tree Preservation Commission
+page 2
+
+[page 8]
+PROPOSED Irvington Tree Preservation Code Revised September 3, 2012
+
+DOWNED TREE — A tree that has fallen over or is broken and is lying on the ground or ona
+structure.
+
+DRIPLINE — The outermost limit of the canopy of a tree as delineated by the perimeter of its
+branches and which, extended perpendicularly to the ground, encloses the tree.
+
+GIRDLING - An activity that removes or injures the bark of a tree trunk, typically extending
+around much of the tree’s circumference.
+
+HAZARDOUS TREE — A tree that exhibits serious defects; obvious and visible signs that the
+tree is failing and that it presents an imminent threat to the health and safety of persons,
+property, power lines or places where people gather. Examples of serious defects include, but
+are not restricted to, one or more of the following conditions:
+
++ Excessive damage by an act of God, usually a weather event such as windstorm, lightning
+strike or flooding, with major broken branches, split trunk, large cracks or other defects
+that cannot be corrected by pruning.
+
+* Severe cracks in the main stem or in branch unions that penetrate deeply into the wood of
+the tree.
+
+* Advanced decay associated with cracks, branch
+and buttress roots. Evidence of fungal activity in
+growing on root flares, stems, or branches can be,
+
+ities in the tree or root flares
+‘ooms, conks, and brackets
+
+.
+
+Leaning beyond 45 degrees from vertical with, ‘ecent root exposure, soil
+movement or soil mounding. :
+
+* Supported solely by the action of anoth
+
+INVASIVE OR UNDESIRABLE TREE or
+impact, for example: excessive re fe; undesirable impact on soil flora,
+p tive insect, amphibian, bird and mammal food
+
+web. The TPC maintains adis i considered invasive or undesirable.
+
+LICENSED PROFESSIONAL TREE CARE COMPANY — A business that has a current and
+valid Westchester County Home Improvement license and employs or consults with at least one
+Certified Arborist, and which carries valid certificates of insurance, including proof of liability
+coverage for personal and property damage and worker's compensation for work performed.
+PREFERRED SPECIES LIST — A list of tree or shrub species for various sites and conditions,
+including such characteristics as “under wires’, “native”, “urban/street tree”, maintained by the
+TPC.
+
+PROTECTED SHRUB -- An established shrub, colony or area of shrubs and brushland that is
+deemed to include rare or endangered plant species, serves as a visual buffer, or provides
+important wildlife and/or environmental benefits and services. Such services include, but are
+not limited to, habitat, native food source, riparian buffer, forest conservation buffer or location
+ona steep slope.
+
+Draft 9-3-12 Irvington Tree Preservation Commission
+page 3
+
+[page 9]
+PROPOSED Irvington Tree Preservation Code Revised September 3, 2012
+
+PROTECTED TREE -- Any of the following:
+* A tree with a DBH of eight (8) inches or more, regardless of location.
+
+* A tree with a DBH of three (3) inches or more located in a Wetland, Watercourse Buffer or
+Watershed Buffer (as defined elsewhere in Village Code).
+
+* A tree with a DBH of three (3) inches or more located on a Steep Slope (as defined
+elsewhere in Village Code).
+
+¢ A tree that has been preserved or planted as a requirement of Site Development Plan
+approval or as part of a previous replanting or restoration agreement.
+
+eA tree of Historic or Unique Value to the Village (as defined herein).
+
+* A tree with a DBH of three (3) inches or more located in a viewshed overlay zone, as
+defined elsewhere in Village Code. The TPC maintains a list of viewshed overlays; such
+list should not be deemed all-inclusive or complete.
+
+¢ A tree with a DBH of three (3) inches or more designated by the New York State
+Department of Environmental Conservation as a protegted native plant for our region.
+
+PUBLIC PROTECTED TREE -— (1) A tree with a DBH of 8” o1 located on lands owned by
+the Village or land upon which easements are imposed it of the Village; (2) A tree,
+regardless of size, planted in a designated tree well or cus
+
+specifying types and sizes of trees and/or shrubs 46 5 “asigeplacements for those that
+have been removed, signed by the property owner.
+
+en the property owner and the TPC
+led as replacements for those that
+have been removed in violation, i both the property owner and an
+authorized agent of the Villag
+
+ree Removal Permit Application” available
+lo be submitted by any party wishing to remove
+lined herein,
+
+TREE DAMAGE - An activity that
+protected tree.
+
+TREE OR SHRUB OF HISTORIC OR UNIQUE VALUE -- A tree or shrub with unique or
+noteworthy characteristics or intrinsic value, including, but not limited to: species, age, location,
+historical significance, ecological value, or incomparable or irreplaceable aesthetic benefit to the
+community or environment. Examples include:
+
+antly degrades the immediate or long-term viability of a
+
+* “Champion” tree listed on an accredited tree registry, or shown to be of comparable size to
+such listed tree.
+
+* Rare or endangered species on federal or state lists.
+
+* Specimen tree or shrub exhibiting qualities such as noteworthy leaf color or shape,
+peeling bark, floral display, fruit, overall form or habit, unique wildlife habitat support, or
+rarity.
+
+The TPC maintains a list of Trees and Shrubs with Historic or Unique Value; such list should not
+be deemed all-inclusive or complete.
+
+Draft 9-3-12 Irvington Tree Preservation Commission
+page 4
+
+[page 10]
+PROPOSED Irvington Tree Preservation Code Revised September 3, 2012
+
+TREE PRESERVATION COMMISSION (TPC) — A committee constituted by the Village Board
+of Trustees composed of volunteers with appropriate expertise to evaluate TPC Applications in
+accordance with the Irvington Tree Preservation Code and to provide such expertise to the
+Village Board of Trustees, Planning Board or any other Village officials as requested.
+
+TREE REMOVAL PERMIT — A permit approved by the TPC and duly issued by the Village
+Clerk or designee pursuant to the terms of this chapter. The permit consists of a written letter
+acknowledging which trees have been approved for removal and is accompanied by a Permit
+Sign to be posted publicly. The permit may also include additional compliance requirements
+such as a Replanting Agreement or Landscape Plan.
+
+TREE RISK ASSESSMENT — A tree risk assessment is a determination of the extent to which a
+tree is hazardous using an industry-wide rating scale taken from “A Photographic Guide to the
+Evaluation of Hazard Trees in Urban Areas” published by the ISA. Risk is rated by evaluating
+the probability of failure of the tree, its size and the targets that could be damaged ifit fails. An
+ISA Tree Hazard Evaluation Form is available from the TPC.
+
+UTILITY DISTRIBUTION LINE VEGETATIVE MANAGEMENT - The procedure by which
+electrical utility companies manage potential or existing conflict between power lines and
+vegetation, thereby minimizing tree-related power outa: most vegetative management
+involves tree trimming, trees that pose hazards to pow use of ill health, proximity to
+the lines or other problems may be determined to be ha: ility’s arborist and be
+removed.
+
+§3. Allowable Activities:
+A tree removal permit is not required for:
+. Removal of any tree
+° Removal of a D
+
+. Routine pruni
+
+§4. Prohibited Activities:
+
+No person, firm or corporation shall purposely, carelessly or negligently take any action that will
+result in killing, destroying or significantly degrading the immediate or long-term viability of any
+protected tree or shrub. Such actions include, but are not limited to:
+
+* Removal of a protected tree or shrub without a permit.
+¢ Destructive tree pruning.
+
+¢ Use of climbing spikes, nails or hooks, except for the purpose of total tree removal in
+compliance with the requirements of this chapter.
+
+* — Girdling or partial girdling or other significant bark damage.
+
+* Compaction of CRZ due to construction or other activity. Disallowed activity within
+the CRZ includes: traversal, access or parking by construction vehicles; manual
+construction activities excluding landscaping (unless specifically authorized by an
+approved Site Development Plan); excavation and stockpiling of materials.
+
+« — Installation of impervious surfaces over more than 25% of root zone.
+
+Draft 9-3-12 Irvington Tree Preservation Commission
+page 5
+
+[page 11]
+PROPOSED Irvington Tree Preservation Code Revised September 3, 2012
+
+* Severing or trenching through more than 25% of the root zone.
+* Grade change exceeding three (3) inches within the CRZ.
+¢ Poisoning in any manner.
+
+§5. Regulated Activities: Permit Is Required for Removing Protected Trees and Shrubs.
+No person, firm or corporation shall purposely, carelessly or negligently cut down any protected
+tree or shrub, or take any action that will result in the cutting down of any protected tree or shrub
+unless a Tree Removal Permit is obtained, as provided in this chapter.
+
+Notwithstanding any other provision of this chapter, where protected tree or shrub removal is
+proposed in connection with any site plan or subdivision application submitted to the Planning
+Board for approval, protected trees or shrubs may be removed from the affected property only in
+conjunction with and subsequent to the approval by the Planning Board of a final Subdivision
+Plat or final Site Development Plan.
+
+§6. Emergency Removal of Protected Trees:
+
+6A. The provisions of §5 above shall not apply for t
+following Emergency Procedure:
+
+a Hazardous Tree under the
+
+* ATPC Application designated as an Emergency
+Village Clerk, including required fees.
+
+O be filed with the
+
++ Awaiting period lasting until the end siness day is required before
+removal action is taken. This w ‘peri vtime for one or more TPC
+
+members to evaluate the tree | heir findings to the Village Clerk. If
+
+approved, the Village ‘ailure of the TPC to respond by the
+
+94 safety reasons, and within five (5) business days
+rifting that an emergency removal action has taken
+Be by means of filing a post facto TPC Application,
+with required fees, containiaig sufficient documentation of the emergency event,
+including a statement frortva Certified Arborist or other qualified expert and a written
+explanation of the circumstances and conditions that gave rise to the need for
+immediate emergency removal, and shall be accompanied by photographic
+documentation of tree before and after removal.
+
+6B. Removal of a protected tree based on an unreasonable reliance on this Emergency
+Procedure, as determined by the TPC, shail be a violation of this chapter.
+
+6C. The Emergency Procedure will be waived: (1) when a tree is determined to be dangerous
+by a police officer, firefighter, Public Works official or civil defense official acting in their
+professional capacity during or in the aftermath of catastrophic events or states of
+emergency; (2) when tree removal is determined to be necessary by fire department
+personnel actively engaged in fighting a fire.
+
+§7. Procedural Requirements for Tree Removal Permits:
+
+Draft 9-3-12 Irvington Tree Preservation Commission
+page 6
+
+[page 12]
+7A
+
+7B.
+
+7C.
+
+7D.
+
+7E.
+
+7F.
+
+§8.
+
+PROPOSED Irvington Tree Preservation Code Revised September 3, 2012
+
+. TPC applications must be made in writing according to rules and regulations set forth by
+the Village Clerk's office. The permit fee shall be as set from time to time by the Board of
+Trustees and must be paid upon submission of the application.
+
+Applications for Tree Removal permits shall be referred by the Village Clerk to the TPC,
+which shall review and decide the applications within 30 days of receiving all required
+information. Failure of the TPC to respond by the end of the review period results in
+automatic approval and permit issuance.
+
+The application for a permit gives implicit permission for members of the TPC to enter onto
+the applicant's property to inspect protected trees or shrubs. No advance notification of
+inspection visits will be given unless specifically requested by the property owner. Such
+on-site inspections shall be conducted at a reasonable time of day. TPC members may
+
+be accompanied by a Certified Arborist and photos may be taken for purposes of site
+documentation.
+
+The TPC decision and comments will be provided to the homeowner in writing by the
+Village Clerk.
+
+If the TPC approves the permit, the Village Clerk
+Sign for public posting on the site at a location cl e from the street. The sign
+must be posted at least three (3) business days
+be available on site for presentation to TPC memb
+request while the removal is in progress.
+
+Tree Removal Permits expire 6 months aft
+
+Granting of Tree Removal Permi'
+
+Permits for the removal of, 5 S may be granted, with some exceptions,
+
+* The protected
+
+r ere decline, diseased or damaged such that
+they cannot, or
+
+¢ The removal of th
+health or physical cond cording to good and accepted arboricultural practices.
+To this effect, a written statement describing the condition of the tree from a Certified
+
+Arborist is required as part of the permit application, unless explicitly waived by the
+TPC.
+
+* The protected trees or shrubs present an unacceptable risk to the person or property
+of the owner, to the public, to public property or to the person or property of an
+adjoining property owner. A Tree Risk Assessment should be performed and
+documented by a Certified Arborist. Circumstances must be such that defects
+cannot be remedied by reasonable pruning or cabling of the tree.
+
++ The protected trees or shrubs are healthy but cause undue hardship by substantially
+interfering with a permitted and intended use of the property. No report from a
+Certified Arborist is required for a healthy tree. However, the applicant should
+supply a description of the intended use and why the protected trees or shrubs
+present an undue hardship.
+
+Draft 9-3-12 Irvington Tree Preservation Commission
+
+page 7
+
+[page 13]
+PROPOSED Irvington Tree Preservation Code Revised September 3, 2012
+
+8B. Replanting Agreements: The TPC, as a condition of granting a Tree Removal Permit, may
+require the applicant to replace any protected tree or shrub that is the subject of the application
+with one or more new tree(s) or shrub(s), in accordance with tree valuation criteria (see §12:
+Tree Valuation). The Replanting Agreement must be signed by the homeowner before a permit
+will be issued. A Replanting Agreement may also be required if a cumulative total of ten (10) or
+more tree removals are requested for a single property within a twelve (12) month period.
+
+§9. Public Protected Trees: Public Protected Trees may only be removed by a Village
+department or agency, or by a firm or individual retained or duly authorized by the Village.
+Removal of or damage to a Public Protected Tree by any other person, firm or corporation is a
+violation of this chapter. A TPC application is not required for the Village to remove a Public
+Protected Tree, but notification of nearby property owners shall occur before a Public Protected
+Tree is removed (except in cases of emergency) by posting a sign on the subject tree(s) for a
+period of at least three (3) business days before removal. Information such as an arborist report
+and any test results leading to the Village Department's decision for tree removal shall be made
+available to Village residents upon request. Documentation of Public Protected trees that have
+been removed shall be forwarded to the TPC.
+
+In the case of tree removal as a part of Utility Distribut
+performed by the utility company’s contractors, TPC app
+required. A list of trees slated for removal by the utility $1
+tree removal begins.
+
+it Signs are not
+to the TPC before
+
+§10. Penalties for Violations:
+
+10A. Fines. Any person, firm or corporatio!
+trees or shrubs without first obtaining
+
+ses to be removed protected
+Removal Permit, or who cause
+
+nee with this ordinance, shall be guilty of
+ject to fines including:
+
+ed Tree, such as knocking over, breaking or
+b breakage, tree well damage or damage to the
+5100 per violation.
+
+Violations affecting a
+per violation.
+
+Violations affecting a Protected Tree or Shrub within a conservation easement,
+wetland, watercourse or designated buffer area: up to $1,000 per violation.
+
+Violations affecting a Tree or Shrub of Unique or Historic Value: up to $2,000 per
+violation.
+
+Fines may be doubled if additional violations occur while an appeal process is pending.
+
+Fines may be levied in addition to Restoration Agreement requirements that may be
+associated with the violation. Both the property owner and the tree removal contractor
+may be held in violation and fined separately. Each tree or shrub shall be considered a
+separate violation.
+
+10B. Restoration Agreements. Any person, firm or corporation that removes or causes to be
+removed protected trees or shrubs without first obtaining the required Tree Removal
+Permit, or who cause irreparable damage to a protected tree in accordance with this
+ordinance, may be subject to a Restoration Agreement. The Restoration Agreement may
+
+Draft 9-3-12 Irvington Tree Preservation Commission
+page 8
+
+[page 14]
+PROPOSED Irvington Tree Preservation Code Revised September 3, 2012
+
+mandate planting one or more replacement trees or shrubs on the property that are of like
+quality and size to those removed in violation of this ordinance. If like-sized replacement
+is not practical, replacement with a specific quantity of smaller-sized trees or shrubs may
+be required (see §12: Tree Valuation), as determined by an analysis of numbers and types
+of trees removed. When on-site restoration is determined by the TPC to be impractical or
+undesirable, an equivalent monetary value amount may be paid into the Village General
+Fund. To assist the TPC in determining the elements of the Restoration Agreement, the
+services and reporting of a consulting arborist or horticultural consultant may be required.
+Fees for consultant services will be the responsibility of, and billed to, the violator.
+
+Restoration planting shall be completed within 6 months of execution of the Restoration
+Agreement. The applicant shall contact the Village Clerk within ten (10) business days
+after restoration work has been fully completed so that a final site inspection can be
+carried out. If seasonal planting requirements prevent the timely completion of restoration,
+the timeline may be extended by the TPC or the Building Inspector. No Certificate of
+Occupancy shall be issued by the Building Inspector until the restoration work is
+completed to the reasonable satisfaction of the Building Inspector or his designee, subject
+to conditions as he shall prescribe.
+
+If trees included in the restoration agreement fail
+years following planting, they shall be replaced b:
+specified plants unless a modification of the Rest
+review and approval. Said replacement shall b
+from the TPC for such replacement, or withi
+specified. Should the property owner fail tg
+
+for a period of two (2) calendar
+wner with identically
+is obtained via TPC
+
+rees pursuant to demand within
+'s as set forth in §10-A of this
+chapter.
+
+10C. Bond Requirement. A bon,
+TPC in support of the Restoraff
+ensure that the new planti é
+agreed-upon plant sizes i i e or maintenance requirements may result in
+forfeiture of the bond. »
+
+Village Attorney may be required by the
+juarantee its expeditious fulfillment or to
+
+§11. Appeals: Any person or entity tat is the subject of any decision under this chapter may
+appeal such decision by notifying the Village Clerk and scheduling a meeting with the TPC. If
+the issues cannot be resolved, further appeal can be made to the Village Board of Trustees by
+giving written notice of such appeal to the Village Clerk. The decision of the Village Board of
+Trustees on any such appeal shall be deemed to be the final decision of the Village of Irvington.
+
+§12. Tree Valuation:
+
+412A. In the case of non-violation conditions, Tree Valuation is defined as “equivalent diameter
+inches”, i.e. a 20” DBH tree would be deemed equivalent to up fo 20” caliper of
+replacement trees. Replacement trees are suggested by the TPC based upon the
+Preferred Species list. The numbers, sizes and types of trees required for replacement
+will be specific to each situation.
+
+12B. In the case of violation conditions, or to determine any bond requirement, the Tree
+Valuation calculation may include a dollar value estimate for trees that were too large to be
+
+Draft 9-3-12 Irvington Tree Preservation Commission
+page 9
+
+[page 15]
+PROPOSED Irvington Tree Preservation Code Revised September 3, 2012
+
+replaced directly. This is achieved using the industry standard “trunk method” formula
+written by the Council of Tree and Landscape Appraisers. This formula takes into account
+four key factors: size, species, condition and location.
+
+§13. Tree Preservation Commission:
+
+13A. The Village Board of Trustees hereby creates a Tree Preservation Commission (TPC),
+which shall consist of no fewer than five (5) members to be appointed by the Board for
+two-year terms, and no more than three such terms shall expire in any single year. TPC.
+members shall be Village residents and shall have general knowledge of trees and shrubs
+and their planting and maintenance. TPC members shall receive no compensation for
+their services. A Chairperson shall be selected by the TPC.
+
+13B. Responsibilities and duties of the TPC shall include:
+* Site visits to evaluate the conditions of trees and shrubs subject to TPC applications;
+* Permit approval or disapproval based on their findings;
+
+* Specification of replanting or restoration agrs
+* Review and documentation of violation con
+
+.
+
+Participation in the appeal process as outlin
+
+appropriate tree choices for given sit
+stewardship;
+
+p>
+Qa
+2 <
+gg
+5
+5a
+as
+oS
+9o
+Zo
+5 8
+a
+gv
+°
+fo}
+3
+
+.
+fe}
+3
+5
+a
+&
+S
+
+a
+=
+
+ity vegetation management or street tree
+
+13C. The TPC shall meet mot g as necessary in a public meeting to conduct
+pertinent business and shall @étpfomptly on applications and appeals. All procedural
+determinations and decisions le by the TPC shall be by a majority vote; in an
+emergency determinations can be made by the Chairperson. Determinations of the TPC
+shall be final, except that they shall be subject to an appeal process, as provided herein.
+
+13D. The TPC is authorized and empowered to obtain the advice of persons qualified by
+reason of professional training in the growing and maintaining of trees and shrubs upon
+prior approval of anticipated costs by the Village Administrator.
+
+Draft 9-3-12 Irvington Tree Preservation Commission
+page 10
+
+[page 16]
+PROPOSED IRVINGTON SIGN LAW
+(amending the Zoning Code by adding an article on signs and awnings)
+
+ARTICLE XXVIII
+SIGNS AND AWNINGS
+
+§ 224-173. Purpose.
+
+This article is enacted to promote the public health, safety, and welfare and for the
+following purposes:
+
+A.
+
+To create a legal framework for a comprehensive and balanced system of street
+graphics that will coordinate the type, placement, and scale of existing and proposed
+exterior signs and interior signs placed for external observation.
+
+To encourage the effective use of signs as a means of communication in the Village.
+
+To protect property values and enhance the business district as a shopping and
+business destination.
+
+To protect and enhance the physical and natural beauty of the Village by ensuring
+the creation of street graphics that are appropriate to the historic and architectural
+character of Irvington.
+
+To improve pedestrian and traffic safety.
+
+To control the effect of signs, including glare, on adjacent public and private
+property.
+
+§224-174. Applicability.
+
+A sign or awning may be erected, placed, established, painted, created, or maintained in the
+Village of Irvington only in conformance with the requirements of this article.
+
+§ 224-175. Definitions.
+
+[page 17]
+As used in this article, the following terms shall have the meanings indicated:
+
+AWNING - Any structure made of fabric or other material and a structural frame, whether
+retractable or not, attached to the face of a building and supported by such attachment, and
+projecting over a sidewalk or thoroughfare. The term “awning” shall include “canopy.”
+
+BOARD OF ARCHITECTURAL REVIEW — Board of Architectural Review of the
+Village of Irvington.
+
+BUILDING INSPECTOR - Building Inspector of the Village of Irvington.
+BUILDING DEPARTMENT - Building Department of the Village of Irvington.
+
+BUSINESS ESTABLISHMENT — Any premises, either separate or defined by permanent
+party walls within a building, with a common entrance or entrances for one or more
+businesses conducted therein.
+
+CANOPY -— Any structure made of fabric or other material and a structural frame, attached
+to the face of a building and supported by such attachment, and projecting over an entrance
+to a building.
+
+ERECT - To paint, build, construct, alter, display, relocate, attach, hang, place, suspend or
+affix. Such term does not include maintenance and repair but does include the repainting
+or refinishing of a sign in a manner that changes the color or design of the sign or any of its
+components.
+
+ROOF — When used with respect to an awning, the upward-facing surface, whether planar
+or bowed, that extends from the facade of the building on which the awning is mounted to
+its valance.
+
+SIGN — Any material, structure, or device, including on awnings, composed of letters,
+
+pictures, or symbols, but not including products [product packaging?] designed or used for
+
+the purpose of attracting, or that does attract, the attention of the public to the subject
+
+matter thereof; and located either out of doors, on the exterior of a building or inside a
+
+| building within five fect ofabutting the window or on a window sill and in a manner to be
+viewed principally by passersby. Any striping, lighting, corporate color schemes and
+other graphic design intended to attract attention will be defined as a “sign.”
+
+STREET — Any public or private way, including but not limited to any sidewalk, street,
+avenue, alley, lane, road, or thoroughfare.
+
+[page 18]
+SURFACE AREA — When used with respect to signs, the entire area within a single
+continuous perimeter enclosing all elements that form an integral part of the sign. The
+structure supporting a sign shall be excluded unless the structure is designed in a way to
+form an integral background for the display.
+
+VALANCE — When used with respect to an awning, a vertical surface, which is plumb
+from the lowest and/or farthest projecting edges of the roof and is not a wing.
+
+WINDOW ~ Each window comprises contiguous panes of glass or other transparent or
+translucent material within a common frame or border and a single plane, visible from the
+exterior of a building.
+
+WING — When used with respect to an awning, the side-facing surface, the horizontal
+dimension of which is perpendicular to the valance and to the face of the building on which
+the awning is mounted.
+
+VILLAGE — Village of Irvington.
+
+§ 224-176. Prohibited signs.
+Unless otherwise provided, the following signs are prohibited throughout the Village:
+
+A. Flashing, moving, fluttering, changing or intermittently illuminated signs. or_
+variable electronic billboards or displays. except as set forth in § 224-178.
+
+B. _ Signs that emit smoke, visible vapors or particles, sound or odor.
+C. Roof signs.
+D. _ Self-illuminated signs where the light source itself is shaped and utilized to form the
+
+sign, such as neon, liquid erystal-displaylight-emitting diode (“LED”), fiber optic or
+an array of individual lamps, or backlit signs, except as set forth in § 224-178.
+
+E. Signs of such a design and location that they interfere with, compete for attention
+with, or may be mistaken for a traffic signal.
+
+F. Free standing signs except as set forth in §§ 224-177 and 224-178.
+G. Signs on or projecting from any exterior wall of a building above the second story.
+
+3
+
+[page 19]
+H.
+
+Temporary signs made of cardboard, paper, canvas or similar impermanent
+materials, except as set forth in §224-177.
+
+§ 224-177. Exempt signs.
+
+A.
+
+The following types of signs may be erected and maintained and do not require
+permits or review by the Board of Architectural Review, provided that they
+
+otherwise comply with the requirements of this article:
+
+a)
+Q)
+
+G3)
+
+@)
+
+G)
+
+(6)
+
+10)
+
+@&)
+
+Traffic and directional signs erected by a governmental body.
+
+Emergency or cautionary signs erected for the safety of the public in an area
+where repair or installation work is in progress.
+
+Number and name plates identifying the owner or resident and the address,
+mounted on a house, apartment, or mailbox. The surface area of each such.
+sign shall not exceed six inches by 24 inches.
+
+Signs identifying the occupant of a permitted professional office or studio in
+aresidence. Each sign shall be limited to one square foot in surface area and
+there shall be no more than one such sign for each such occupant on any
+premises.
+
+Signs indicating the private nature of a road, driveway, or other premises and
+signs limiting the use of private property by the public. Each such sign shall
+be limited to one square foot in surface area.
+
+Historical markers, tablets, memorial signs and plaques, names of buildings
+and dates of erection when cut into any masonry surface or when constructed
+of bronze, stainless steel or similar material, and emblems installed by a
+governmental body.
+
+Nonilluminated signs used by places of worship to identify the place of
+worship and the names of clergy and impending programs of worship,
+provided each such sign does not exceed three feet by four feet in dimension.
+
+‘Confirm that local places of worship meet these guidelines or would be
+grandfathered.
+
+Informational signs on business establishments relating to business hours,
+entrance and egress, licenses, credit cards, or as required by law. Fhese-
+
+4
+
+[page 20]
+9)
+
+(20)
+
+any
+
+ig 8 i e-feet, [Mark and
+I did not discuss this. but this may be too restrictive given other proposed
+changes,
+
+Temporary signs made of cardboard, paper, canvas or other materials
+drawing attention to local events, sales, and attractions, not exceeding four
+
+days.25% of any window or other surface.
+removed-within-48-hours-after the event, sal
+business establishment, these-signs-shall-b
+
+Real estate brokerage firms may post multiple listings of properties in the
+windows of their own real estate brokerage establishments, notwithstanding
+the limitations in this section and in § 224-178.
+
+“Open house” and “For sale” signs in residential districts.
+
+(a) “Open house” signs on private property for sale or lease. In all
+residential districts “open house” signs advertising the sale or rental
+of the premises can be displayed only between the hours of 8:00 a.m.
+and 8:00 p.m. on the day of the event. Said signs cannot be larger in
+size than five square feet and must be located not nearer than five feet
+to any property line. Said signs must be removed at the end of each
+day they are displayed.
+
+(b) “Open house” signs on public property or private property other than
+property for sale or lease. In all residential districts, for every open
+house, there will be permitted a maximum of three signs on public
+property or private property other than the property for sale or lease
+directing to or advertising the open house. Said signs cannot be larger
+in size than five square feet and must be located not nearer than five
+feet to any property line. Said signs must be removed at the end of
+each day they are displayed.
+
+(©) “For sale” signs. In all residential districts only one permanent sign
+advertising the sale or rental of the premises can be displayed. Such
+sign can be of an area of not over five square feet. Such sign shall be
+located on the front wall of a building or, if freestanding, then not
+
+5
+
+[page 21]
+§ 224-178.
+A.
+
+nearer than ten feet to any street or property line:, unless such other
+location is the only usable space visible from a street.
+
+The exemptions in this section shall not be construed to permit any sign prohibited
+by § 224-176 of this article.
+
+Signs on business establishments.
+
+Permit required. Unless specifically exempted in this article, no sign may be
+erected or displayed on or in front of a building facade, awning, or window, or
+within a window of a business establishment, without first obtaining approval from
+the Board of Architectural Review. If the Board of Architectural Review approves a
+duly filed application for a sign permit, the Building Inspector shall issue the permit.
+
+Limitations on signs per business establishment.
+
+a)
+
+@)
+
+G3)
+
+@)
+
+The aggregate area of all signs for each business establishment shall be
+limited to 30 square feet. Such signs may be displayed on the building, on
+an awning or a window, or within a window, and shall project no further than
+three inches beyond the face thereof, except as otherwise set forth in this
+article.
+
+Not more than 25% of any window, inclusive of any signs in § 224-177, shall
+be covered by signs, except for real estate brokerage firms which may post
+listings of properties in excess of these limitations.
+
+Signs for a business establishment shall be limited to the business name, the
+type of business and/or a short phrase describing the business; a logo or
+design; and/or contact information such as an address, phone number or
+website. Signs shall not be permitted for the purpose of merchandising
+specific products unless determined by the Board of Architectural Review to
+be consistent with the historic characteristics of the business and
+neighborhood.
+
+One laterally projecting sign shall be permitted per business establishment,
+but it shall be limited to 25 square feet [should we eliminate the 25 sq ft limit.
+which would then default to the total 30 sq ft limit in (1), and/or should the
+limit be for each face?] and shall project no further than eight feet from the
+facade of the building establishment. In the event that the facade ofa
+
+business establishment is substantially set back from the sidewalk, this sign
+
+6
+
+[page 22]
+6)
+
+©)
+
+(2)
+
+(8)
+
+may be placed on a-poles adjacent to the sidewalk.__Such signs shall not
+interfere with passage on the sidewalk or right-of-way.
+
+One freestanding A-frame or sandwich board sign shall be permitted per
+business establishment, but such sign shall be limited to six square feet per
+side, inclusive of the frame or easel, and must be neat and professional.
+
+Sach signs shall not: structed_of plastie—Such signs shall not interfere
+with passage on the sidewalk or right-of-way.
+
+Signs externally illuminated by an enclosed light source shall be allowed
+only so long as the light source is shielded or screened so as not to be seen by
+residences, other businesses, or passersby from a normal viewing angle; and
+the light source is limited to natural white incandescent or fluorescent lamps
+or fixtures creating a reasonably uniform distribution of light over the full
+extent of the sign.
+
+One neon sign, including neon “open” signs, shall be allowed per business
+establishment, provided that it shall be erected behind a display window and
+does not exceed a surface area of four square feet; but neon window borders
+and window treatments are not permitted.
+
+One LED messaging sign. [size limit?]
+
+General standards for signs on business establishments. The design, color,
+character, size, and scale of signs shall be in keeping with and appropriate to the
+architectural design of the building or structure upon which they are placed, the
+design of neighboring properties and adjacent signs, and the character of Irvington
+and its business district. To the maximum extent practicable, the following
+
+guidelines should be followed:
+
+(1) _ Signs should be oriented to pedestrians and slow-moving vehicular traffic.
+
+(2) Signs should fit within the existing architectural features of the building
+facade.
+
+(3) Signs on adjacent buildings should be horizontally aligned with one another.
+
+(4) _ Asign’s size and shape should be proportional to the detailing of the
+building.
+
+(5) Sign colors should complement the building color scheme.
+
+[page 23]
+A.
+
+(6) Sign materials should complement the materials and architectural features of
+the building and adjacent buildings.
+
+(7) Surface design elements should not detract from or conflict with the building
+surface’s age and design.
+
+(8) Panel and hanging signs should have a molding applied around the edges to
+help resist deterioration and fading.
+
+(9) On masonry buildings, fasteners should be installed in mortar rather than in
+the masonry itself.
+
+(10) Window and door signs should be applied where they will not obstruct
+visibility. [2?
+
+(11) Transparent signs are preferable to opaque signs.
+(12) _ Signs should not completely cover kick plates or window transoms.
+
+(13) Signs should not conceal architectural detail, clutter a building’s image, or
+distract from the unity of a fagade.
+
+(14) Bright, intense colors are discouraged.
+
+(15) Building directories are encouraged for multi-tenanted buildings, rather than
+
+individual signs for each business. et
+a 5
+gave” na ro
+§ 224-179. Awnings on business establishments. Ad { °
+yr ten
+Permit required. No awning may be erected or maintained on a business cok val
+establishment without first obtaining approval from the Board of Architectural on &
+Review. Ifthe Board of Architectural Review approves a duly filed application for oy?
+such permit, the Building Inspector shall issue the permit.
+
+B.
+
+Awning construction.
+
+(1) The awning shall be supported solely by the face of the building to which it is
+attached.
+
+[page 24]
+Q)
+
+@)
+
+@)
+
+The awning, including the operating mechanism and its enclosure, shall be
+designed, fabricated, and installed to conform to the shape and dimensions of
+window and doorway openings.
+
+The awning covering shall be made of fabric, canvas or other soft materials.
+No awning covering shall be constructed of metal, plastic, fiberglass or other
+rigid materials.
+
+The rigid awning structure, including operating arms and braces, shall be
+concealed from view to the fullest extent possible.
+
+Awning dimensions.
+
+qd)
+
+Q)
+
+No part of any awning or canopy shall be closer to the sidewalk or ground
+than seven and one-half feet.
+
+No part of any awning or canopy shall project from the face of a building to a
+distance of more than three feet from the building to which it is attached.
+
+Awning lettering.
+
+Qa
+
+email questions whether various existing awnings comply with this requirement,
+
+which is in the current code]
+
+@)
+
+@G)
+
+@)
+
+Lettering and other graphics shall be limited to 12 inches in height. [Mark’s |
+
+No awning shall contain any lettering or graphic on any surface other than
+the valance and, in the case of an irregularly shaped awning, such lettering or
+graphic shall be permitted solely on the bottom 14 inches of the valance.
+({Mark’s email questions whether various existing awnings comply with this
+requirement, and the limitation to signs on the valance is in the current code
+
+No valance shall contain any graphic more than two square feet in area. The
+area of a graphic representation shall be measured as the area of the smallest
+circle, triangle, and/or rectangle which encompasses all of the graphic
+representation. [Mark’s email questions whether various existing awnings
+comply with this requirement, which is in the current code]
+
+The lettering and graphic on an awning shall be subtracted from the
+aggregate area of all signs permitted under §§ 224-178.__[Mark questions the
+need for this?
+
+[page 25]
+E.
+
+Awnings shall not be illuminated.
+
+F. No sign, hanging temporary sign, or other thing shall project from any awning
+G. No awning shall interrupt the line of sight of a motorist to any public roadway.
+§ 224-180. Administration.
+
+A. Safety and structural regulations.
+
+(1) | Awnings and sign brackets must be installed by a licensed and insured
+professional or sign contractor.
+
+(2)  Nosign or awning shall impede ingress to, or egress from, any door, window
+or fire escape. No sign or awning shall be attached to a standpipe or fire
+escape.
+
+(3) _ Allsigns and awnings, together with all supports, braces, hoods, guys and
+anchors, shall be kept in good repair and shall be painted or cleaned as often
+as necessary to maintain a safe, and clean, neat and orderly appearance.
+
+B. Permit procedure.
+
+(1) _ All applications for permits for signs and awnings shall be submitted to the
+Building Department for review by the Architectural Review Board on a
+form supplied by the Building Department.
+
+(2) An application for a permit under this article shall include:
+
+(a) A drawing depicting the approximate dimensions of the building front
+and windows, including an awning if one is used, to a scale of one
+inch equals one foot.
+
+(b) A drawing of the sign(s) and/or awning, accurately showing
+dimensions, with a scale of no less than one inch equals one foot.
+The size and layout of letterforms and graphics and materials, colors
+and thickness shall be indicated.
+
+[page 26]
+G3)
+
+@)
+
+6)
+
+©)
+
+@
+
+©)
+
+@®
+
+(g)
+
+(hy
+
+@
+
+@
+
+Samples of each material and color to be used in the sign and/or
+awning.
+
+Photographs clearly showing the building facade in its entirety and
+that of immediately adjacent buildings. One photograph should be a
+close-up of where the proposed sign and/or awning will be erected.
+
+Written authorization by the owner of the premises on which the sign
+or awning is to be erected, if the applicant is not the owner.
+
+Evidence of workers’ compensation insurance and liability insurance
+of at least $200,000 held by installer, and any manufacturer’s
+warranties.
+
+Any additional documents the Board of Architectural Review or
+Building Department may reasonably request.
+
+An application fee as set forth in Chapter 114 of the Code of the
+Village of Irvington.
+
+Details of all connections of the sign or awning to the building and
+location of connections.
+
+For any sign or awning projecting over Village property, an insurance
+certificate naming the Village of Irvington as an additional insured.
+
+The Building Department shall forward all completed applications to the
+Board of Architectural Review.
+
+The Board of Architectural Review may approve, approve with
+modifications, or disapprove the sign and/or awning.
+
+Appeals.
+
+@
+
+)
+
+Any applicant who has been denied a permit under this article may
+appeal to the Zoning Board of Appeals within 30 days of the denial by
+the Board of Architectural Review.
+
+The Zoning Board of Appeals is authorized to affirm or reverse the
+determination of the Board of Architectural Review with respect to
+signs and awnings. In affirming or reversing, the Zoning Board of
+
+"
+
+[page 27]
+Appeals may impose such reasonable conditions and restrictions as
+are directly related to and incidental to the proposed sign or awning.
+
+Compliance with and expiration of permit.
+
+q)
+
+2)
+
+The applicant shall be responsible for the accuracy of all dimensions relating
+to the building and the sign and/or awning. In cases where the actual sign or
+awning does not conform to the approved design, the applicant may be
+required at his own expense, to remove, correct, or replace the sign.
+
+A permit issued under this article shall be void if the sign or awning
+authorized by it has not been erected according to its approval and a
+Certificate of Completion is not requested within 180 days after the date of
+issuance of a permit. The applicant for the permit shall be responsible for
+applying for and receiving a Certificate of Completion.
+
+Abandoned signs and awnings.
+
+@
+
+@)
+
+A sign or awning is abandoned when it:
+(a) Is located on a building or tenant space that becomes vacant;
+(b) _ Pertains to a time, event, or purpose that no longer applies; or
+
+(c)  Advertises or pertains to a business, activity, product, or service no
+Jonger conducted or offered on the premises;
+
+Any abandoned sign or awning must be removed by the building owner or
+tenant within 30 days after it becomes abandoned.
+
+Nonconforming signs and awnings.
+
+@
+
+All existing signs and awnings conforming to a prior Irvington sign law,
+which have previously been approved by the Board of Architectural Review
+and received a Certificate of Completion from the Building Department at
+the time of the adoption of this article by the Board of Trustees shall be
+exempt from the provisions of this article, except that any such sign or
+awning may not be altered or replaced unless the alteration or replacement
+brings it into conformity with this article.
+
+12
+
+[page 28]
+2)
+
+@)
+
+All existing signs and awnings conforming to a prior Irvington sign law but
+not previously approved by the Board of Architectural Review must be
+submitted for approval to the Board of Architectural Review within 90 days
+of the adoption of this article by the Board of Trustees. Such signs and
+awnings shall be reviewed for compliance with the law in effect at the time
+the sign or awning was erected.
+
+All existing signs and awnings other than those defined in subsections (1)
+and (2) above must be removed by the business establishment or property
+owner within 90 days of the adoption of this article by the Board of Trustees.
+
+Violations, revocation of permit.
+
+ay
+
+Q)
+
+@)
+
+4)
+
+The Building Inspector may issue a notice of violation for building owners
+and tenants violating any provision of this article. Such notice shall be in
+writing and specify the Code provision violated, the remedial action to be
+taken, and the time limit for compliance, which shall be 30 days from the
+date of the notice of violation.
+
+The Building Inspector may revoke a permit where any sign or awning
+violates this article, but only after the violator is served with a written notice
+specifying the violation and fails to remedy the violation within 30 days.
+
+The Village of Irvington may, with 30 days prior written notice to the owner
+of the business establishment and/or property owner, remove any sign or
+awning that is in violation of this article without further notice or further
+proceedings, at the expense of the owner of the business establishment or
+property.
+
+In addition to any other penalty, any violation of this article shall be
+punishable by a fine to be determined by resolution of the Board of Trustees.
+
+13
+
+[page 29]
+Additional Amendments Required
+
+- Amend the definitions section of the Zoning Code to define signs and awnings.
+
+- Amend § 224-36.A(11) (use regulations in Business District) to read as follows:
+(11) | Signs, but only in accordance with Article XXVIII of this Article XXVIII of
+this chapter..
++ Amend § 224-36.A(16) (use regulations in Business District) to read as follows:
+(16) Awnings and canopies, but only in accordance with Article XXVIII of this
+chapter.
+- Amend § 224-43 (regulations in Industrial District) to read as follows:
+Signs shall be permitted in the Industrial District, but only in accordance with
+Article XXVIII of this chapter.
++ Amend § 224-46.B(1)(1) and (m) (use regulations in Railroad District) to read as
+follows:
+r¢)) Signs, but only in accordance with Article XXVIII of this chapter..
+(m) Canopies, but only in accordance with Article XXVIII of this chapter.
+
+Delete subsection B of § 224-35, which regulates real estate and open house signs. The
+title of § 224-35 should also be corrected.
+
+Delete Chapter 71 of the Code (Advertising Devices).
+
+Cross-reference regulations regarding temporary signs on telephone poles, etc.
+
+Formatted: Indent: Left: 0", First line: 0"
+
+[page 30]
+Awnings faewisiers
+mbe- of giz
+
+PROPOSED IRVINGTON SIGN LAW
+(amending the Zoning Code by adding an article on signs and awnings)
+
+ARTICLE XXVIII
+SIGNS AND AWNINGS,
+
+‘Comment [MG1]: These are my suggested
+changes based upon looking at existing
+awnings in the village.
+
+§ 224-175. Definitions.
+As used in this article, the following terms shall have the meanings indicated:
+
+AWNING ~ Any structure made of fabric or other material and a structural frame,
+whether retractable or not, attached to the face of a building and supported by such
+attachment, and projecting over a sidewalk or thoroughfare, The term “awning” shall
+include “canopy.”
+
+CANOPY ~ Any structure made of fabric or other material and a structural frame,
+attached to the face of a building and supported by such attachment, and projecting over
+an entrance to a building.
+
+VALANCE — When used with respect to an awning, a vertical surface, which is plumb
+from the lowest and/or farthest projecting edges of the roof and is not a wing.
+
+WING — When used with respect to an awning, the side-facing surface, the horizontal
+dimension of which is perpendicular to the valance and to the face of the building on
+which the awning is mounted.
+
+§ 224-179. Awnings on business establishments.
+
+A. Permit required. No awning may be erected or maintained on a business
+establishment without first obtaining approval from the Board of Architectural
+Review. Ifthe Board of Architectural Review approves a duly filed application
+for such permit, the Building Inspector shall issue the permit.
+
+B. — Awning construction.
+
+[page 31]
+@
+
+@)
+
+G)
+
+@)
+
+The awning shall be supported solely by the face of the building to which it
+is attached.
+
+The awning, including the operating mechanism and its enclosure, shall be
+designed, fabricated, and installed to conform to the shape and dimensions
+of window and doorway openings_or to the limits of the store front or
+building facade.
+
+The awning covering shall be made of fabric, canvas or other soft materials.
+No awning covering shall be constructed of metal, plastic, fiberglass or
+other rigid materials. No awnings shall have translucent or transparent
+areas.
+
+The rigid awning structure, including operating arms and braces, shall be
+concealed from view to the fullest extent possible.
+
+[page 32]
+Awning dimensions.
+
+(1) No part of any awning or canopy shall be closer to the sidewalk or ground
+than seven and one-half feet.
+
+(2) No part of any awning or canopy shall project from the face of a building to
+a distance of more than fthreeive feet fr ilding to which it i
+attached.
+
+Awning lettering.
+
+(1) _ Lettering and-ether-graphies-shall be limited to 12 inches in height_per line
+of text. Graphics shall be limited to 24 inches in height.
+
+(2) Ne-awning shall contai lettering
+the-val diath fond 4 4 i bet
+Zi gutaHy Shaped aWHBg, Ss
+hie-shall bi ited selel: the-bottem-+4-inches-efthe-val
+'P Pt y
+
+i 6; therth
+ip 1
+hy
+
+(3) No valance shall contain any graphic more than twe-four square feet in area.
+The area of a graphic representation shall be measured as the area of the
+smallest circle, triangle, and/or rectangle which encompasses all of the
+graphic representation.
+
+(4) | The lettering and graphic on an awning, except that applied on a valance.
+shall be subtracted from the aggregate area of all signs permitted under §§
+224-178.
+
+Awnings shall not be directly illuminated, Ambient illumination from existing
+facade lighting fixtures is acceptable.
+
+No sign, hanging temporary sign, or other thing shall be attached to or project from
+any awning
+
+No awning shall interrupt the line of sight of a motorist to any public roadway.
+
+-{ Comment [MG
+
+rollout “shade ay
+
+er size allows for a
+over sidewalk tables.
+
+[page 33]
+MEMO
+TO: Larry Schopfer
+FROM: Marianne Stecich
+DATE: August 10, 2012
+RE: Amendment to the Competitive Bidding Statute
+
+This past session, the New York State Legislature amended section 103 of the
+General Municipal Law (the statute including the lowest responsible bid requirement) to permit a
+municipality to award bids on the basis of “best value” rather than lowest price. This
+amendment applies to all purchase contracts and service contracts of more than $20,000 except
+purchase contracts necessary for the completion of a public works contract covered by Article 8
+of the Labor Law. The amendment requires that for a village to utilize this new standard, it
+would have to pass a local law authorizing its use. I have attached a draft local law in case you
+think the Village Board might want to consider implementing this amendment.
+
+The term “best value” is defined by reference to section 163 of the State Finance
+Law, which defines it as follows:
+
+The basis for awarding contracts for services to the offerer which
+optimizes quality, cost and efficiency,
+among responsive and responsible offerers.
+Such basis shall reflect, wherever possible,
+objective and quantifiable analysis. Such
+basis may also identify a quantitative factor
+for offerers that are small businesses or
+certified minority- or women-owned
+business enterprises... .
+
+The advantages to authorizing the “best value” standard are that it gives the
+municipality more flexibility and allows them to be more strategic in selecting contractors. The
+Legislative Memorandum in support of the amendment states: “With the increased complexity of
+the goods and services that municipalities must obtain in order to serve taxpayers, it is critical to
+consider selection and evaluation criteria that measure factors other than cost in the strictest
+sense. Taxpayers are not well served when a public procurement results in low unit costs at the
+outset, but ultimately engenders cost escalations due to factors such as inferior quality, poor
+reliability and difficulty of maintenance. Best value procurement links the procurement process
+directly to the municipality’s performance requirements, incorporating selection factors such as
+useful lifespan, quality and options and incentives for timely performance and/or additional
+services.”
+
+[page 34]
+The disadvantage to authorizing this standard is that it does not offer a bright line
+and would require the Village to develop standards for “best value” and be prepared to justify a
+selection on the basis of best value if it is challenged.
+
+[page 35]
+LOCAL LAW __ OF 2012
+
+AUTHORIZING THE USE OF THE BEST
+VALUE PROCUREMENT STANDARD
+
+Be it enacted by the Board of Trustees of the Village of Irvington as follows:
+
+Section 1: This local law is enacted pursuant to New York General Municipal Law
+§ 103(1).
+
+Section 2: In the Village of Irvington, in complying with New York General Municipal Law
+§ 103(1), the best value standard, as defined in § 163 of the New York State
+Finance Law, may be used in awarding purchase contracts, including contracts for
+service work, but excluding any purchase contracts necessary for the completion
+of a public works contract pursuant to Article 8 of the Labor Law.
+
+Section 3: All local law, ordinances, and parts thereof inconsistent with this local law are
+hereby repealed.
+
+Section 4: This local law shall take effect upon filing with the Secretary of State.

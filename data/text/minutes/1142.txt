@@ -96,51 +96,274 @@ adopted:
 Village of Irvington Fire Department Service Award Plan for 2008.
 
 [page 3]
-first   middle   suffix   Fire   Rescue   mtgs   misc   training   drill   Total
-William   15   15   13   15   12   16   86
-Thomas   0   0   1   0   0   0   1
-Howard   C   0   15   12   5   0   10   42
-Daniel   15   15   3   5   0   5   43
-Bernard   0   0   0   0   0   0   0
-James   S   15   15   8   11   0   12   61
-Timothy   0   15   12   9   5   14   55
-Scott   15   15   6   1   0   7   44
-Paul   F   JR   15   15   10   5   0   6   51
-Joseph   15   15   7   2   0   8   47
-Joseph   A   0   0   6   0   0   6   12
-Mike   V   15   15   13   15   0   17   75
-Mike   T   15   15   5   10   4   9   58
-Patrick   0   0   0   1   0   1   2
-Donald   E   15   15   12   11   0   12   65
-Chris   T   15   15   8   15   14   16   83
-Brian   F   0   0   1   0   0   1   2
-David   E   15   15   12   15   13   20   90
-Thomas   15   15   3   0   0   4   37
-Storm   0   0   7   6   15   3   31
-Kevin   15   15   9   15   9   8   71
-John   0   15   2   7   15   5   44
-Nick   J   SR   0   15   4   2   14   17   52
-Frank   X   II   15   15   9   7   0   13   59
-George   H   0   0   4   4   0   1   9
-Nikolai   15   15   11   15   25   15   96
-Jonathan   0   0   0   1   0   3   4
-Jason   0   15   5   3   4   3   30
-Louis   0   15   11   10   0   7   43
-Andrew   15   15   10   15   4   6   65
-Eliot   J   0   15   6   9   15   10   55
-Andrew   15   15   2   9   9   3   53
-Ron   A   15   15   13   10   0   14   67
-Edward   15   15   13   1   4   5   53
-Ricky   15   15   3   6   15   5   59
-Dave   15   15   9   15   0   12   66
-Dylan   0   15   0   1   0   0   16
-Charlotte   15   0   3   8   0   4   30
-Jerry   15   15   11   13   0   10   64
-Stephen   15   0   11   9   0   6   41
-Joseph   A   SR   0   0   12   6   0   0   18
-Kenneth   M   15   15   13   15   25   19   102
-Dennis   15   15   13   14   17   8   82
-Dianne   0   15   11   9   4   16   55
+first middle suffix
+William
+
+Thomas
+
+Howard c
+
+Daniel
+
+Bernard
+
+James s
+
+Timothy
+
+Scott
+
+Paul F JR
+Joseph
+
+Joseph A
+
+Mike
+Mike
+Patrick
+Donald
+Chris
+Brian
+David
+Thomas
+
+maim
+
+Storm
+Kevin
+
+John
+
+Nick J SR
+Frank Xx u
+George
+
+Nikolai
+
+Jonathan
+
+Jason
+
+Louis
+
+Andrew
+
+Eliot J
+
+Andrew
+
+Ron A
+
+Edward
+
+Ricky
+
+Dave
+
+Dylan
+
+Charlotte
+
+Jeny
+
+Stephen
+
+Joseph A SR
+Kenneth M
+
+Dennis
+
+Dianne
+
+Fire
+
+15
+
+15
+15
+15
+15
+15
+
+15
+15
+15
+
+15
+15
+
+Rescue
+15
+0
+15
+15
+0
+15
+15
+15
+15
+15
+0
+15
+15
+0
+15
+15
+0
+15
+15
+0
+15
+15
+15
+15
+0
+15
+0
+15
+15
+15
+15
+15
+15
+15
+15
+15
+15
+0
+15
+0
+0
+15
+15
+15
+
+mtgs
+13
+1
+2
+3
+0
+8
+
+Bb B
+wok oannornuwte
+
+ae
+en
+
+13
+13
+
+11
+11
+12
+13
+13
+11
+
+misc
+
+a
+
+onureoetouunsc
+
+SoG
+
+e b ae
+RYN YBoohoR te
+
+Gooechkhorhorkoeoe FBwe &
+
+oe
+
+training
+12
+
+coReC OCC OUC Coo
+
+b » B
+GBeack
+
+b b nN Poe
+coco oo RFR OCeoO KR ROR CROCCO RK ©
+
+as)
+aa
+
+s
+
+drill
+16
+0
+10
+5
+0
+12
+14
+
+17
+13
+
+15
+
+10
+
+14
+
+12
+
+10
+
+19
+
+16
+
+Total
+86
+1
+42
+43
+0
+61
+55
+44
+51
+47
+12
+75
+58
+2
+65
+83
+2
+90
+37
+31
+7
+44
+52
+59
+9
+96
+4
+30
+43
+65
+55
+53
+67
+53
+59
+66
+16
+30
+64
+4
+18
+102
+82
+55
 
 [page 4]
 Chris   J   0   0   10   2   0   5   17

@@ -1,0 +1,1835 @@
+[page 1]
+8.
+
+10.
+
+11.
+
+12.
+
+13.
+
+14,
+
+15.
+16.
+
+17.
+
+DRAFT
+AGENDA FOR BOARD OF TRUSTEES REGULAR MEETING
+VILLAGE OF IRVINGTON, NY
+MONDAY, OCTOBER 16, 2017 AT 7PM
+IRVINGTON VILLAGE HALL — TRUSTEES ROOM
+
+Call to order by Mayor Brian C. Smith
+
+Pledge of allegiance to the flag of the United States of America
+
+Appointment of a Sergeant
+
+Announcements
+
+a. Harvest Hayride on Saturday, October 21* at Matthiessen Park from 6PM — 8:30PM.
+
+b. Halloween Parade on Sunday, October 29" at 3:15PM (line up at 3PM at Immaculate
+Conception Church parking lot)
+
+c. Peter Oley Turkey Trot on Sunday, November 19 at 1:30PM at the Dows Lane School
+
+Correspondence
+
+Public comment (please limit comments to no more than 3 minutes)
+
+Consent Agenda
+a. Minutes of the Village Board from the Regular Meeting held on October 2, 2017
+
+Continue Public Hearing to consider a local law modifying zoning near the Ardsley-on-Hudson
+train station - November 6, 2017
+
+Approval of contract with Logics Solutions LLC for financial accounting software
+Offer of dedication of Padwee Lane
+
+Authorization to approve Change Order #2 for the Old Croton Aqueduct Trailway project
+(#2017-10)
+
+Acceptance of grant from the Dormitory Authority of the State of New York for Main Street
+Pedestrian Safety Improvements
+
+Authorization to approve waiver for Burnham Building
+Reports of Boards, Standing Committees and Officers
+Trustee Liaisons reports
+
+Village Administrator’s report
+
+Village Clerk-Treasurer’s report
+Village Attorney’s report
+
+ae orp
+
+Public comment (please limit comments to no more than 3 minutes)
+Review of action items
+
+Adjournment
+
+[page 2]
+RESOLUTION 2017-XXX
+PROMOTION OF POLICE OFFICER
+
+Trustee offered the following resolution, which was seconded by Trustee
+and adopted:
+
+RESOLVED to appoint Erik Seman to the position of Sergeant at an annual
+salary of $115,519 effective October 17, 2017 subject to a probationary period of not less
+than 12 weeks and not more than 52 weeks.
+
+[page 3]
+LOGICS LLC
+1001 NAVAHODRIVE, SUITE 204
+
+Logics tion
+
+[phone redacted]
+FAX [phone redacted]
+
+October 3, 2017
+
+Brenda Jeselnik
+Village of Irvington
+85 Main Street
+Invington, NY 10533
+
+Dear Ms. Jeselnik,
+
+Thank you for choosing Logics LLC to provide software and implementation
+services for a Logics Application Solution Suite to the Village of Irvington. This
+document (the “Agreement’) shall set forth the terms of the agreement between
+the Village of Irvington (“Client”) and Logics LLC (‘Logics’).
+
+Engagement Objectives
+The objectives of our Agreement are to implement a suite of application software
+and to train your staff to operate the new integrated system effectively.
+
+Purpose
+The purpose of this engagement is to implement the following software modules
+that Client has agreed to purchase as outlined in the pricing schedule attached:
+
+Logics Application Solution Suite
+
+Logics Management Console - Hosted
+
+Logics Credit/Debit Card Interface to Cash Collections - Hosted
+Logics Utilities Management and associated modules - Hosted
+Logics AMR Device Interface - Hosted
+
+Logics Outsource Billing Interface - Hosted
+
+Logics Lockbox Processing - Hosted
+
+Logics Web Pay (Online Bill Payment & Inquiry)** - Hosted
+Logics Auto Pay - Hosted
+
+Logics Quick Pay - Hosted
+
+Logics E-bill Notify - Hosted
+
+Logics E-bill Presentment - Hosted
+
+Logics Revenue Management - Hosted
+
+Logics Property Tax Setup - Hosted
+
+Logics Disaster Recovery - Hosted Backup to Customer
+
+Page 1 of 9
+
+[page 4]
+*Logics Web Pay (“OLBP”) will provide Client with a corporate branded website
+capable of accepting credit card payments from Client's customers. Payment
+requests will be received from Client's customers and securely passed on to
+Bankcard Associates (“BA”), the merchant service provider. BA will process the
+payment request and retum the payment information to OLBP. OLBP will post
+the payment information to the Central Collections Module of Client's Logics
+Application Solution Suite.
+
+All software will be delivered with electronic documentation. Client can duplicate
+this documentation for internal and back up purposes.
+
+Further objectives of this engagement include: installing the software, assisting
+with configuration, providing user training and importing data. The tasks to be
+undertaken will be enumerated in a detailed implementation plan that Logics will
+provide at the project kickoff meeting. However, this implementation plan will be
+finalized in consultation with Client as an initial step in the project, based on the
+findings of the Business Process Review.
+
+Please note that software cannot be returned, refunded or exchanged after it has
+been delivered to or implemented for Client.
+
+For Client site installations, since Logics does not supply the hardware or install
+the computer operating systems, we cannot guarantee that the system can
+operate without further modification. If modifications are necessary, we will
+advise you before proceeding and request that the modifications be made.
+
+Data Conversion
+
+Logics considers data conversion a key element of the software implementation.
+Asa part of the process, the key considerations that should be taken into
+account at the data conversion planning stages are:
+
+» Data identification — what data will/can be converted in order to fulfill
+minimum critical needs for customer support and billing activities.
+
+= Data transfer — Logics will assist with the specifications for the format of
+the data that is to be transferred from the current database to the new
+SQL database.
+
+Overall, the most important consideration in the data conversion phase is to
+determine when the data will be converted. Logics will discuss this with your staff
+to define these components.
+
+Project Management
+
+Logics and Client will appoint respective project managers for the implementation
+project. It is expected that both managers will monitor the project status and
+progress to ensure a successful implementation. Logics will maintain a series of
+documents through the life of the project; meetings will also be a key component
+
+Page 2 of 9
+
+[page 5]
+of the implementation process, and Client involvement will be considered
+mandatory.
+
+Project Staffing
+
+Logics is the prime contractor for this project and will fulfill all staffing
+requirements. Client will have the right to review the qualifications and approve
+any staff member assigned to the project. Client will also have the right to
+remove a staff member that they feel is not performing adequately.
+
+Client agrees not to actively solicit the employment or consulting services of any
+Logics employee with whom Client comes into contact as a result of work under
+this Agreement during the performance of this Agreement and for one year after
+the Logics ceases to perform any services for Client
+
+Training
+
+Logics will provide a training plan highlighting training objectives by module. For
+each training section, Logics will provide an overview of course content and
+appropriate documentation. Following each training section Logics will provide a
+training acknowledgement document.
+
+Software Customizations
+
+All software customizations will be undertaken using processes and procedures
+consistent with professional software development standards. As part of this
+development process, Logics will present development specifications to Client for
+approval before undertaking any development. Once approved, Logics will
+deliver software consistent with these specifications and tested according to
+accepted quality assurance procedures. on the agreed-to date. Client will retain
+the right fo obtain a refund for customizations that do not comply with the agreed
+upon specification.
+
+Client agrees that any software developed as a customization under this
+Agreement is the intellectual property of Logics. Logics agrees to keep any
+source code for any customization in escrow and will ensure that any
+customization does not negate or in any way adversely impact the terms of this
+agree mentor the Logics Software License Agreement.
+
+Change Orders
+
+A change order is a written directive to Logics from Client issued after the
+execution of the Agreement, authorizing a change in requirements, criteria,
+products or services outlined in this Agreement, final Implementation Plan,
+Pricing or Proposal. A change order will be considered only when signed by the
+designated Client and Logics project managers.
+
+Timing and Fees
+
+Logics has exercised great care in preparing the estimate of Client's investment
+in implementation services. The first phase of the project will include a Business
+
+Page 3 of 9
+
+[page 6]
+Process Review to determine if there are any specific functional requirements
+that have not been addressed by the proposed software. With the submission of
+the Business Process Review Report, Logics will submit the following items to
+Client:
+
+= Aninitial project plan that will detail the roles and responsibilities of
+both Logics’ and Client's team members.
+
+« Anadjusted pricing plan that will detail any additional pricing of
+software, services and support if necessary. The following items may
+require additional fees beyond the scope of the project plan:
+
+4. Change of requirements or scope that arises after the
+acceptance of the Business Process Review.
+
+2. Additional time required as the result of malfunctions or defect
+with the hardware or software that is outside the scope of this
+engagement, including operating systems and networks.
+
+3. Additional time required if Client's staff is unable to complete
+tasks agreed to as part of the initial project plan.
+
+4. Additional work outside of the project plan
+
+In addition to the software and Professional services fees, The Client will be
+responsible for Logics' employees travel and living expenses. Accommodations,
+meals, and incidentals will be charged at a standard rate of $165.00 per diem. All
+other related expenses will be billed at actual cost. Copies of receipts will be
+made available upon request. Logics' employees will make every effort to control
+transportation expenses by booking travel in advance and selecting reasonably
+priced accommodations.
+
+Please note that 50% of the Total Investment as listed in the attached Quote is
+due upon the execution of this Agreement. The remaining balance due will be
+billed in accordance with the following project milestones as delineated in the
+implementation plan and reviewed at the Kickoff Meeting:
+
+Business Process Review
+Software Installation
+Implementation of Each Module
+Equipment Delivery
+
+Installation of Custom Modules
+
+By
+
+"ete
+
+Logics Maintenance and Support Program will be activated ninety (90) days after
+software has been installed. The Maintenance and Support Program costs as
+shown in the attached Quote are due in full upon activation of the program and
+will be renewed annually. Maintenance costs are subject to increase after three
+years from the date of this Agreement.
+
+Page 4 of 9
+
+[page 7]
+If Client does not renew the Maintenance and Support Program by the given
+renewal date, Client will be subject to a reinstatement fee of 30% of the annual
+costs.
+
+All Logics invoices are due within thirty days of presentation. All sums not paid
+timely shall bear interest at the rate of twelve percent per annum (12% APR),
+compounded annually. Logics shall be entitled to collect its reasonable attorneys’
+fees in the event that it retains an attorney to collect any unpaid amount under this
+Agreement.
+
+Ongoing Support
+
+With a valid Maintenance and Support Program in place, Logics will provide
+ongoing support services. These services will be comprised of remote support
+(telephone, email, fax, dial in or eBLVD) for all Logics Application Solution Suite
+software modules that Client has licensed through Logics.
+
+Support Services will be available during normal business hours — Monday
+through Friday from 8 a.m. to 6 p.m. Eastem Standard Time. Logics will
+guarantee that any reported issue will be responded to within two working hours
+(during normal business hours) except if prevented by forces beyond reasonable
+control.
+
+Additional charges may apply at our standard hourly rate if Client requires
+services outside standard support hours, services not covered under this
+agreement or services relating to the failure of hardware or software not covered
+by this agreement.
+
+Support is closed for the following holidays. Actual dates observed will be
+posted on the Logics website.
+
+New Years
+
+Good Friday
+Memorial Day
+Independence Day
+Labor Day
+Thanksgiving
+Christmas
+
+On call support can be available during off hours, weekends or holidays at
+client request. This must be arranged in advance and there will be a fee
+charged to Client.
+
+Client Responsibilities
+
+Client will be responsible for various implementation decisions and for the
+ultimate operation of the system. In accordance with the system features and
+training, the applications will be considered delivered and in production
+
+Page 5 of 9
+
+[page 8]
+represented by the completed sign off sheets. The implementation team will
+provide phone assistance to you and your staff for up fo forty-five (45) days post
+implementation. Subsequent assistance will be provided through Support
+Services.
+
+= Client personnel must be available as required, to complete tasks and
+training as outlined in the project plan.
+
+= Client must execute a merchant services agreement with Bankcard
+Associates for its credit card processing to utilize the Logics Web Pay
+module.
+
+= Client must execute Logics Software License Agreement in the form
+attached.
+
+«Client must have a client facing website to place the link to the corporate
+branded Logics Web Pay site.
+
+« Client must review all converted data to ensure accuracy.
+
+= Client will monitor the project and post project fo identify and communicate
+to Logics any concems relating to additional training, problem resolution or
+enhancements that may be required.
+
+«All rate codes in the Logics system are configurable by Client. Logics will
+provide guidance in configuring rate codes, however Client shall verify the
+rate codes and accepts full responsibility for the accuracy of all billings
+generated by the Logics system.
+
+«Logics will not be responsible or liable for any loss, damage or
+inconvenience suffered by Client or by any third person arising out of
+Client's inability to perform its services due to failure of Client to provide all
+necessary Client data or by reason of any deficiencies‘in the Client data.
+
+«Client will develop controls to ensure that proper password procedures,
+daily logs and problem reports are in place.
+
+« During implementation, Client staff will have extensive involvement in the
+project. The greater the staff's participation in this engagement, the easier
+it will be for them to adapt to the system to operate it.
+
+Data and System Access
+
+Logics and Client agree that all data entered in the system become the property
+and responsibility of Client. Logics will not extract or use the data without the
+written consent of Client. Logics agrees Client can extract data for any purpose
+without notifying Logics or having Logics’ consent.
+
+Logics will not use remote access tools (i.e. - eBLVD) to access Client's system
+without its authorization. Client agrees that withholding access to the system may
+result in delays or additional charges. Both Client and Logics agree to maintain
+current virus protections, passwords and security precautions according to
+industry standards.
+
+Page 6 of 9
+
+[page 9]
+Arbitration
+
+Any dispute, controversy, cause of action or claim, of any kind or nature whether
+legal or equitable, including but not limited to, claims sounding in contract, tort or
+product liability and claims based upon alleged Violation of consumer protection
+laws, which arise out of or relate to (1) this Agreement, or the breach, termination
+or invalidity of this Agreement, (2) the sale, installation, modification or use of the
+software, or (3) any services rendered in connection with the sale, installation,
+modification or use of the software shall be finally and exclusively settled by
+arbitration in Wake County, North Carolina under the North Carolina Revised
+Uniform Arbitration Act, and judgment upon any award rendered may be entered
+in any court having jurisdiction thereof, any such party may, if itso elects,
+institute proceedings in any court having jurisdiction for the specific performance
+by any party of any such award.
+
+Governing Law
+
+This Agreement shall be governed by and interpreted in accordance with the
+laws of the State of North Carolina, without regard to the choice of law or conflict
+principles.
+
+Disclaimer and Limitation of Damages
+
+In no event will Logics be liable for damages hereunder for special, incidental,
+indirect, or consequential loss (even if Logics has been advised of the possibility
+of such loss) including, but not limited fo, lost revenues, loss of profits, loss of
+data, failure to realize expected profits or savings or other commercial or
+economic loss of any kind or any claim against client by any other person.
+
+The warranties contained in this Agreement are the only warranties made by
+Logics. Logics specifically excludes any other warranties or conditions, express
+or implied, including, but not limited to, implied warranties of merchantability or
+fitness for a particular purpose, and those arising by statute or otherwise in law or
+from a course of dealing or usage of trade.
+
+For breach or default by Logics of any of the provisions of this Agreement,
+Logics’ entire liability regardless of the form of action, whether based on contract
+or fort, including negligence and including, without limitation, the furnishing, the
+failure to furnish or the quality of any service, equipment or any third party
+software, shall in no event exceed the amount paid by Client to Logics pursuant
+to this Agreement.
+
+GENERAL TERMS AND CONDITIONS
+Severability
+If any term or provision hereof should be held to be invalid, unenforceable, or
+
+illegal, such holding shall not invalidate or render unenforceable any other
+provision hereof, and the remaining provisions shall not be impaired thereby.
+
+Page 7 of 9
+
+[page 10]
+Entire Agreement
+
+This Agreement, the Logics Software License Agreement and Quote attached
+hereto, constitute the entire agreement of the parties with respect to the subject
+matter hereof and supersedes all previous proposals, oral or written, express or
+implied, and all negotiations, conversations or discussions heretofore had
+between the parties related to the subject matter of this Agreement. This
+Agreement may be modified only ina writing executed by Logics and Client.
+
+Taxes Permits and Licensees
+
+Client shall pay any taxes that are lawfully assessed against Clien tor Logics in
+connection with the Work and shall obtain and pay for all licenses, permits and
+inspections required for the work.
+
+“Work” shall include all application software and implementation services
+furnished by Logics. “Work” includes but is not limited fo those products and
+services described in this Agreement whether supplied directly by Logics or
+through a subcontractor or agent of Logics.
+
+Insurance
+Logics will maintain a one million dollar general liability insurance policy and
+require the same for any contractors utilized for this implementation.
+
+Waiver
+
+No failure by the parties to insist upon the strict performance of any provision of
+this Agreement or to exercise any right or remedy upon a breach thereof shall
+constitute a waiver.
+
+Force Majeure
+
+If the performance of this Agreement, or any obligation hereunder is prevented,
+restricted, or interfered with by reason of fire, flood, earthquake, explosion or
+other casualty or accident or act of God; strikes or labor disputes; inability to
+procure or obtain delivery of parts, supplies, power, equipment or software from
+suppliers, war or other violence; act of terrorism; any law, order proclamation,
+regulation, ordinance, demand or requirement of any governmental authority, or
+any other act or condition whatsoever beyond the reasonable control of the
+affected party, the party so affected, upon giving prompt notice to the other party,
+shall be excused from such performance to the extent of such prevention,
+restriction or interference; provided, however, that the party so affected shall take
+all reasonable steps to avoid or remove such cause of non-performance and
+shall resume performance hereunder with dispatch whenever such causes are
+removed. Nothing contained in the foregoing shall delay the payment of any
+monies due for services rendered or costs incurred hereunder.
+
+Page 8 of 9
+
+[page 11]
+Confidentiality and Public Disclosure
+
+Logics and Client recognize that sharing of confidential information will occur
+during this project. Both parties agree to take all reasonable steps to maintain
+this information in strict confidence, requiring all staff to keep information
+confidential, and retuming all confidential materials at the request of the other
+party.
+
+Counterparts/Execution
+
+This Agreement (and any appendix, amendment or modification executed in
+conjunction with this Agreement [‘Ancillary Documents”]) may be executed in
+multiple counterparts, all of which together shall constitute one agreement.
+Signatures upon this Agreement (or upon any Ancillary Document) transmitted by
+acsimile or electronic mail shall have the same legal and binding effect as
+original signatures.
+
+at any time you have questions or concems, please contact your Territory
+Manager, Ida Taylor, at [phone redacted]. We sincerely appreciate your business
+and look forward to working with you and your team throughout the life of this
+project.
+
+Yours truly,
+Bemard Van Zutphen
+President
+
+IN WITNESS WHEREOF, the parties have signed this Agreement as of the dates
+set forth below.
+
+Logics LLC Village of Irvington
+Print Name and Title Print Name and Title
+Date Date
+
+Page 9 of 9
+
+[page 12]
+Logics
+
+1001 Navaho Drive
+Raleigh, NC 27609
+
+[phone redacted] Office
+
+[phone redacted] Fax
+
+General Information
+
+Quote Number
+Prepared By
+
+Email
+
+00001360
+Ida Taylor
+
+QUOTE
+(Hosted
+
+Created Date 9/26/2017
+
+[email redacted]
+
+Client Information
+
+Contact Name
+Bill To Name
+
+OBMGC-HS |
+
+IFCCP-HS
+
+UMEAG-HS
+IFAMR-HS. |
+|
+
+IFOSB-HS |
+
+IFLBP-HS
+
+OBOLB-
+HOSTED
+
+i
+OLBAP-HS |
+
+Quote Notes
+
+Brenda Jeselnik
+
+Village of Irvington
+
+Management Console
+4.00 | (Logics
+Dashboard)-HOSTED
+
+Credit/Debit Card
+4,00 | Interface to Cash
+Collections-HOSTED
+4.00 | Utilities
+
+AMR Device
+1-00 | interface- HOSTED
+4.09 | Outseuree Billing
+© | Interface- HOSTED
+Lockbox
+
+1.00 | rocessing- HOSTED
+
+Logics Web Pay
+4.00 | Hosted (Online Bill
+Payment and Inquiry)
+
+|
+|
+|
+|
+
+1,00 | Auto Pay Hosted
+
+Management-HOSTED | Applications, Service Orders and Central Collections.
+
+Bill To 85 Main Street
+Irvington, NY 10533
+
+Phone [phone redacted]
+
+HOSTED-Dashboard level reporting solution that
+provides executive level views (graphs, charts,
+drill-down reports, etc.)
+
+HOSTED-Integrated Credit Card Processing for Central
+Collections allowing the credit card authorization to take
+place from within the application.
+
+HOSTED-Utility Billing, Customer Service, Service
+
+| HOSTED-Automatic Meter Reading Interface for Utility |
+Billing. |
+
+HOSTED-Outsource billing file export for Utilities
+Management.; Does not include contract with
+Outsource Printing Vendor
+
+HOSTED-Lockbox processing interface for Central
+| Collections.
+
+Logics Web Pay is our online bill payment and inquiry
+application. Each customer must create a profile and
+link their utility account. Once the account is linked,
+| they can view their current balance, billing history, irs
+months of usage history, and pay their bill via credit
+card. If you choose to allow it, they can change their
+phone numbers, é-mail address and billing address.;
+| Requires: Bluepay account through Bankcard
+Associates.
+
+| Auto Pay adds the option for your customers to choose
+}to have their credit card charged each month without i
+| having to log into the online bill pay system. This is fully !
+| PCI compliant as no credit card information is stored on
+your server or the online bill pay server. Bluepay
+
+4: 50% deposit on initial investment and the rest
+Signature:_
+
+$0.00 |
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$70.00
+
+$56.00
+
+$185.00
+
+$83.00
+
+$70.00
+
+$116.00
+
+$170.00
+
+is paid in accordance w/ the contract.
+
+2: Training is billed plus out of pocket expenses. ate.
+
+3: Subscription Maintenance Program has an
+original subscription period of three (3) years.
+
+[page 13]
+Logics
+
+1001 Navaho Drive
+Raleigh, NC 27609
+
+[phone redacted] Office
+[phone redacted] Fax
+
+OLBQP-HS
+
+|
+OBEBN-HS:
+
+aes
+HOSTED
+
+RMTRM-HS |
+
+RMPTS
+PIPMD
+
+PSsiS
+PSDRH |
+
+PIBPR
+
+PSDCO
+
+PSOST
+
+PSWIR
+
+DISCOUNT
+
+HWTRP
+
+Quote Notes
+
+4.00
+
+1.00
+
+1,00
+
+1.00
+
+4.00
+
+4.00
+
+1.00
+
+1.0
+
+8
+
+1,00
+
+1.0
+
+8
+
+6.00
+10.00
+1.00
+
+4.00
+
+Quick Pay Hosted
+
+E-Bill Notify- HOSTED
+
+E-bill
+
+| Presentment-HOSTED
+
+Revenue
+
+Management-HOSTED |
+
+Property Tax-Setup
+
+Project Management
+
+System
+Instaltation/Setup
+
+Disaster Recovery -
+Hosted Backup to
+Customer
+
+Business Process
+Review
+
+Data Conversion
+
+Training - At Client Site
+Training - Web
+New York Initiative
+
+USB-Thermal Receipt
+Printer
+
+| provides a token that is resubmitted each month until
+| the customer chooses to discontinue the service.;
+{Included at No Charge with OLBP
+
+Quick Pay adds the option for your customers to pay
+their bill without creating a profile. They will not be able
+to see any history if they don’t create a profile.; Included
+at No Charge with OLBP
+
+E-bill Notification provides your customer with an e-mail
+| alerting them that a new bill has been issued. The
+
+| e-mail contains a link to the Logics Web Pay site and |
+| the customer can click the link in the e-mail to view their |
+| account or pay their bill. This does not allow the
+
+| customer to see an image of their bill — E-bill
+
+| Presentment is required for that. |
+
+E-bill Presentment allows your customer to view or
+
+| download an actual PDF image of their bill. You must
+have an account with PMSI to generate the PDF
+images, even if PMS! does not print and mail your bills.;
+Requires contract with PMSI to create and host bill
+PDFs
+
+HOSTED-Revenue Management System - Provides the |
+framework to bill charges to citizens and maintain an
+| accounts receivable. Includes Central Collections.
+
+Setup fee.; Setup for Assessment File Import and Tax
+Bill Setup
+
+| Project management during Implementation.
+
+System setup of hosted environment.
+|
+|A complete “Mirror Image” copy of all Logies' programs
+and stored data performed quarterly and provided as a
+zip file to customer. Premise deployment of the copy is
+| not included and would require a system setup and
+
+| configuration.
+
+Review of existing functions to ensure full use of
+existing applications during Implementation.
+
+| Data conversion of client's data when received in
+| standard formats.; Conversion includes Utility
+Customers and all historical data.
+
+On-site training at customer's office.
+
+Online training over the intemet.
+
+| USB Thermal Receipt Printer with Endorsement -
+| Black.
+
+4; 50% deposit on initial investment and the rest
+
+is paid in accordance w/ the contract.
+2: Training is billed plus out of pocket expenses.
+3: Subscription Maintenance Program has an
+
+Signature:
+
+$0.00 |
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+$1,500.00
+
+$2,520.00
+
+$1,200.00
+
+$1,725.00
+
+$4,500.00
+
+$4,200.00
+$110.00 |
+$0.00
+
+$940.00 |
+|
+
+| $2,520.00
+
+$0.00 |
+
+$0.00
+
+$0.00
+
+$0.00
+
+$0.00
+
+$1,500.00
+
+$1,200.00
+
+$1,725.00
+
+$4,500.00
+
+$7,200.00 |
+
+$1,100.00.
+$0,00
+
+$940.00
+
+$32.00
+
+$24.00
+
+$185.00
+
+$116.00
+
+$125.00
+
+($59.00)
+
+Date:,
+
+original subscription period of three (3) years.
+
+[page 14]
+Logics QUOTE
+
+1001 Navaho Drive
+
+Raleigh, NC 27609
+[phone redacted] Office
+[phone redacted] Fax O S e
+
+rwacs | 3.00/ Barcode Scanner- | Stand alone bar code scanner with holster Black. | $205.00) $615.00
+| Black | | | |
+| | i
+i |
+HWECD l | Electronic cash drawer that attaches to receipt printer. | $265.00 | $265.00
+Drawer - Black | |
+Totals
+Monthly $1,173.00 Subtotal $21,565.00
+Maintenance :
+Total Price $21,568.00
+Grand Total 821,565.00
+Quote Notes 4: 50% deposit on initial investment and the rest
+Signature: _
+
+is paid in accordance w! the contract.
+2: Training is billed plus out of pocket expenses.
+3: Subscription Maintenance Program has an
+original subscription period of three (3) years.
+
+Date:, ~
+
+[page 15]
+LOGICS SOFTWARE LICENSE AGREEMENT
+
+THIS AGREEMENT MAY NOT BE AMENDED WITHOUT THE WRITTEN CONSENT OF LOGICS LLC. ANY ALTERATIONS OR
+[AMENDMENTS WITHOUT SUCH CONSENT WILL VOID THIS AGREEMENT AND YOUR LICENSE TO USE THE SOFTWARE.
+
+This Software License Agreement("Agreement’)is entered into by and between Logics LLC ("Logics”)and the undersigned licensee
+("Licensee"),
+
+DEFINITIONS
+
+‘Documentation’ means anyuser and technical documentation for the Software provided by Logics in electronicor printed format.
+‘Effective Date” means the date on which this Agreementis executed by Logics.
+
+"Software" means the modules of any of Logics’ Software Solutions forwhich Licensee has purchased orwill purchase a license
+during the term of this Agreement, excluding software developed by a party other than Logics.
+
+ooo
+
+x
+
+LICENSES
+
+a. Grant of License. Logics grants Licensee the non-exclusive and non-transferable right, on a royalty-free basis, subjectto the terms
+and conditions ofthis Agreement, to:
+
+i. access the Software from an unlimited number of computers provided thatthe number of users accessing the system does not
+exceed the number of users purchased byLicensee.
+
+execute and use the Software for Licensee's internal business operations; and
+iii. useandmake copies ofthe associated Documentation forthe purposes setoutin the preceding sections i andii of this sub-
+
+paragraph 2(a).
+
+b. Other Software. Licensee shall license and payfor any software developed by parties other than Logics that may be required to
+operate the Software.
+
+c. Customization. This grantof license includes any custom ization of the Software and/or Documentation to Licensee's specific
+needs. Logics mayundertake customization ofthe Software and/or Documentation at the requestof Licensee, atLogics’ standard
+rates for such service. Any such customization shall be performed subject to a separate written agreem entbetween Logics and
+Licensee.
+
+d. Restrictions on Use. Any unauthorized use of the Software will not only automatically void this license butalso subjectLicensee
+and others to claims by Logics for including butnot limited to, copyright infringement and unauthorized use, injunctive reliefand
+monetary damages.
+
+e. Export Controls. Licensee agrees and certifies thatno technical data received from Logics, nor the direct product thereof, will be
+shipped, transferred or exported, directly or indirectly, to any country in violation of any applicable law, including the United States
+Export Administration Act and the regulations’ thereunder.
+
+f. | Decompilation. Licensee shall not disassemble, decompile or otherwise reverse engineer the Software.
+
+3. PROPRIETARY RIGHTS AND CONADENTIALITY
+
+Ownership. Licensee acknowledges and agrees that, except for third party products which are not owned or licensed byLogics, Logics
+is the owner of all rights, title and interestin and to the Software and Documentation which Software and Documentation are protected
+by applicable copyright, patent, trademark ortrade secret laws. Licensee agrees to take any reasonable step necessaryto protect the
+proprietary rights of Logics and its suppliers or licensors in the Software and Documentation, including, butnot limited to, the proper
+displayof copyright, trademark, trade secret and other proprietary notices on any copies of the Software or Documentation. Licensee
+mustreproduce and include anysuch notices, otherlegends and logos on the backup copies. Licensee shall not market, license or
+otherwise distribute the Software, Documentation orany Licensee Productunder the name Logics or any other name or mark used or
+owned by Logics or any other name or markwhichis confusinglysimilarto any name or mark used or owned by Logics. Licensee shall
+take appropriate action by written instruction, agreementor otherwise with any third party user of Licensee Products or Documentation
+in orderto comply with its obligations to Logics as described in this Agreement.
+
+4. U.S, GOVERNMENT RESTRICTED RIGHTS
+if Licensee is acting on behalfof any unitor agency of the United States Government("Government’), the following provisions apply: (i)
+The Software and documentation are provided to the Governmentwith RESTRICTED RIGHTS; (ii) Use, duplication or disclosure bythe
+Governmentis subjectio restrictions as set forth in subparagraph (4)(c) of the Rights in Technical Data clause at DFARS 227-7013-1
+and subparagraph (c)(2) of Commercial Computer Software-Restricted Rights clause at FAR 52.227-19.
+
+5. TERM AND TERMINATION
+
+a. Term. Subjectio the termination provisions provided for below, the licenses granted under this Agreem entshall be perpetual within
+an active subscription and shall commence on the Effective Date and shall continue until terminated in accordance with the
+provisions ofthis Agreement.
+
+b. Termination. Licensee may terminate this Agreementby signing a Software Removal Affidavit and destroying or returning to Logics
+the Software and the Documentation and all copies thereof. Logics mayimm ediately terminate this AgreementifLicensee makes
+any material repres entation, or breaches any warranty, obligation or provision of this Agreementand does not cure such breach
+within 30 days of Logics’ written notification to Licensee. Upon termination, Licensee, atthe option of Logics, shall either promptly
+return to Logics all copies ofthe Software and Documentation in Licensee's possession or destroyall such copies, and shall certify
+in writing that all such copies have been destroyed.
+
+Logics LLC License Agreementv12114
+Page 1 of 3
+
+[page 16]
+6. SUBSCRIPTION MAINTENANCE PROGRAM
+
+Licensee has purchased a subscription to the Logics Hosted Application Suite for the modules specified in the purchase agreement.
+Under this program, Logics will provide Licensee all updates, upgrades, refinements and added features to the Software which are
+commercially released byLogics during the subscription period, Supportservices will be delivered in accordance with Logics’ standard
+support polices, which include the following:
+
+e  Supportcenter hours are 8:00 AM to 6:00 PM Eastern Standard Time.
+e Any reported supportissue will be responded to within two hours if reported during normal operating hours.
+« Additional charges mayapply if onsite assistance is required.
+
+The Subscription Maintenance Program has an original subscription period of three (3) years. Subsequent renewals of the Subscription
+Maintenance Program will be annuallyon its anniversary date unless terminated in accordance with paragraph 5(b) above.
+
+7. HOSTED SERVICE LEVEL COMMITMENT
+Logics shall ensure the following equipmentand services are available and properlyfunctioning:
+¢ A-secure serverand Logics Application Solution Suite interface (“Application”) will be maintained with a 98% uptime
+guarantee. Scheduled maintenance outages will be made as needed to perform required application and environment
+updates. Outage notifications will be posted on the site within 24 hours ofthe scheduled outage.
+« Timely patches and software upgrades to the Software will be performed to meet Payment Card Industry (PCI) Compliance
+Standards, where applicable.
+«Interface requirements to Bankcard Associates will be properly maintained for successful transfer of payment requests by the
+Logics Web Pay module.
+«  Dailyincremental andweeklyfull backups will be taken and securelystored to be available in case of a disaster. in the case of
+a disaster, data will be available up to the previous 24 hours.
+if Logics determines thatthe application availabilitydoes notachieve a cumulative of 98% for any calendar month (based upon an
+average 30-day month), Logics, upon receipt of notice from Licensee, will creditLicensee's account5% of the prorated monthly hosting
+for every additional hour following receiptof such notice up to 50% of prorated monthlyhosting fee. Licensee mustopena credit
+requestsupportcase through email at [email redacted] within five days of the incident. Licensee will not receive credits for
+unaffected Services. Licensee's accountshall not be credited more than once permonth under this Service Level Commitment.
+
+8. LIMITED WARRANTIES
+
+Logics warrants thatit is the owner or authorized Licensor of the Software or has the rights to license the Software to Licensee.
+Licensee agrees to defend and hold harmless Logics and its officers and employees againstany loss, costorexpenses incurred as a
+resultof a claim based on modifications to the Software made by or for Licensee.
+
+9. DISCLAIMER .OF WARRANTY
+
+EXCEPT AS EXPRESSLY STATED IN THIS AGREEMENT, THERE ARE NO OTHER EXPRESS OR IMPLIED WARRANTIES OR
+CONDITIONS IN RELATION TO ANY GOODS, SERVICES, OR PRODUCTS SUPPLIED UNDER THIS AGREEMENT INCLUDING,
+WITHOUT LIMITATION, THE IMPLIED WARRANTIES OR CONDITIONS OF MERCHANTABILITY AND FITNESS FOR A
+PARTICULAR PURPOSE AND THOSE OTHERWISE ARISING BY STATUE OR OTHERWISE IN LAW, OR FROM A COURSE OF
+DEALING OR USAGE OF TRADE.
+
+10. LIMITATION OF LIABILITY
+
+IN NO EVENT SHALL LOGICS BE LIABLE FOR ANY INCIDENTAL, SPECIAL, INDIRECT OR CONSEQUENTIAL DAMAGES, LOSS
+OF BUSINESS, LOSS OF PROFITS, LOSS OF GOODWILL OR TORTIOUS CONDUCTRELATING TO, CAUSED BY OR ARISING
+OUT OF ANY BREACH OF OBLIGATIONS OR DELAY IN DELIVERY OF SOFTWARE OR DOCUMENTATION UNDER THIS
+AGREEMENT OR FROM LICENSEE'S USE OR INABILITY TO USE THE SOFTWARE, EVEN IF LOGICS HAS BEEN ADVISED OF
+THE POSSIBILITY OF SUCHLOSS OR DAMAGES.
+
+ANY DAMAGES THAT LOGICS IS REQUIRED TO PAY FOR ANY AND ALL CAUSES, WHETHER FOR NEGLIGENCE. BREACH OF
+CONTRACT OR OTHERWISE, REGARDLESS OF THE FORM OF ACTION, SHALL, IN THE AGGREGATE, BE LIMITED TO THE
+PRICE PAID BY LICENSEETO LOGICS FOR THE SOFTWARE.
+
+11. ARBITRATION
+
+a. Disputes. Any dispute, controversy, cause of action or claim, of any kind or nature whether legal or equitable, including but not
+limited to, claims sounding in contract, tort or product liability and claims based upon alleged violation ofconsumer protection laws,
+which arise outof or relate to (1) this Agreement, or the breach, termination orinvalidity of this Agreement, (2) the sale, installation,
+modification or use of the Software, or (3) any services rendered in connection with the sale, installation, modification or use ofthe
+software shall be finallyand exclusively settled by arbitration in the State of New York under the New York Revised Uniform
+Atbitration Act, and judgmentupon any award rendered maybe entered in any court having jurisdiction thereof; any such party
+may, if itso elects, institute proceedings in any court having jurisdiction for the specific performance byany party of any such
+award.
+
+b. Governing Law. This Agreement shall be governed by and interpreted in accordance with the laws of the State of New York, USA
+without regard to the choice of law or conflictof law principals.
+
+Logics LLC License Agreement v12114
+Page 2 of 3
+
+[page 17]
+i
+
+a.
+
+fl
+li
+a
+ol
+
+2. GENERAL TERMS AND CONDITIONS
+
+Relationship. This Agreement does notmake either party hereto the employee, agentor legal representative ofthe other party for
+any purpose whatsoever. Neither party hereto is granted any rightor authority to assume orto create any obligation or
+responsibility, express or implied, on behalfof or in the name of the other party. In fulfiling its obligations pursuantto this
+Agreement, each party hereto shall act as an independent contractor.
+
+Assignment. Licensee shall notassign or otherwise transfer anyof its rights or obligations under this Agreement without the prior
+written consentofLogics, provided that Licensee may, withoutthe priorwritten consentof Logics, assign or transfer this
+Agreement(i) to a third party (other than a third party who carries on a business which competes with the business carried on by
+Logics) in connection with the sale ortransferin the normal course ofall or substantially lll of its business or undertaking, or (ji) in
+connection with any internal restructuring or reorganization ofLicensee, provided further, however, that in the event of any such
+permitted assignmentor transfer, Licensee shall notifyLogies in writing of such assignmentor transfer within 15 days of the date of
+such assignmentor transfer. This Agreementshall inure to the benefit of and shall be binding on the successors and assigns ofthe
+parties.
+
+Notices. All notices permitted or required to be given hereunder shall be delivered personallyor sent by telecopy or registered or
+certified mail, postage prepaid, retum receiptrequested, addressed to the addresses of the parties hereto as setforth above or to
+such otheraddresses as the parties maydesignate bylike notice from time to time. Notices so given shall be effective (a) upon the
+date of personal delivery, (b) if sentby telecopy, concurrently with the transmission thereofifthe sender's machine produces a
+transmission reportwithout notice of a communication fault. (c) on the third (3rd) business dayfollowing the date on which such
+notice is mailed by registered or certified mail.
+
+Entire Agreement. This Agreement constitutes the entire agreementofthe parties hereto with respectto the subject matter hereof
+and supersedes all previous proposals, oral orwritten, express orimplied, and all negotiations, conversations or discussions
+heretofore had between the parties hereto related fo the subject matter of this Agreement.
+
+Amendment. This Agreement shall nothe deemed or construed to be modified, amended, rescinded, canceled or waived, in whole
+or in part, except in writing signed by both parties hereto.
+
+Severability.1n the event that any of the terms of this Agreementare in conflict with any rule of law or statutory provision or
+otherwise unenforceable under the laws or regulations of any governmentor subdivision thereof, such terms shall be deemed
+stricken from this Agreement, but such invalidity or unenforceabilityshall notinvalidate any of the other terms of this Agreement,
+and this Agreementshall continue in force, unless the invalidity or unenforceability of any such provisions hereof does substantial
+violence to, or where the invalid or unenforceable provisions comprise an integral partof, or are otherwise inseparable from, the
+remainder of this Agreement.
+
+Waiver. No failure by either party hereto to take any action or assertany righthereunder shall be deemed to bea waiver of such
+right in the event of the continuation or repetition of the circumstances giving rise to such right.
+
+3. EXCLUSIVE AGREEMENT
+
+icensee agrees thatthe terms and provisions ofthis Agreementshall solelyand exclusively govern the relationship between Licensee
+nd Logics with respectto the Software. To the extent that the terms and conditions of this Agreementconfiictwith any otherwritten or
+ral statements or representations made byLogics including, butnot limited to, any statements and representations set forth in the
+
+License Agreement contained in shrink-wrapped packages of the Software or in electronicon-line license agreements, ifany, the terms
+
+al
+
+ind provisions of this Agreementshall be controlling.
+
+IN WITNESS WHEREOF, THE PARTIES HERETO HAVE CAUSED THIS AGREEMENT TO BE EXECUTED BY THEIR DULY
+AUTHORIZED REPRESENTATIVES AS OF THE LAST DATE INDICATED BELOW
+
+Loagics LLC Licensee:
+Signature: Signature:
+Name: Name:
+Title: Title: _
+Effective. Date: Date:
+Tel
+Fax
+
+Logics LLC License Agreementv12114
+Page 3 of 3
+
+[page 18]
+10
+
+Dear Board of Trustees for the Village of Irvington,
+
+The current residents and owners of all available lots (1-3) on the roadway currently known as the
+Padwee Subdivision, along with the Padwee family would like to jointly make an irrevocable offer of
+dedication to the Village of Irvington for the Padwee Lane cul-de-sac roadway and associated right of
+way. Currently the home owners have the control of the "right of way", but the ownership of the roadway
+itself resides with the Padwee family. The Padwee family no longer has any connections to the village or
+the owners of the homes on the roadway. The Padwee family, who currently own (only) the roadway
+(and not the rights to ingress and egress) are willing to give up all rights. Their signed and notarized
+documentation is already with the Village attorney.
+
+Under the current structure, if anything should need to be done to the roadway or its storm-water drainage
+system, the residents do not have the right to make changes, upgrades or improvements. It is worth
+pointing out that the Padwee's do not have any vested interest in the roadway or incentive to make any
+changes, upgrades, or improvements.
+
+We are all hoping to simplify the structure of the roadway through this dedication.
+
+As part of our offer for dedication, the Padwee family is offering the village the roadway and the owners
+of all available lots (1-3) are offering the right of way. The owners of all available lots (1-3) would also
+be willing to accept the recommendations from the engineers report we discussed with the BOT and the
+Village Attorney which include:
+
+1) Changing the name of the street as suggested by the Irvington Fire Department.
+
+2) Correcting settlement in and around the catch basin - we would correct and or fix any issues identified
+in the engineers report regarding settlement in and around the catch basin.
+
+3) Correcting the cracked curbs - we would correct the cracked curbs identified in the engineers report
+that you deem necessary.
+
+4) Trimming back all trees, shrubs and plants - we would trim back all trees, shrubs and plants currently
+overhanging the roadway.
+
+5) Taking over responsibilities associated with the underground storm-water drainage system located on
+lot 3 which leads to the catch basin near Nevis - we would assume the responsibilities associated with the
+underground structure which is currently held by the Padwee family who has no connection to the village
+or incentive to work with the owners of the homes on the roadway.
+
+6) Acknowledging a) that there aren't currently any streetlights on the roadway and b) that the Village
+does not currently have any intentions to add them after a dedication.
+
+Best Regards,
+
+Ron Cherry
+
+Keri Millstein
+Lydia Forstmann
+Todd Greenbarg
+Karen Greenbarg
+
+[page 19]
+RESOLUTION 2017-XXX
+AUTHORIZATION TO APPROVE CHANGE ORDER #2 FOR THE OLD CROTON
+AQUEDUCT TRAILWAY PROJECT (#2017-10)
+
+Trustee offered the following resolution, which was seconded by Trustee and
+adopted:
+
+RESOLVED to approve Change Order #2 for the purchase of grenada white pavers, the
+installation of gas plates, the saw cut and removal of concrete, adjustment of granite curbs at the
+monument and the installation of two additional trees by Tony Casale, Inc. related to the Old
+Croton Aqueduct Trailway project in the amount of $12,663.21 and to authorize the Village
+Administrator to execute said Change Order.
+
+UI
+
+[page 20]
+mm | Putnam Business Park Tel: [phone redacted]
+i : 1689 Route 22 Fax; [phone redacted]
+
+ASCE
+
+Brewster, NY 10509
+
+= ENGINEERING, F.C.
+
+MEMORANDUM
+
+To : Lawrence Schopfer
+Village Administrator
+
+From : James J. Hahn, P.E.
+
+Village Consulting Engineer
+Dated : October 2, 2017
+Subject : Change Order # 2
+
+Old Croton Aqueduct Trailway Project
+Village of Irvington
+
+Attached for your review and approval, please find a copy of Change Order #2, dated October 2,
+2017 in the amount of $12,663.21 for the referenced project. At this time, the revised contract
+amount of the project is $391,636.21. Based on the remaining work and various items removed
+from the project, the total anticipated cost of project is around $384,000.00
+
+The additional work includes the following items and will be performed in agreement with the
+Village of Irvington and monitored by our office.
+
+Purchase Grenada White Pavers: This item was intended to be purchased by the Village prior to
+bidding, as this is a custom paver which was needed to be purchased when the supplier had the
+item in stock. Since the contractor on this project is also a certified supplier, there was no
+upcharge for the cost of the pavers. The cost of this item is $4,844.38,
+
+Install gas plates: The location of an existing gas main was marked farther south however was
+actually beneath the proposed curb, Con Edison required protection for the main and supplied
+material for the contractor to install. This additional cost was unforeseen, The cost of this item
+is $645.39,
+
+Saw cut and remove concrete: The concrete beneath the road bed was found to be in disrepair
+and not consistent beneath the proposed crosswalks. This was unfoteseen and needed to be
+sawcut and removed for the crosswalk to be installed. The cost of this item is $5,432.00.
+
+Adjust granite curbs at monument: The proposed granite curbs located at the tvo monuments
+needed to be adjusted to meet field conditions. The pavers in front of the monuments were since
+omitted and will be replaced with stepping stones as directed by the Village and Village
+consulting landscape architect. The cost of this item is $541.44.
+
+ENVIRONMENTAL AND clvit ENGINEERING
+ei . REPORTS o eee eee
+AWWA NSPE
+
+[email redacted]
+
+[page 21]
+Lawrence Schopfer
+
+Old Croton Aqueduct Trailway Project
+Change Order #2
+
+October 2, 2017
+
+Page 2
+
+Install two (2) additional trees: Two additional trees were installed for screening as directed by
+the Village and Village consulting landscape architect. The cost of this item is $1,200.00.
+
+Below is a summary of the costs.
+
+Purchase Grenada White pavers $4,844.38
+Install gas plates $645.39
+Saw cut and remove concrete $5,432.00
+Adjust granite curbs at monument $541.44
+Install two (2) additional trees $1,200.00
+Total cost of Change Order #2 $12,663.21
+
+We have reviewed and evaluated the attached costs and recommend that the Change Order be
+approved by the Village.
+
+If there are any questions or comments, please do not hesitate to contact me at your earliest
+convenience.
+
+<“p2y
+
+DH
+
+Enclosure
+PAVillage of Irvington\Village Administraton\Old Croton Aqueduct Trailway\Correspondence\Regs & Change Orders\Memo CO2 - 2017-10-
+
+2.docx
+
+[page 22]
+CHANGE ORDER NO. 2
+October 2, 2017
+
+PROJECT: Old Croton Aqueduct Trailway Project
+Village of Irvington
+
+CONTRACTOR: Tony Casale, Inc.
+1185 Saw Mill River Road
+Yonkers, NY 10710
+
+TO: Mr. Ermin Suljic
+
+You are directed to make the following work changes to the referenced project. The work will be paid for as
+per the prices shown below.
+
+DESCRIPTION:
+
+The following items were requested by the Village and completed by the Contractor. All work is to be
+completed to ensure work is in compliance with the Contract Documents.
+
+COST SUMMARY:
+
+2A)Purchase Grenada White Pavers.
+
+This item was intended to be purchased by the Village prior to bidding, as this is a custom paver which was
+needed to be purchased when the supplier had the item in stock. Since the contractor on this project is also a
+certified supplier, there was no upcharge for the cost of the pavers.
+
+ITEM UNIT COST QUANTITY COST EXT,
+
+Grenada White Pavers $ 11.55 412.50 $4,844.38
+
+2B) Install Gas Plates
+
+The location of an existing gas main was marked farther south however was actually beneath the proposed curb.
+Con Edison required protection for the main and supplied material for the contractor to install. This additional
+cost was unforeseen,
+
+ITEM UNIT COST QUANTITY COST EXT.
+
+Install Metal Plates & Sand
+to protect gas main
+
+Labor $67.68/hr 8 $541.44
+Sand $45,00/ey ey $103.95
+$645.39
+
+[page 23]
+Change Order No. 2
+
+Old Croton Aqueduct Trailway Project
+Village of Irvington
+
+October 2, 2017
+
+2C) Saw Cut & Remove Concrete
+The concrete beneath the road bed was found to be in disrepair and not consistent beneath the proposed
+crosswalks. This was unforeseen and needed to be sawcut and removed for the crosswalk to be installed,
+
+ITEM UNIT COST QUANTITY COST EXT.
+
+Driver : $85.00/hour 8 hours $ 680.00
+
+Operator : $95.00/hour 8 hours $ 760.00
+
+2 Laborers: $67.68/hour 8 hours $1,082.88
+
+Driver : $127.S0/hour O.T 3 hours $ 382.50
+
+Operator : $142.50/hourO.T 3 hours $ 427.50
+
+2 Laborers : $101.52/hourO.T 3 hours $ 609.12
+
+Bobcat, Mini Excavator w/Hammer: $90.00/hour 11 hours $ 990.00
+
+Disposal & Item 4 $50/yd 10yds $500.00
+$5,432.00
+
+2D) Adjust Granite Curbs at Monument
+
+The proposed granite curbs located at the two monuments needed to be adjusted to meet field conditions, The
+pavers in front of the monuments were since omitted and will be replaced with stepping stones as directed by
+the Village and Village consulting landscape architect.
+
+ITEM UNIT COST QUANTITY COST EXT,
+
+Adjust Granite Curbs Adjacent
+Monument $67,68/hr 4 $541.44
+
+2E) Install two (2) Additional Trees
+Two additional trees were installed for screening as directed by the Village and Village consulting landscape
+architect.
+
+ITEM UNIT COST. QUANTITY COST EXT.
+Plant Pink Dogwoods $600.00 each 2 $1,200.00
+TOTAL COST OF ADDITIONAL WORK: §_ 12,663.21
+
+Page 2 of 3
+
+[page 24]
+Change Order No. 2
+Old Croton Aqueduct Trailway Project
+
+Village of Irvington
+
+October 2, 2017
+
+NEW CONTRACT PRICE:
+
+Contract Price prior to this Change Order: $378,973.00
+Cost Resulting From this Change Order: $3 12,663.21
+New Contract Price including this Change Order: 3 391,636.21
+
+The above changes are recommended for approval:
+
+James J. Hahn Engineering, P.C.
+‘onsulting Engineer
+
+By:
+
+Dated: of SHE
+
+The above changes are accepted:
+
+Village of Irvington
+
+Supervisor
+By:
+Lawrence Schopfer
+
+Dated:
+
+The above changes are accepted:
+Tony Casale, Inc.
+
+Gengral.Confractor
+/
+By: if
+
+Dated: /0 2, hia
+
+P:WILLAGE OF IRVINGTON\VILLAGE ADMINISTRATOR\OLD CROTON AQUEDUCT TRAILWAY\CORRESPONDENCEIREQS & CHANGE
+ORDERS\CO2 - 2017-9-20.D0CX
+
+Page 3 of 3
+
+[page 25]
+Change Order
+Tony Casale Inc. .
+TONY CASALE: hes aoe Order: 2—&
+GENERAL CONTRACTORS aw Mill River Rd
+—— Yonkers NY 10710 Order Date: 07/12/2017
+[phone redacted]
+
+To: Village Of Irvington Project: 344
+
+85 Main Street Village of Irvington
+Irvington NY 10533 85 Main Street
+
+Irvington NY 10533
+
+The contractor agrees to perform and the owner agrees to
+
+pay for the following changes to this contract. Plans Attached
+Ordered By: Customer Order: Specifications Attached
+eee
+Description of Work Amount
+GRAN WHITE PAVER - FURNISH 4X8 4,844.38
+Negative changes will lower the overall contract
+orice requiring no additional payment by owner. Requested Amount of Change 4,844.38
+The original Contract Sum was .., 374,000.00
+Net change by previous Change Orders ..... 4,973.00
+The Contract Sum prior to this Change Order 378,973.00
+The Contract Sum will be changed by this Change Order 4,844.38
+The new Contract Sum including this Change Order will be 383,817.38
+The Contract Time will be changed by .... 0 Days
+
+Owner: Date:
+
+Contractor: Date:
+
+[page 26]
+Page: 1
+
+Quote
+Saw Mill Supplies ‘ Order Number: 0000162
+50 Saw Mill River Road Order Date: 7/12/2017
+Hastings on Hudson, NY 10706 rder Date: o
+[phone redacted]
+
+Salesperson:
+Customer Number: TC
+
+Tony Casale Inc VILLAGE OF IRVINGTON
+
+1185 Saw Mill River Road CROTON AQUEDUCT CROSSING
+Yonkers, NY 10710 Irvington, NY 10533
+
+Confirm To:,
+
+IRVINGTON
+
+i
+
+BM-PROM-UM412GW SQFT 11.55 4,764.38
+Umbriano Promen.4x8 Gr. White Whse: 000
+5-SKIDS
+IUNILOCK PD 80.00
+Unilock Pallet Deposit
+5-SKIDS
+Net Order: 4,844.38
+Less Discount: 0.00
+Freight: 0.00
+Sales Tex: 0.00
+fi dl 4,844.38
+
+[page 27]
+Change Order
+TONY CASALE})\ Tony Casale inc. Orders A 2-&
+
+GEERCOHTRGTES 1185 Saw Mill River Rd.
+
+Yonkers NY 10710 Order Date: 08/09/2017
+[phone redacted]
+
+To: Village Of Irvington.
+85 Main Street
+Irvington NY 10533
+
+Project: 344
+Village of Irvington
+85 Main Street
+Irvington NY 10533
+
+The contractor agrees to perform and the owner agrees to
+
+pay for the following changes to this contract. Plans Attached |_|
+Ordered By:
+
+Customer Order: Specifications Altached [_]
+
+Description of Work Amount
+
+Install Metal Plates over Existing Gas Line
+
+2 [email redacted]/hr @. 8hrs total 541.44
+
+2 CY Sand @ 45/CY 103.95
+
+Negative changes will lower the overall contract
+
+price requiring no additional payment by owner. Requested Amount of Change 645.39
+
+The original Contract Sum was... 374,000.00
+
+Net change by previous Change Orders ...
+
+0.00
+The Contract Sum prior to this Change Order 374,000.00
+The Contract Sum will be changed by this Change Order . 645.39
+The new Contract Sum including this Change Order will be 374,645.39
+The Contract Time will be changed by .... 0 Days
+
+Owner. Date:
+
+Contractor: Date:
+
+[page 28]
+Change Order
+
+TONY CASALES\) Tony Casale Inc. ordert: ff 2-c.
+“GENERAL CONTRACTORS 1185 Saw Mill River Rd.
+OO Yonkers NY 10710 Order Date: 08/23/2017
+
+[phone redacted]
+
+To: Village Of Irvington Project: 344
+85 Main Street Village of Irvington
+Irvington NY 10533 85 Main Street
+
+Irvington NY 10533
+
+Oo
+The contractor agrees to perform and the owner agrees to
+
+pay for the following changes to this contract. Ma ose
+Ordered By: Customer Order: Specifications Attached
+eee
+Description of Work Amount
+Driver @ 85/hr @ 8hrs 680,00
+Operator @ 95/hr @ 8hrs 760.00
+2 Laborers @.67.68/hr @ 8hrs 1,082.88
+[email redacted]/hr @ 3hrs OT 382.50
+[email redacted]/hr @ 3hrs OT 427.50
+2 [email redacted]/hr @ 3hrs OT 609.12
+Bobcat, Mini Excavator w/ Hammer @ 90/hr @ 11hrs 990.00
+Disposal & Item 4 500.00
+
+Remove Existing Concrete Base in North/East Pedestrian Crosswalk
+
+Brake & Remove Concrete for new crosswalk, install item 4 so cars can driver over, remove it in the morning
+
+Negative changes will lower the overall contract
+
+price requiring no additional payment by owner, Requested Amount of Change 5,432.00
+The original Contract Sum was........ a 374,000.00
+Net change by previous Change Orders ........ 10,462.77
+The Contract Sum prior to this Change Order 384,462.77
+The Contract Sum will be changed by this Change Order 5,432.00
+The new Contract Sum including this Change Order will be. 389,894.77
+The Contract Time will be changed by .... 0 Days
+
+Owner: Date:
+
+Contractor: Date:
+
+[page 29]
+Change Order Order: 4
+Continued... Date: 09/14/2017
+
+Description of Work Amount
+
+Page 2 of 2
+
+[page 30]
+Chan
+
+ge Order
+
+TONY CASALE: Tony Casale Inc. ordert: § Z~D
+
+1185 Saw Mill River Rd,
+
+GENERAL CONTRACTORS
+
+[phone redacted]
+
+Yonkers NY 10710 Order Date: 08/31/2017
+
+To: Village Of Irvington Project: 344
+85 Main Street Village of Irvington
+Irvington NY 10533 85 Main Street
+
+Irvington NY 10533
+
+eee
+
+The contractor agrees to perform and the owner agrees to
+
+pay for the following changes to this contract. Plans Attached
+Ordered By: Customer Order: Specifications Attached
+eee
+Description of Work Amount
+2 LABORERS @ $67,68/hr @ 4hrs 541.44
+cut granite curbs. by monument as per field conditions dimension adjustment
+Negative changes will lower the overall contract,
+price requiring no additional payment by owner. Requested Amount of Change 541.44
+The original Contract Sum was... 374,000.00
+Net change by previous Change Orders 15,894.77
+The Contract Sum prior to this Change Order 389,894.77
+The Contract Sum will be changed by this Change Order 541.44
+The new Contract Sum including this Change Order will be. 390,436.21
+The Contract Time will be changed by .... 0 Days
+
+Owner: Date:
+
+Contractor: Date:
+
+[page 31]
+Change Order
+
+TONY CASALE))) Tory Casale ine. Ordert:  2-E
+“GENERAL CONTRACTORS aw iver
+a Yonkers NY 10710 Order Date: 09/08/2017
+
+[phone redacted]
+
+To: Village Of Irvington Project: 344
+85 Main Street Village of Irvington
+Irvington NY 10533 85 Main Street
+
+Irvington NY 10533
+
+The contractor agrees to perform and the owner agrees to
+
+pay for the following changes to this contract. Plans Attached
+Ordered By: Customer Order: Specifications Attached
+Description of Work Amount
+Plant 2 Pink Dogwoods @ 600/each 1,200.00
+Negative changes will lower the overall contract
+price requiring no additional payment by owner. Requested Amount of Change 1,200.00
+The original Contract Sum was... oe 374,000.00
+Net change by previous Change Orders 16,436.21
+The Contract Sum prior to this Change Order 390,436.21
+The Contract Sum will be changed by this Change Order 1,200.00
+The new Contract Sum including this Change Order will be. . 391,636.21
+The Contract Time will be changed by .. sven Q Days
+
+Owner: Date:
+
+Contractor: Date:
+
+[page 32]
+RESOLUTION 2017-XXX
+ACCEPTANCE OF GRANT FROM THE DORMITORY AUTHORITY OF THE STATE
+OF NEW YORK
+
+Trustee offered the following resolution, which was seconded by Trustee and
+adopted:
+
+WHEREAS the Village of Irvington applied to the Dormitory Authority of the State of
+New York for a grant in the amount of $125,000 for a project entitled Irvington Pedestrian
+Safety Improvements to be located in the Village of Irvington;
+
+WHEREAS acceptance of the grant requires the applicant municipality to obtain the
+approval and endorsement of the governing body of the municipality in which the project will be
+located;
+
+NOW THEREFORE BE IT RESOLVED that the Board of Trustees hereby does
+accept and endorse the grant for a project known as Irvington Pedestrian Safety Improvements
+and authorizes the Village Administrator and the Clerk-Treasurer to sign all necessary
+documents associated with the grant.

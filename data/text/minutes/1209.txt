@@ -101,51 +101,51 @@ adopted:
 RESOLVED, to approve the firefighters’ listing for the Irvington Volunteer Fire Department
 Service Award Plan for 2009.
 
-Name   Fire   Rescue   Meetings Misc   Training Drill   Total
-Baisley   William   15   15   10   15   0   13   68
-Bazdekis   Thomas   0   0   2   0   0   1   3
-Billings   Howard   0   15   13   8   0   9   45
-Billings   Daniel   15   15   7   7   0   11   55
-Brennen   James   15   15   11   9   0   13   63
-Brennen   Timothy   0   0   7   2   10   9   28
-Brennen   Scott   0   0   1   0   0   1   2
-Cancro   Paul   15   15   11   7   0   8   56
-Clarke   Joseph   15   15   9   5   0   6   50
-Clarke   Joseph   0   0   3   3   0   5   11
-Colantuono Mike   15   15   13   15   0   20   78
-Colantuono Mike   15   15   5   8   9   9   61
-Colantuono Patrick   15   15   3   12   0   6   51
-Costello   Donald   15   15   11   15   0   14   70
-DePaoli   Chris   15   15   12   15   10   13   80
-DeRossi   Carl   0   0   0   5   0   2   7
-Dougherty Brian   15   15   8   4   25   8   75
-Dowd   David   15   15   12   15   4   19   80
-Farrell   Thomas   0   15   4   0   0   3   22
-Field   Storm   15   0   8   2   8   3   36
-Gallagher   Kevin   15   15   9   12   22   11   84
-Gallagher   John   15   15   8   9   13   10   70
-Gasparre   Nick   0   0   5   1   21   16   43
-Gilligan   Frank   15   15   11   4   0   16   61
-Judson   George   0   0   1   0   0   0   1
-Kabelev   Nikolai   15   15   8   15   25   13   91
-King-Kaplan Jonathan   0   0   0   0   0   0   0
-Lambros   Louis   0   15   12   10   0   12   49
-Lamberti   Andrew   15   15   8   13   0   5   56
-Lazar   Eliot   0   0   2   8   15   5   30
-Lazar   Andrew   0   15   1   0   5   2   23
-Liberatore Angelo   15   15   2   2   22   1   57
-Lillo   Ron   15   15   12   7   0   18   67
-Lisnak   Edward   15   15   12   2   4   3   51
-Liverani   Ricky   15   15   9   12   14   10   75
-Lutomski   Dave   15   15   8   15   0   8   61
-Lutomski   Dylan   0   0   0   1   0   0   1
-Lyons   Charlotte   0   15   3   3   0   5   26
-Malota   Jerry   15   15   12   9   0   9   60
-Mangiacotti Stephen   15   15   10   5   0   7   52
-Mastropietro Joseph   0   0   11   2   0   0   13
-Mastropietro Kenneth   15   15   11   15   14   19   89
-Montaruli   Dennis   15   15   11   9   10   9   69
-Russo   Dianne   0   15   9   10   4   12   50
+Name Fire Rescue MeetingsMisc TrainingDrill Total
+Baisley William 15 15 10 15 0 13 68
+Bazdekis Thomas 0 0 2 0 0) 1 3
+Billings Howard 0 15 13 8 0 9 45
+Billings Daniel 15 15 7 7 0 11 55
+Brennen James 15 15 11 9 0 13 63
+Brennen Timothy 0 0 7 2 10 9 28
+Brennen Scott 0 0 1 0 0) 1 2
+Cancro Paul 15 15 11 7 0) 8 56
+Clarke Joseph 15 15 9 5 0 6 50
+Clarke Joseph 0 0 3 3 0 5 11
+Colantuono Mike 15 15 13 15 0) 20 78
+Colantuono Mike 15 15 5 8 9 9 61
+Colantuono Patrick 15 15 3 12 0) 6 51
+Costello Donald 15 15 11 15 0) 14 70
+DeP aoli Chris 15 15 12 15 10 13 80
+DeRossi Carl 0 0 0) 5 0) 2 7
+Dougherty Brian 15 15 8 4 25 8 75
+Dowd David 15 15 12 15 4 19 80
+Farrell Thomas 0 15 4 0 0) 3 22
+Field Storm 15 0 8 2 8 3 36
+Gallagher Kevin 15 15 9 12 22 11 84
+Gallagher John 15 15 8 9 13 10 70
+Gasparre Nick 0 0 5 1 21 16 43
+Gilligan Frank 15 15 11 4 0 16 61
+Judson George 0 0 1 0 0 0 1
+Kabelev Nikolai 15 15 8 15 25 13 91
+King-Kaplan J onathan 0 0 0 0 0 0 0
+Lambros Louis 0 15 12 10 0) 12 49
+Lamberti Andrew 15 15 8 13 0) 5 56
+Lazar Eliot 0 0 2 8 15 5 30
+Lazar Andrew 0 15 1 0 5 2 23
+Liberatore Angelo 15 15 2 2 22 1 57
+Lillo Ron 15 15 12 7 0 18 67
+Lisnak Edward 15 15 12 2 4 3 51
+Liverani Ricky 15 15 9 12 14 10 75
+Lutomski Dave 15 15 8 15 0) 8 61
+Lutomski Dylan 0 0 0 1 0 0 1
+Lyons Charlotte 0 15 3 3 0 5 26
+Malota Jerry 15 15 12 9 0 9 60
+Mangiacotti Stephen 15 15 10 5 0 7 52
+Mastropietro J oseph 0 0 11 2 0 0 13
+Mastropietro Kenneth 15 15 11 15 14 19 89
+Montaruli Dennis 15 15 11 9 10 9 69
+Russo Dianne 0 15 9 10 4 12 50
 
 [page 4]
 Morris   JungMin   15   0   3   4   17   4   43
