@@ -1,0 +1,15 @@
+<section class="hero"><h1>Search Irvington Village Board records</h1>
+<p>Board of Trustees minutes, agendas, agenda packets and meeting transcripts from the Village of Irvington, NY, searchable in one place.</p>
+<p class="stats">{{STATS}}</p>
+<p class="browse-cta">Or <a href="meetings.html">browse by meeting date</a>. Looking for the school district? See the <a href="{{SCHOOLS}}">schools archive</a>.</p></section>
+<div id="search"></div>
+<p class="tips">Tips: use <code>"quotes"</code> for phrases. Filter by type or year. Transcript results jump to the moment and packet results to the page, and every result links to the official original.</p>
+<script>
+window.addEventListener('DOMContentLoaded', () => {
+  new PagefindUI({ element: "#search", showSubResults: true, showImages: false, resetStyles: false,
+    baseUrl: location.pathname.replace(/[^/]*$/, ''), pageSize: 10,
+    translations: { placeholder: "Search {{N}} documents" } });
+  const q = new URLSearchParams(location.search).get('q');
+  if (q) setTimeout(() => { const i = document.querySelector('#search input'); i.value = q; i.dispatchEvent(new Event('input')); }, 50);
+});
+</script>
