@@ -134,39 +134,45 @@ December 2019:
    Hart   Daniel
 
 [page 4]
-Heller   Daniel
-Herceg   Nina
-Hunt   Josh
-Hunt   Tanya
-Huprikar   Aliya
-Johnson   Cheese
-Kashkin   Maria
-Kashkin   Joey
-Kim   Melissa
-Krieger   Abby
-Levin   Bailey
-Lonky   Larry
-Lyons   Desmond
-Lyons   Liam
-McRae   Findley
+Heller Daniel
+
+Herceg Nina
+Hunt Josh
+Hunt Tanya
+
+Huprikar Aliya
+Johnson Cheese
+Kashkin Maria
+
+Kashkin Joey
+Kim Melissa
+Krieger Abby
+Levin Bailey
+Lonky Larry
+Lyons Desmond
+Lyons Liam
+
+McRae Findley
 Mermelstein Julien
-Mezey   Judy
-Moness   Lucas
-Nierman   Jacob
-Nogalo   Sofia
-Norquist   Nicholas
-Nunziato   Jennifer
-Ourman   Jake
-Owen   Bronwyn
-Panjwani   Evan
-Ralkin   Morgan
-Rasulo   Rick
-Raymond   Chris
-Rimland   Ellen
-Sawian   Liam
-Schwam   Ian
-Shaw   Angela
-Smith   Bella
+Mezey Judy
+Moness Lucas
+Nierman Jacob
+Nogalo Sofia
+Norquist Nicholas
+Nunziato Jennifer
+Ourman Jake
+Owen Bronwyn
+Panjwani Evan
+Ralkin Morgan
+Rasulo Rick
+Raymond Chris
+Rimland Ellen
+
+Sawian. Liam
+Schwam Tan
+Shaw Angela
+
+Smith Bella
 
 [page 5]
 Sottile   David

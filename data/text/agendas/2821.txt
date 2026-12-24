@@ -4010,48 +4010,52 @@ Hamilton Street, Dobbs Ferry, NY 10522) will be used. Specialized medical and de
 provided as needed.
 
 [page 93]
-3258632975
+[_ 3258632975
 
-06 $QQXDO 5HSRUW &RYHU 3DJH
-   0&& IRUP IRU SHULRG HQGLQJ 0DUFK  2 0 2 3
-   63'(6 ,'
- 7KLV FRYHU SDJH PXVW EH FRPSOHWHG E\ WKH UHSRUW SUHSDUHU
-   N Y R 2 0 A 1 3 5
- -RLQW UHSRUWV UHTXLUH RQO\ RQH FRYHU SDJH
+MS4 Annual Report Cover Page
+MCC form for period ending March 9,| 2| 0| 2) 3
 
- &KRRVH RQH
+This cover page must be completed by the report preparer.
 
-   7KLV UHSRUW LV EHLQJ VXEPLWWHG RQ EHKDOI RI DQ LQGLYLGXDO 06
-   )LOO LQ 63'(6 ,' LQ XSSHU ULJKW KDQG FRUQHU
-   1DPH RI 06
-   V i l l a g e   o f   I r v i n g t o n
+Joint reports require only one cover page.
 
-25
+Choose one:
 
-   7KLV UHSRUW LV EHLQJ VXEPLWWHG RQ EHKDOI RI D 6LQJOH (QWLW\
-   3HU 3DUW ,,( RI *3
-   1DPH RI 6LQJOH (QWLW\
+@ This report is being submitted on behalf of an individual MS4.
 
-25
+Fill in SPDES ID in upper right hand corner.
+Name of MS4
 
-   7KLV LV D MRLQW UHSRUW EHLQJ VXEPLWWHG RQ EHKDOI RI D FRDOLWLRQ
-   3URYLGH 63'(6 ,' RI HDFK SHUPLWWHG 06 LQFOXGHG LQ WKLV UHSRUW 8VH SDJH  LI QHHGHG
-   1DPH RI &RDOLWLRQ
+Vjijljljajgje olf IjrjvJijn|g/tjojn
 
-63'(6 ,'   63'(6 ,'   63'(6 ,'
-   N Y R 2 0 A   N Y R 2 0 A   N Y R 2 0 A
-   63'(6 ,'   63'(6 ,'   63'(6 ,'
-   N Y R 2 0 A   N Y R 2 0 A   N Y R 2 0 A
-   63'(6 ,'   63'(6 ,'   63'(6 ,'
-   N Y R 2 0 A   N Y R 2 0 A   N Y R 2 0 A
-   63'(6 ,'   63'(6 ,'   63'(6 ,'
-   N Y R 2 0 A   N Y R 2 0 A   N Y R 2 0 A
-   63'(6 ,'   63'(6 ,'   63'(6 ,'
-   N Y R 2 0 A   N Y R 2 0 A   N Y R 2 0 A
-   63'(6 ,'   63'(6 ,'   63'(6 ,'
-   N Y R 2 0 A   N Y R 2 0 A   N Y R 2 0 A
+OR
 
-   &RYHU 3DJH  RI 
+) This report is being submitted on behalf of a Single Entity
+
+(Per Part IIE of GP-0-10-002)
+Name of Single Entity
+
+OR
+
+) This is a joint report being submitted on behalf of a coalition.
+Provide SPDES ID of each permitted MS4 included in this report. Use page 2 if needed.
+
+Name of Coalition
+
+SPDES ID SPDES ID SPDES ID
+N/Y/R|2|/O0jA N/Y/R|2|/0/A N/Y/R/2/OjA
+SPDES ID SPDES ID SPDES ID
+N/Y/R|2|/O0jA N/Y/R|2|/0/A N/Y/R/2/OjA
+SPDES ID SPDES ID SPDES ID
+N/Y/R|2|/O0jA N/Y/R|2|/0/A N/Y/R/2/OjA
+SPDES ID SPDES ID SPDES ID
+N/Y/R|2|/O0jA N/Y/R|2|/0/A N/Y/R/2/OjA
+SPDES ID SPDES ID SPDES ID
+N/Y/R|2|/O0jA N/Y/R|2|/0/A N/Y/R/2/OjA
+SPDES ID SPDES ID SPDES ID
+N/Y/R|2|/O0jA N/Y/R|2|/0/A N/Y/R/2/OjA
+
+L. Cover Page | of 2
 
 [page 94]
 9714632978
@@ -4217,54 +4221,58 @@ Phone   County
    MCC Page 2
 
 [page 98]
-4643023765
+[_ 4643023765
 
-06 0XQLFLSDO &RPSOLDQFH &HUWLILFDWLRQ 0&& )RUP
-   0&& IRUP IRU SHULRG HQGLQJ 0DUFK  2 0 2 3
-   63'(6 ,'
-1DPH RI 06 9LOODJH RI ,UYLQJWRQ   N Y R 2 0 A 1 3 5
+MS4 Municipal Compliance Certification (MCC) Form
 
-6HFWLRQ   3DUWQHU ,QIRUPDWLRQ
-'LG \RXU 06 ZRUN ZLWK SDUWQHUVFRDOLWLRQ WR FRPSOHWH VRPH RU DOO SHUPLW UHTXLUHPHQWV GXULQJ WKLV UHSRUWLQJ
-SHULRG"   Yes   No
-,I <HV FRPSOHWH LQIRUPDWLRQ EHORZ
-   6XEPLW D VHSDUDWH VKHHW IRU HDFK SDUWQHU ,QIRUPDWLRQ SURYLGHG LQ RWKHU IRUPDWV ZLOO QRW EH
-   DFFHSWHG ,I \RXU 06 FRRSHUDWHG ZLWK D FRDOLWLRQ VXEPLW RQH VKHHW ZLWK WKH QDPH RI WKH
-   FRDOLWLRQ ,W LV QRW QHFHVVDU\ WR LQFOXGH D VHSDUDWH VKHHW IRU HDFK 06 LQ WKH FRDOLWLRQ
-,I 1R SURFHHG WR 6HFWLRQ   &HUWLILFDWLRQ 6WDWHPHQW
-3DUWQHU&RDOLWLRQ1DPH
-C o u n t y   o f   W e s t c h e s t e r
-3DUWQHU&RDOLWLRQ 1DPH FRQ W   63'(6 3DUWQHU ,'  ,I DSSOLFDEOH
- I n f o r m a t i o n   T e c h n o l o g y   N Y R 2 0
-$GGUHVV
-1 4 8   M a r t i n e   A v e n u e
-&LW\   6WDWH   =LS
- W h i t e   P l a i n s   N Y   1 0 6 0 1 
-H0DLO
-s t w 1 @ w e s t c h e s t e r g o v . c o m
-3KRQH
-   /HJDOO\ %LQGLQJ $JUHHPHQW LQ DFFRUGDQFH
-   9 1 4   9 9 5  3 7 8 2   ZLWK *3 3DUW ,9*"   <HV   1R
+MCC form for period ending March 9,| 2 | 0 | 2| 3
 
-:KDW WDVNVUHVSRQVLELOLWLHV DUH VKDUHG ZLWK WKLV SDUWQHU HJ 00 6FKRRO 3URJUDPV RU 0XOWLSOH 7DVNV "
+SPDES ID
+Name of MS4| Village of Irvington niviri2lolalil3ls
 
-  00
+Section 3 - Partner Information
 
-  00
+Did your MS4 work with partners/coalition to complete some or all permit requirements during this reporting
+period? @yYes ONo
 
-  00   M a p p i n g
+If Yes, complete information below.
 
-  00
+Submit a separate sheet for each partner. Information provided in other formats will not be
+accepted. If your MS4 cooperated with a coalition, submit one sheet with the name of the
+coalition. It is not necessary to include a separate sheet for each MS4 in the coalition.
+If No, proceed to Section 4 - Certification Statement.
+Partner/CoalitionName
+Clojujn]/tyy off Wle|s/t/cjhje/s|/tl/e}r
+Partner/Coalition Name (con't.) SPDES Partner ID - If applicable
+Ijn/fj/o}rjmja}lt}ijojn Tle|c/h|njo|llo|lgly IN fY |R [2 |O
+Address
+1)4]8 Mja/r/t]/ijnje Ajvje|njuje
+Cit State Zip
+W/hyjijtje Pyljajijnj|s N/Y| }1/0/6/0/1]-
+eMail
+s|t]w/1/@/wlJe/s/t)/c]hje|/s|t}le;r}/gjo/v] .Jc]ojm
+Phone Legally Binding Agreement in accordance
+({2|2/4]) 2} 2}5}-|3] 7] 8/2 with GP-0-08-002 Part IV.G.? @ Yes ONo
+What tasks/responsibilities are shared with this partner (e.g. MM1 School Programs or Multiple Tasks)?
 
-  00
+O MMI
 
-  00   M a p p i n g
+O MM2
 
-$GGLWLRQDO WDVNVUHVSRQVLELOLWLHV
-   Watershed Improvement Strategy Best Management Practices UHTXLUHG IRU 06V LQ LPSDLUHG
-   ZDWHUVKHGV LQFOXGHG LQ *3 3DUW ,;
+@MM3 |Mijalp/pjijni|g
 
-0&& 3DJH 
+O MM4
+
+O MM5
+
+@MM6 |Mjalp|p]ilni|g
+
+Additional tasks/responsibilities
+
+© Watershed Improvement Strategy Best Management Practices required for MS4s in impaired
+watersheds included in GP-0-08-002 Part IX.
+
+L. MCC Page 3
 
 [page 99]
 4643023765
@@ -4435,81 +4443,78 @@ Other
    0&0  3DJH  RI 
 
 [page 103]
-7870299956
+[_ 7870299956
 
-06 $QQXDO 5HSRUW )RUP
-   7KLV UHSRUW LV EHLQJ VXEPLWWHG IRU WKH UHSRUWLQJ SHULRG HQGLQJ 0DUFK  2 0 2 3
-   ,I VXEPLWWLQJ WKLV IRUP DV SDUW RI D MRLQW UHSRUW RQ EHKDOI RI D FRDOLWLRQ OHDYH 63'(6 ,' EODQN
-   63'(6 ,'
-   9LOODJH RI ,UYLQJWRQ   N Y R 2 0 A 1 3 5
-1DPH RI 06&RDOLWLRQ
+MS4 Annual Report Form
+This report is being submitted for the reporting period ending March 9,| 2| 0) 2| 3
+If submitting this form as part of a joint report on behalf of a coalition leave SPDES ID blank.
 
- :KDW VWUDWHJLHV GLG \RXU 06&RDOLWLRQ XVH WR DFKLHYH HGXFDWLRQ DQG RXWUHDFK JRDOV GXULQJ
-   WKLV UHSRUWLQJ SHULRG" &KHFN DOO WKDW DSSO\
+SPDES ID
+Name of MS4/Coalition|Y"#8* ofvinston N]y/R/2]0]A]1|3/5
+3. What strategies did your MS4/Coalition use to achieve education and outreach goals during
+this reporting period? Check all that apply:
+© Construction Site Operators Trained # Trained
+© Direct Mailings # Mailings
+® Kiosks or Other Displays # Locations 2
+@ List-Serves # In List 1)4}7/3
+® Mailing List # In List 1)4}7/3
+© Newspaper Ads or Articles # Days Run
+© Public Events/Presentations # Attendees
+© School Program # Attendees
+© TV Spot/Program # Days Run
+O Printed Materials: Total # Distributed
 
-  &RQVWUXFWLRQ 6LWH 2SHUDWRUV 7UDLQHG    7UDLQHG
+Locations (e.g. libraries, town offices, kiosks)
+Vi ijljljalgje Hfa|/ljl
 
-  'LUHFW 0DLOLQJV    0DLOLQJV
+Flajrjmje|rj/s Mja/r|kyeft
 
-  .LRVNV RU 2WKHU 'LVSOD\V    /RFDWLRQV   2
-  /LVW6HUYHV    ,Q /LVW   1 4 7 3
-  0DLOLQJ /LVW    ,Q /LVW   1 4 7 3
-  1HZVSDSHU $GV RU $UWLFOHV    'D\V 5XQ
+© Other:
 
-  3XEOLF (YHQWV3UHVHQWDWLRQV    $WWHQGHHV
+® Web Page: Provide specific web addresses - not home page. Continue on next page if additional space is
 
-  6FKRRO 3URJUDP    $WWHQGHHV
+needed.
+URL
 
-  79 6SRW3URJUDP    'D\V 5XQ
+hit}/t{p|:|///|wilwljw] .Jilr|vfjaijn|g}tjoljn|njy] .-Jglo}jv)/}/1]0}3)/|s
 
-  3ULQWHG 0DWHULDOV   7RWDO  'LVWULEXWHG
-   /RFDWLRQV HJ OLEUDULHV WRZQ RIILFHV NLRVNV
-   V i l l a g e   H a l l
-   F a r m e r s   M a r k e t
+tjo|rjm|wia}jtyje/r
 
-2WKHU
-
-:HE 3DJH   3URYLGH VSHFLILF ZHE DGGUHVVHV  QRW KRPH SDJH &RQWLQXH RQ QH[W SDJH LI DGGLWLRQDO VSDFH LV
-   QHHGHG
-   85/
-   h t t p : / / w w w . i r v i n g t o n n y . g o v / 1 0 3 / S
-   t o r m w a t e r
-
-85/
-   w w w . e p a . g o v / n p d e s
-
-0&0  3DJH  RI 
+L_ MCM | Page 2 of 4
 
 [page 104]
-0704299955
+[_ 0704299955
+MS4 Annual Report Form
 
-06 $QQXDO 5HSRUW )RUP
-   7KLV UHSRUW LV EHLQJ VXEPLWWHG IRU WKH UHSRUWLQJ SHULRG HQGLQJ 0DUFK  2 0 2 3
-   ,I VXEPLWWLQJ WKLV IRUP DV SDUW RI D MRLQW UHSRUW RQ EHKDOI RI D FRDOLWLRQ OHDYH 63'(6 ,' EODQN
-   63'(6 ,'
-1DPH RI 06&RDOLWLRQ   9LOODJH RI ,UYLQJWRQ   N Y R 2 0 A 1 3 5
+This report is being submitted for the reporting period ending March 9,| 2| 0) 2| 3
 
- :HE 3DJH FRQ W   3URYLGH VSHFLILF ZHE DGGUHVVHV  QRW KRPH SDJH
-   85/
-   w w w . d e c . n y . g o v / c h e m i c a l / 8 4 6 8 . h t m
-   l
+If submitting this form as part of a joint report on behalf of a coalition leave SPDES ID blank.
+SPDES ID
 
-85/
-   w w w . c w p . o r g
+N/Y/R|2/O0/A)1
 
-85/
-   h t t p : / / p l a n n i n g . w e s t c h e s t e r g o v . c
-   o m / e n v i r o n m e n t / s t o r m w a t e r - m a n a g e
-   m e n t
-   85/
+Name of MS4/Coalition|
 
-85/
+3. Web Page con't.: Provide specific web addresses - not home page.
+URL
 
-85/
+wilwiw] .Jdjefc].Jnjy] .Jglo]v}//|cl/hJe}/m]i}c}a}1]//8|4)6] 8] .jh
 
-85/
+1
 
-0&0  3DJH  RI 
+URL
+
+URL
+
+URL
+
+URL
+
+URL
+
+URL
+
+L_ MCM | Page 3 of 4
 
 [page 105]
 6932504403
@@ -4610,34 +4615,57 @@ EHFRPHV DYDLODEOH
    0&0  3DJH  RI 
 
 [page 107]
-1693183102
+[_ 1693183102
 
-   06 $QQXDO 5HSRUW )RUP
-   7KLV UHSRUW LV EHLQJ VXEPLWWHG IRU WKH UHSRUWLQJ SHULRG HQGLQJ 0DUFK  2 0 2 3
-   ,I VXEPLWWLQJ WKLV IRUP DV SDUW RI D MRLQW UHSRUW RQ EHKDOI RI D FRDOLWLRQ OHDYH 63'(6 ,' EODQN
-   63'(6 ,'
-   9LOODJH RI ,UYLQJWRQ   N Y R 2 0 A 1 3 5
-1DPH RI 06&RDOLWLRQ
+Name of MS4/Coalition|
 
- 85/ V FRQ W
-   3OHDVH SURYLGH VSHFLILF DGGUHVV HV ZKHUH QRWLFH V FDQ EH DFFHVVHG  QRW KRPH SDJH
-   85/
-   h t t p : / / w w w . i r v i n g t o n n y . g o v / D o c u m
-   e n t C e n t e r / I n d e x / 3 0
+2. URL(s) con't.:
+Please provide specific address(es) where notice(s) can be accessed - not home page.
 
-85/
+URL
 
-85/
+This report is being submitted for the reporting period ending March 9,| 2
+If submitting this form as part of a joint report on behalf of a coalition leave SPDES ID blank.
 
-85/
+MS4 Annual Report Form
 
-85/
+0}2}3
 
-85/
+SPDES ID
 
-85/
+of Irvington
 
-0&0  3DJH  RI 
+NYY
+
+R/|2
+
+h
+
+t
+
+Y
+
+-|g]o
+
+Djojc
+
+e
+
+n
+
+URL
+
+URL
+
+URL
+
+URL
+
+URL
+
+URL
+
+MCM 2 Page 2 of 6
 
 [page 108]
 3714183108
@@ -4667,48 +4695,55 @@ EHFRPHV DYDLODEOH
 0&0  3DJH  RI 
 
 [page 109]
-5441172015
+[5441172015
+MS4 Annual Report Form
+This report is being submitted for the reporting period ending March 9,| 2| 0) 2| 3
 
-06 $QQXDO 5HSRUW )RUP
-   7KLV UHSRUW LV EHLQJ VXEPLWWHG IRU WKH UHSRUWLQJ SHULRG HQGLQJ 0DUFK  2 0 2 3
-   ,I VXEPLWWLQJ WKLV IRUP DV SDUW RI D MRLQW UHSRUW RQ EHKDOI RI D FRDOLWLRQ OHDYH 63'(6 ,' EODQN
-   63'(6 ,'
-1DPH RI 06&RDOLWLRQ 9LOODJH RI ,UYLQJWRQ   N Y R 2 0 A 1 3 5
- :KHUH FDQ WKH SXEOLF DFFHVV FRSLHV RI WKLV DQQXDO UHSRUW 6WRUPZDWHU 0DQDJHPHQW
-   3URJUDP 6:03 3ODQ DQG VXEPLW FRPPHQWV RQ WKRVH GRFXPHQWV"
-   (QWHU DGGUHVVFRQWDFW LQIR DQG VHOHFW UDGLR EXWWRQ WR LQGLFDWH ZKLFK GRFXPHQW LV DYDLODEOH DQG
-   ZKHWKHU FRPPHQWV PD\ EH VXEPLWWHG DW WKDW ORFDWLRQ 6XEPLW DGGLWLRQDO SDJHV DV QHHGHG
-   06&RDOLWLRQ 2IILFH   $QQXDO 5HSRUW   6:03 3ODQ   &RPPHQWV
-   'HSDUWPHQW
-   V i l l a g e   A d m i n i s t r a t o r
-   $GGUHVV
-   8 5   M a i n   S t r e e t
-   &LW\   =LS
-   I r v i n g t o n   N Y   1 0 5 3 3 
-   3KRQH
-   9 1 4   5 9 1  7 0 7 0
-   /LEUDU\   $QQXDO 5HSRUW   6:03 3ODQ   &RPPHQWV
-   $GGUHVV
+If submitting this form as part of a joint report on behalf of a coalition leave SPDES ID blank.
+SPDES ID
 
-&LW\   =LS
-   
-   3KRQH
-   
-   2WKHU   $QQXDO 5HSRUW   6:03 3ODQ   &RPPHQWV
-   $GGUHVV
+Name of MS4/Coalition| Vile of vington N/Y]R}]2]}0/A}1]3]5
 
-&LW\   =LS
-   
-   3KRQH
-   
-   :HE 3DJH 85/   $QQXDO 5HSRUW   6:03 3ODQ   &RPPHQWV
-   h t t p : / / w w w . i r v i n g t o n n y . g o v / i n d e
-   x . a s p ? n i d = 1 0 3
+3. Where can the public access copies of this annual report, Stormwater Management
+Program SWMP) Plan and submit comments on those documents?
 
-3OHDVH SURYLGH VSHFLILF DGGUHVV RI SDJH ZKHUH UHSRUW FDQ EH DFFHVVHG  QRW KRPH SDJH
-   H0DLO   &RPPHQWV
+Enter address/contact info and select radio button to indicate which document is available and
+whether comments may be submitted at that location. Submit additional pages as needed.
 
-0&0  3DJH  RI 
+® MS4/Coalition Office ® Annual Report ©SWMP Plan @ Comments
+Department
+
+Vjijljljlajgje Ajd|jmJjijn/i}s|t}/rja|/t]jojr
+
+Address
+
+8/5 Mjajijn S|t}rjefe}jt
+
+Git Zip
+Ijrjv}ijn}|g}/tjojn N/Y 1/0/5/3/3]-
+Phone
+
+© Librar © Annual Report © Comments
+Address
+Cit Zip
+Phone
+
+© Other © Annual Report © SWMP Plan © Comments
+Address
+Gt Zip
+Phone
+
+> Comments
+
+®@ Web Page URL: ® Annual Report
+
+h]t/t}/p] :|/}//|wiwiw] .Jij/r{vjijnjJg|tjojnjnfy] .|gjo}v]/}ijn}jdjle
+
+Please provide specific address of page where report can be accessed - not home page.
+
+O eMail © Comments
+
+L. MCM 2 Page 4 of 6
 
 [page 110]
 0614183104
@@ -5043,45 +5078,60 @@ UHSRUWLQJ SHULRG 9LOODJH KDV PDSV RI DOO VWRUPZDWHU LQIUDVWUXFWXUH
 0&0  3DJH  RI 
 
 [page 119]
-7482169883
+[_ 7482169883
+MS4 Annual Report Form
 
-06 $QQXDO 5HSRUW )RUP
-   7KLV UHSRUW LV EHLQJ VXEPLWWHG IRU WKH UHSRUWLQJ SHULRG HQGLQJ 0DUFK  2 0 2 3
-   ,I VXEPLWWLQJ WKLV IRUP DV SDUW RI D MRLQW UHSRUW RQ EHKDOI RI D FRDOLWLRQ OHDYH 63'(6 ,' EODQN
-   63'(6 ,'
-1DPH RI 06&RDOLWLRQ 9LOODJH RI ,UYLQJWRQ   N Y R 2 0 A 1 3 5
+This report is being submitted for the reporting period ending March 9,| 2) 0| 2 | 3
 
-  FRQ W
-   6XEPLW DGGLWLRQDO SDJHV DV QHHGHG
-   06&RDOLWLRQ 2IILFH
-   'HSDUWPHQW
-   B u i l d i n g   D e p a r t m e n t
-   $GGUHVV
-   8 5   M a i n   S t r e e t
-   &LW\   =LS
-   I r v i n g t o n   N Y   1 0 5 3 3 
-   3KRQH
-   9 1 4   5 9 1  8 3 3 5
-   /LEUDU\
-   $GGUHVV
+If submitting this form as part of a joint report on behalf of a coalition leave SPDES ID blank.
+SPDES ID
 
-&LW\   =LS
-   
-   3KRQH
-   
-   2WKHU
-   $GGUHVV
+Village of Irvington N/Y|R|2]O0jA}1
 
-&LW\   =LS
-   
-   3KRQH
-   
-   :HE 3DJH 85/ V    3OHDVH SURYLGH VSHFLILF DGGUHVV ZKHUH 6:333V FDQ EH DFFHVVHG  QRW KRPH SDJH
-   85/
+Name of MS4/Coalition|
 
-85/
+6. con't.:
+Submit additional pages as needed.
 
-0&0  3DJH  RI 
+®@ MS4/Coalition Office
+Department
+
+Bjuljijljdjijn|g Dje|pljalr}|t}mjejn]t
+
+Address:
+
+8|5 Mja/ijn S/t}rjejeyt
+
+Cit Zip
+
+I}rjv]ijn|g|tjojn N/Y 1)0}5/3/3)-
+
+Phone
+({2|2/4]) [sf 2}2}-|8]3/3/5
+
+© Library
+Address:
+
+Cit Zip
+
+Phone
+( ) -
+
+© Other
+Address:
+
+Cit Zip
+
+Phone
+( ) -
+
+© Web Page URL(s): Please provide specific address where SWPPPs can be accessed - not home pag
+
+URL
+
+URL
+
+L. MCM 4 Page 2 of 3
 
 [page 120]
 7935007876

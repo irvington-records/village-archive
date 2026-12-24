@@ -11970,10 +11970,9 @@ Page 202 of 262
 [page 203]
 Page 203 of 262
 Prevailing Wage Rates for 07/04/2025 - 06/30/2026 Published by the New York State Department of Labor
+
 Last Published on May 01 2026 PRC Number 2026013393 Westchester County
-
 Work beyond 8 hours on a Saturday shall be paid at double the rate.
-
 HOLIDAY
 Overtime: See (5, 6, 8, 11, 15, 16, 25) on HOLIDAY PAGE
 When an observed holiday falls on a Sunday, it will be observed the next day.
@@ -12019,7 +12018,7 @@ All Others See (B, E, Q, )
 
 HOLIDAY
 
-Paid: See (5, 6, 16, 33) on HOLIDAY PAGE
+Paid: See (5, 6, 16, 35) on HOLIDAY PAGE
 Overtime: See (5, 6, 16, 25) on HOLIDAY PAGE
 
 - Whenever any of the above holidays fall on Sunday, they will be observed on Monday. Whenever any of the above holidays fall on
